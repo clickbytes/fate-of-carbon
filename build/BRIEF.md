@@ -9,12 +9,12 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 23: 3 assumed, 6 checked, 1 reproduced, 10 computed, 1 open, 2 refuted |
-| Questions | 5 open or proposed, of 6 |
+| Questions | 6 open or proposed, of 7 |
 | Decisions | 2 in force, 0 superseded |
 | Iterations | 1: 1 closed |
 | Sources | 11: 2 fulltext, 4 abstract, 5 extract |
-| Open tasks | 12, of which 7 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 20 neutral |
+| Open tasks | 14, of which 8 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 22 neutral |
 
 ## What has been overturned
 
@@ -54,6 +54,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0004](../questions/Q-0004.md) | Does the natural iron floc go on holding its arsenic while its iron is exchanged, and can the iron that never left account for all of it? | open | data | The measure and the condition for each answer are fixed here, before anything is computed. They are fixed after the tables were seen, which is said below. The measure: 1. the arsenic in solution at each dose and hour, a… |
 | [Q-0005](../questions/Q-0005.md) | Has the carbon of the particles themselves been measured, per mass, for either of the two groups the prompt names? | open | data | A recorded search: the indexes, the queries with their dates and counts, and how far each hit was read. It is answered *yes* by a carbon content of particles of either group with its numerator, its denominator of mass,… |
 | [Q-0006](../questions/Q-0006.md) | Is there a second system, of another kind than iron oxyhydroxide with organic matter, in which the carbon of the objects, a traced exchange and what is kept were measured on the same samples? | open | data | As for Q-0003. It is answered *yes* by one further system whose open data give the carbon of the objects stated as D-0002 requires, an exchange traced by a label and a kept property, on the same samples in one experimen… |
+| [Q-0007](../questions/Q-0007.md) | Does keeping a form through an exchange need the organic carbon: does a solid of the same kind without it, or with another substance in its place, keep the same form? | open | data | For iron oxyhydroxides, which is the one system the records hold: 1. the studies of solids without organic matter in which the exchange of iron was traced by a label and the form read on the same samples, recorded as so… |
 
 ## Iterations under way
 
@@ -68,6 +69,7 @@ None.
 - [T-0009](../tasks/T-0009.md) · decide · needs author · Whether anything found here is carried back to the parent project
 - [T-0010](../tasks/T-0010.md) · decide · needs author · Whether the repository is made public, and what then becomes of the tables read from supplements under a non-commercial licence
 - [T-0011](../tasks/T-0011.md) · decide · needs author · Which system the second iteration takes, and what its samples are chosen by
+- [T-0013](../tasks/T-0013.md) · decide · needs author · Whether the programme takes a rule for when it ends, and which
 
 ## Latest released changes
 

@@ -36,10 +36,11 @@ The queue of the programme: the open questions in the order they should be taken
 
 Q-0003 is answered and has left the queue (I-0001).
 
-1. Q-0004: whether the natural floc of that system goes on holding its arsenic while its iron is exchanged. It comes first because its data are in hand and it decides whether the one system found can speak of a function. Its first step is the calculation whose measure and conditions the question fixes.
-2. Q-0006: whether there is a second system of another kind. Q-0002 needs two. Its first step is the reading of the prompt's other materials (T-0007).
-3. Q-0005: whether anyone has measured the carbon of the particles themselves in the two groups the prompt names. Its first step is a recorded search. Nothing above waits for it.
-4. Q-0002: the question of the programme. It waits for Q-0004 and Q-0006.
-5. Q-0001: the first formulation. It is the author's, and nothing above waits for it.
+1. Q-0007: whether the keeping found in that system needs the organic carbon. It comes first since the author said, after the first release, that the programme is about carbon as the building material (Q-0001): of any kept property the first thing to know is then whether a solid without the carbon keeps it too. Its first step is the reading of two studies of a mineral without organic matter, whose abstracts were seen (T-0014).
+2. Q-0004: whether the natural floc of that system goes on holding its arsenic while its iron is exchanged. Its data are in hand and it decides whether the one system found can speak of a function. Its first step is the calculation whose measure and conditions the question fixes.
+3. Q-0006: whether there is a second system of another kind. Q-0002 needs two. Its first step is the reading of the prompt's other materials (T-0007), looking first where the carbon itself is exchanged.
+4. Q-0005: whether anyone has measured the carbon of the particles themselves in the two groups the prompt names. Its first step is a recorded search. Nothing above waits for it.
+5. Q-0002: the question of the programme. It waits for Q-0004 and Q-0006.
+6. Q-0001: the first formulation. It is the author's, and nothing above waits for it. What a formulation could be is listed in T-0001.
 
-The order of the first two is a recommendation; which the second iteration takes is the author's choice (T-0011).
+The order of the first three is a recommendation; which the second iteration takes is the author's choice (T-0011).

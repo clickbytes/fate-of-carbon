@@ -40,6 +40,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** As for Q-0003. It is answered *yes* by one further system whose open data give the carbon of the objects stated as D-0002 requires, an exchange traced by a label and a kept property, on the same samples in one experiment, and allow one calculation. The answer names the unit observed and says whether what is kept is a structure or a function. It is answered *no* by a recorded search over the materials of the prompt's second task that finds none, with its queries and how far each source was read.
 
+## Q-0007 · Does keeping a form through an exchange need the organic carbon: does a solid of the same kind without it, or with another substance in its place, keep the same form?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0007.md)
+
+**What would close it.** For iron oxyhydroxides, which is the one system the records hold: 1. the studies of solids without organic matter in which the exchange of iron was traced by a label and the form read on the same samples, recorded as sources with how far each was read, and their results as claims stated as D-0002 requires; 2. a recorded search, with its queries, dates and counts, for the same experiment on ferrihydrite that holds another bound substance in place of organic matter, such as silicate, phosphate or aluminium. That such solids exist and resist the change is remembered and not read (T-0014). It is answered *the carbon is not needed* if a solid without organic carbon keeps, through a traced exchange, a form that the same solid loses when nothing is bound to it. It is answered *not needed for a stable form, and not shown for any other* if the only solids without organic carbon that keep their form are those whose form is the stable one. It is answered *needed, as far as was searched* if the recorded search finds no such solid without organic carbon; that is an absence with its queries and not a proof. Each answer names the unit observed and says that what is kept is a structure. A second system of another kind is a different question (Q-0006).
+
 ## Settled
 
 - [Q-0003](questions/Q-0003.md) · Outside marine microgels, is there a system in which the carbon of the objects, the exchange of their material and what they keep were measured on the same samples? · answered by I-0001, C-0010, C-0001, C-0002

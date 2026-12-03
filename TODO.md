@@ -11,6 +11,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0009](tasks/T-0009.md) · Whether anything found here is carried back to the parent project · needs author · raised in 0.1.0
 - [T-0010](tasks/T-0010.md) · Whether the repository is made public, and what then becomes of the tables read from supplements under a non-commercial licence · needs author · raised in 0.1.0
 - [T-0011](tasks/T-0011.md) · Which system the second iteration takes, and what its samples are chosen by · needs author · raised in 0.1.0
+- [T-0013](tasks/T-0013.md) · Whether the programme takes a rule for when it ends, and which · needs author · raised in 0.2.0
 
 ## Work the project can do unaided
 
@@ -19,6 +20,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0007](tasks/T-0007.md) · Set the mechanisms of the other materials side by side, which the prompt's second task asks and the first iteration did not do · needs data · raised in 0.1.0
 - [T-0008](tasks/T-0008.md) · Check the dependence on the surroundings, the prompt's fifth task, of which the first iteration answered one part · needs data · raised in 0.1.0
 - [T-0012](tasks/T-0012.md) · Watch the first release, and remove the note that the release pipeline was never exercised · needs data · raised in 0.1.0
+- [T-0014](tasks/T-0014.md) · Read the sources behind the comparison of the author's statement on carbon with the standard account, which was made from memory and from five abstracts · needs data · raised in 0.2.0
 
 ## Work that needs someone or something outside
 
