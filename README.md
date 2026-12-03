@@ -11,6 +11,43 @@ What this repository does is follow carbon along the road, atom by atom: from th
 
 The full formulation, with what is assumed and what would refute it, is in [`HYPOTHESIS.md`](HYPOTHESIS.md).
 
+## The road, step by step
+
+A claim that shows a step of the road carries the step and a mark of how far the step is shown. [A decision](decisions/D-0004.md) defines both. The tables are computed from those two fields: the steps, the marks, and the claims that stand at each. A step shown in a laboratory is not thereby one that goes on anywhere, and steps shown apart are not thereby a chain.
+
+| Step | What happens to the carbon |
+| --- | --- |
+| `atom` | the atom itself: what carbon can bond to, counted by formula |
+| `one-carbon` | a compound of a single carbon atom forms, other than carbon dioxide |
+| `small-compounds` | carbon is joined to carbon in a small compound: an amino acid, a sugar, a base, a fatty acid |
+| `chains` | small compounds are joined in a row, giving off water: a peptide, a strand of nucleotides |
+| `bodies` | compounds gather into a body with an inside: a vesicle, a droplet, a particle |
+| `keeping` | a body or a set of reactions keeps or rebuilds itself while its material is replaced, and is not copied |
+| `copied` | an entity is made again from other material because one like it was there |
+| `variation` | copies differ, the differences are copied, and which kinds persist depends on them |
+| `lineage` | a body keeps itself and is copied with variation, generation after generation |
+
+| Mark | How far the step is shown |
+| --- | --- |
+| `earth` | found on the Earth, and by its source formed there without living things |
+| `space` | found in material from beyond the Earth |
+| `laboratory` | made in a laboratory with nothing that a living thing made |
+| `with-life` | shown only with something that a living thing made |
+| `calculation` | holds by arithmetic or in a model; no process was observed |
+| `not-shown` | its source says that it has not been done |
+
+| Step | Shown | Claims |
+| --- | --- | --- |
+| `atom` | `calculation` | [C-0017](claims/C-0017.md) By its formula the repeating unit of cellulose is 44.45 percent carbon by mass, and that of polygalacturonic acid 40.92 percent<br>[C-0023](claims/C-0023.md) By formula, hydrogen cyanide is 44.44 percent carbon by mass beside the 44.45 of cellulose, formaldehyde 40.00 as glucose is, and methane 74.87 beside the 74.9… |
+| `one-carbon` | | No claim is placed here. |
+| `small-compounds` | | No claim is placed here. |
+| `chains` | | No claim is placed here. |
+| `bodies` | | No claim is placed here. |
+| `keeping` | `with-life` | [C-0010](claims/C-0010.md) In the two coprecipitates richest in carbon, about a third of the iron is new after five weeks at the highest dose, and diffraction still finds 85 and 94 perce… |
+| `copied` | | No claim is placed here. |
+| `variation` | | No claim is placed here. |
+| `lineage` | | No claim is placed here. |
+
 ## State
 
 **Version 0.1.0**, released 2026-12-03.

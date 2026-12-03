@@ -7,6 +7,7 @@
     python research.py work                      who can move what: the partition by `needs`
     python research.py new claim "TITLE"         a new record from its template, with the next identifier
     python research.py set T-0001 status done    change one field; undone if the validator refuses it
+    python research.py set C-0001 step chains shown laboratory    several fields that have to change together
     python research.py check C-0001              run the tests a claim names as its evidence
 
 Reach for this before writing a throwaway script.
@@ -61,6 +62,8 @@ def cmd_context(args):
             print("source %s: %s, read as: %s" % (i, t["fields"].get("bibkey") if t else "?",
                                                  t["fields"].get("reading_level") if t else "?"))
         print("against its source: %s" % f.get("statement_check", ""))
+        if f.get("step"):
+            print("on the road: %s, shown: %s" % (f["step"], f.get("shown", "")))
         for e in R.aslist(rec, "evidence"):
             print("evidence: %s" % e)
         if f.get("proof"):
@@ -133,11 +136,12 @@ def _set_field(rel, key, value, kind):
 
 
 def cmd_set(args):
-    if len(args) != 3:
-        sys.exit("usage: python research.py set ID FIELD VALUE")
+    if len(args) < 3 or len(args) % 2 == 0:
+        sys.exit("usage: python research.py set ID FIELD VALUE [FIELD VALUE ...]")
     rec = _get(args[0])
     before = R.read_text(R.path(rec["path"]))
-    _set_field(rec["path"], args[1], args[2], rec["kind"])
+    for i in range(1, len(args), 2):
+        _set_field(rec["path"], args[i], args[i + 1], rec["kind"])
     state = check.run(generated=False)
     if state.errors:
         R.write_text(R.path(rec["path"]), before)
@@ -147,7 +151,8 @@ def cmd_set(args):
         return 1
     for name in generate.write():
         print("wrote %s" % name)
-    print("%s: %s is now %s" % (rec["id"], args[1], args[2]))
+    for i in range(1, len(args), 2):
+        print("%s: %s is now %s" % (rec["id"], args[i], args[i + 1]))
     return 0
 
 

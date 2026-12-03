@@ -8,6 +8,12 @@ This is a research compendium. What the project knows is held in records, one fi
 
 The full formulation, with what is assumed and what would refute it, is in [`HYPOTHESIS.md`](HYPOTHESIS.md).
 
+## The road, step by step
+
+A claim that shows a step of the road carries the step and a mark of how far the step is shown. [A decision](decisions/D-0004.md) defines both. The tables are computed from those two fields: the steps, the marks, and the claims that stand at each. A step shown in a laboratory is not thereby one that goes on anywhere, and steps shown apart are not thereby a chain.
+
+<!-- table: road -->
+
 ## State
 
 <!-- state -->

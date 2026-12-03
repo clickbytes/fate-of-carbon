@@ -203,6 +203,10 @@ MORE = [
                                    read(r, "tools/readme-template.md") + "\n<!-- table: clues -->\n"),
      "tools/readme-template.md"),
     ("evidence", lambda r: claim(r, "proof:", "proof: proofs/C-9001.md"), "claims/C-9001.md"),
+    # The road of D-0004: a step that is not one of its steps, and a step without the mark of how far it is shown.
+    ("fields", lambda r: claim(r, "proof:", "proof:\nstep: ladder\nshown: laboratory"), "claims/C-9001.md"),
+    ("fields", lambda r: claim(r, "proof:", "proof:\nstep: chains"), "claims/C-9001.md"),
+    ("fields", lambda r: claim(r, "proof:", "proof:\nshown: earth"), "claims/C-9001.md"),
 ]
 
 

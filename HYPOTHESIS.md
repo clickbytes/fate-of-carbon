@@ -48,6 +48,9 @@ What can be ended here is a part of the scenario:
 
 Each term is defined once, where it is introduced. When a word has several meanings that the evidence can reach separately, name them here and make every claim say which one it reaches.
 
+- *The road*, its *steps* and the *marks* that say how far a step is shown are defined by the decision D-0004: `atom`, `one-carbon`, `small-compounds`, `chains`, `bodies`, then two branches, `keeping` and `copied` with `variation`, and `lineage`, which needs both. A claim that shows a step says which, and carries the mark of what was supplied to it.
+- *Made by a living thing* is said of a compound, an enzyme or a cell as it was supplied to an experiment or found in a sample, and never of atoms (D-0004).
+- *Copied* is said of an entity that is made again from other material because one like it was there. A claim says what does the copying, the entity itself or something supplied, and how many forms the entity could have had (D-0004).
 - *Carbon share*, *unit observed*, *kept through exchange*, *structure* and *function* are defined by the decision D-0002. A claim says which of structure and function it reaches.
 
 ## What remains

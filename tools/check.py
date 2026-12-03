@@ -27,7 +27,7 @@ MARKERS = generate.MARKERS
 MARKER_RE = generate.ANY_MARKER_RE
 
 # What the README template must carry, so that every part of the page has its computed source.
-README_MARKERS = ["statement", "state", "now", "overturned", "standing", "open", "versions"]
+README_MARKERS = ["statement", "table: road", "state", "now", "overturned", "standing", "open", "versions"]
 # A template states a form and no judgement. This is a lint for the common words of a verdict, not a proof.
 JUDGEMENT = re.compile(r"\b(best|better|worse|excellent|robust|significant(ly)?|promising|novel|important|strong(ly)?|"
                        r"remarkable|breakthrough|state-of-the-art|groundbreaking|convincing|proven|unprecedented)\b", re.I)
@@ -85,6 +85,9 @@ def check_fields(s):
             if key in f and f[key] not in allowed:
                 s.err("fields", r["path"], "%s is '%s'; it is one of: %s"
                       % (key, f[key], ", ".join(allowed)))
+        if r["kind"] == "claim" and bool(f.get("step")) != bool(f.get("shown")):
+            s.err("fields", r["path"], "a claim placed on the road carries both 'step' and 'shown'; "
+                  "a claim that shows no step carries neither")
         if not f.get("title"):
             s.err("fields", r["path"], "the title is empty")
         for key in ("introduced", "raised"):

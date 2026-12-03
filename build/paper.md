@@ -29,6 +29,44 @@ The hypothesis is the parent's, that life may still be arising on the Earth, and
 | [D-0001](../decisions/D-0001.md) | The project is kept as a research compendium of records, with one validator and generated views | 2026-12-03 |
 | [D-0002](../decisions/D-0002.md) | How a carbon share is stated, and what counts as a property kept through exchange | 2026-12-03 |
 | [D-0003](../decisions/D-0003.md) | The hypothesis is the parent's, and the repository follows carbon atom by atom along the road to an entity that is copied and to a material that rebuilds itself | 2026-12-04 |
+| [D-0004](../decisions/D-0004.md) | The steps of the road from the carbon atom, and the marks that say how far a step is shown | 2026-12-04 |
+
+### 1.2 The road, step by step
+
+The steps of the road and the marks that say how far a step is shown are defined by the decision D-0004. The third table below places each claim that shows a step, by the words of its source. It is a table of what has been read, and no map of what exists: a step with no claim has not been read, which is not the same as a step that nobody has shown.
+
+| Step | What happens to the carbon |
+| --- | --- |
+| `atom` | the atom itself: what carbon can bond to, counted by formula |
+| `one-carbon` | a compound of a single carbon atom forms, other than carbon dioxide |
+| `small-compounds` | carbon is joined to carbon in a small compound: an amino acid, a sugar, a base, a fatty acid |
+| `chains` | small compounds are joined in a row, giving off water: a peptide, a strand of nucleotides |
+| `bodies` | compounds gather into a body with an inside: a vesicle, a droplet, a particle |
+| `keeping` | a body or a set of reactions keeps or rebuilds itself while its material is replaced, and is not copied |
+| `copied` | an entity is made again from other material because one like it was there |
+| `variation` | copies differ, the differences are copied, and which kinds persist depends on them |
+| `lineage` | a body keeps itself and is copied with variation, generation after generation |
+
+| Mark | How far the step is shown |
+| --- | --- |
+| `earth` | found on the Earth, and by its source formed there without living things |
+| `space` | found in material from beyond the Earth |
+| `laboratory` | made in a laboratory with nothing that a living thing made |
+| `with-life` | shown only with something that a living thing made |
+| `calculation` | holds by arithmetic or in a model; no process was observed |
+| `not-shown` | its source says that it has not been done |
+
+| Step | Shown | Claims |
+| --- | --- | --- |
+| `atom` | `calculation` | [C-0017](../claims/C-0017.md) By its formula the repeating unit of cellulose is 44.45 percent carbon by mass, and that of polygalacturonic acid 40.92 percent<br>[C-0023](../claims/C-0023.md) By formula, hydrogen cyanide is 44.44 percent carbon by mass beside the 44.45 of cellulose, formaldehyde 40.00 as glucose is, and methane 74.87 beside the 74.9… |
+| `one-carbon` | | No claim is placed here. |
+| `small-compounds` | | No claim is placed here. |
+| `chains` | | No claim is placed here. |
+| `bodies` | | No claim is placed here. |
+| `keeping` | `with-life` | [C-0010](../claims/C-0010.md) In the two coprecipitates richest in carbon, about a third of the iron is new after five weeks at the highest dose, and diffraction still finds 85 and 94 perce… |
+| `copied` | | No claim is placed here. |
+| `variation` | | No claim is placed here. |
+| `lineage` | | No claim is placed here. |
 
 ## 2. Claims and their evidence
 

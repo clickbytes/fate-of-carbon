@@ -34,6 +34,7 @@ Whoever you are, a person or an agent, read this before changing anything. Why e
 - **Novelty is recorded honestly**: `known`, `reformulation`, `new` (not found in a literature search the record describes; not a claim of priority) or `unknown` (no search yet). Most mechanisms have precedents.
 - **Do not introduce a parameter only to fit an expected result.**
 - **Never add a claim to the manuscript prose.** Add the record; the table follows.
+- **A claim that shows a step of the road carries two fields, `step` and `shown`**, both or neither, with the values of the decision D-0004. It is placed by the words of its source, quoted in the claim. `python research.py set C-NNNN step chains shown laboratory` sets the two together; the table of the road is generated from them.
 
 ## How sources and numbers are handled
 

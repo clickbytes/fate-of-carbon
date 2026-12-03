@@ -20,6 +20,7 @@ Records are the source of truth; the tables of the paper, the README and the lis
 - Set `type` and `status` together: an input is `assumption` / `assumed`; a proved result is `derived` and names its `proof`; a result verified by a test is `checked`, `computed` or `reproduced` and names its `evidence` as `tests/file.py::test_name`.
 - **Compare it with its source before recording it.** `statement_check` is `found`, `found in part`, `differs`, `not found` or `not compared`, and *Against the source* says what text it was compared with and what in the statement is not there. `not compared` is honest; `found` on a guess is not. A source read only as an abstract supports the abstract's words and nothing more.
 - Write *What would end it* now, before any result.
+- If the claim shows a step of the road, give it `step` and `shown`, both, with the values of the decision D-0004, and quote the words of the source that place it. A claim about data, a model or a share shows no step and carries neither.
 - Record `novelty` honestly; `new` needs a literature search described in the record.
 
 ## Changing a record

@@ -27,6 +27,29 @@ DIRECTIONS = ["for", "against", "neutral"]
 # at least as an extract.
 READ_ENOUGH = ["fulltext", "abstract", "extract"]
 
+# The road that carbon is followed along, in the order of the decision D-0004, and the marks that say how
+# far a step is shown. A claim that shows a step carries both in its fields `step` and `shown`; a claim that
+# shows none carries neither. The glosses are a short form of the decision, which governs.
+STEPS = [
+    ("atom", "the atom itself: what carbon can bond to, counted by formula"),
+    ("one-carbon", "a compound of a single carbon atom forms, other than carbon dioxide"),
+    ("small-compounds", "carbon is joined to carbon in a small compound: an amino acid, a sugar, a base, a fatty acid"),
+    ("chains", "small compounds are joined in a row, giving off water: a peptide, a strand of nucleotides"),
+    ("bodies", "compounds gather into a body with an inside: a vesicle, a droplet, a particle"),
+    ("keeping", "a body or a set of reactions keeps or rebuilds itself while its material is replaced, and is not copied"),
+    ("copied", "an entity is made again from other material because one like it was there"),
+    ("variation", "copies differ, the differences are copied, and which kinds persist depends on them"),
+    ("lineage", "a body keeps itself and is copied with variation, generation after generation"),
+]
+MARKS = [
+    ("earth", "found on the Earth, and by its source formed there without living things"),
+    ("space", "found in material from beyond the Earth"),
+    ("laboratory", "made in a laboratory with nothing that a living thing made"),
+    ("with-life", "shown only with something that a living thing made"),
+    ("calculation", "holds by arithmetic or in a model; no process was observed"),
+    ("not-shown", "its source says that it has not been done"),
+]
+
 KINDS = {
     "claim": {
         "folder": "claims",
@@ -40,6 +63,9 @@ KINDS = {
                        "derived", "open", "refuted", "withdrawn"],
             "novelty": ["known", "reformulation", "new", "unknown"],
             "statement_check": ["found", "found in part", "differs", "not found", "not compared"],
+            # Optional, and both or neither (D-0004).
+            "step": [name for name, _ in STEPS],
+            "shown": [name for name, _ in MARKS],
         },
         "sections": ["Statement", "Evidence", "Alternative explanation",
                      "What would end it", "Against the source"],

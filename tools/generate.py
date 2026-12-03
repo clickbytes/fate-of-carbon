@@ -22,6 +22,7 @@ A marker is a line of its own, never a string inside a sentence:
     <!-- table: claims -->      every claim with its status
     <!-- table: questions -->   the questions that are not settled
     <!-- table: decisions -->   the decisions in force
+    <!-- table: road -->        the steps of the road, and the claims placed on each by how far it is shown
 """
 
 import os
@@ -35,7 +36,7 @@ NOTE = R.GENERATED_NOTE
 AWAY = ["access", "laboratory", "field", "author", "person"]
 
 MARKERS = ["version", "status", "latest", "statement", "state", "now", "overturned", "standing", "open",
-           "versions", "table: claims", "table: questions", "table: decisions"]
+           "versions", "table: claims", "table: questions", "table: decisions", "table: road"]
 # Any marker-shaped line, known or not, so that the validator can name an unknown one.
 ANY_MARKER_RE = re.compile(r"^<!-- ([a-z]+(?:: [a-z]+)?) -->[ 	]*$", re.M)
 RECENT = 5
@@ -190,6 +191,31 @@ def table_decisions(k, base):
             out.append("| %s | %s | %s |" % (_link(r, base), _cell(f.get("title", "")), f.get("date", "")))
     if len(out) == 2:
         out.append("| | No decision is recorded yet. | |")
+    return "\n".join(out)
+
+
+def table_road(k, base):
+    """The road of the decision D-0004: its steps and marks, then one row for each step and each mark that
+    has a claim. Only a claim that stands is shown; a step with none says so."""
+    placed = [c for c in k["claim"] if c["fields"].get("step")
+              and c["fields"].get("status") not in ("refuted", "withdrawn")]
+    out = ["| Step | What happens to the carbon |", "| --- | --- |"]
+    out += ["| `%s` | %s |" % row for row in R.STEPS]
+    out += ["", "| Mark | How far the step is shown |", "| --- | --- |"]
+    out += ["| `%s` | %s |" % row for row in R.MARKS]
+    out += ["", "| Step | Shown | Claims |", "| --- | --- | --- |"]
+    for step, _ in R.STEPS:
+        here = [c for c in placed if c["fields"].get("step") == step]
+        if not here:
+            out.append("| `%s` | | No claim is placed here. |" % step)
+            continue
+        lead = "`%s`" % step
+        for mark, _ in R.MARKS:
+            group = [c for c in here if c["fields"].get("shown") == mark]
+            if group:
+                out.append("| %s | `%s` | %s |" % (lead, mark, "<br>".join(
+                    "%s %s" % (_link(c, base), _cell(_plain(c["fields"].get("title", ""), 160))) for c in group)))
+                lead = ""
     return "\n".join(out)
 
 
@@ -370,6 +396,8 @@ def render(text, k, base=""):
             return table_questions(k, base)
         if name == "table: decisions":
             return table_decisions(k, base)
+        if name == "table: road":
+            return table_road(k, base)
         raise ValueError("unknown marker '%s'" % name)
     return re.sub(r"^<!-- (%s) -->[ \t]*$" % "|".join(re.escape(m) for m in MARKERS), swap, text, flags=re.M)
 
@@ -468,6 +496,7 @@ def brief(k):
     standing = [c for c in k["claim"] if c["fields"].get("status") not in ("refuted", "withdrawn")]
     out += ["- %s · %s, %s · %s" % (_link(c, base), c["fields"].get("type"), c["fields"].get("status"),
                                    _plain(R.section(c["body"], "Statement"), 260)) for c in standing] or ["Nothing yet."]
+    out += ["", "## The road, step by step", "", table_road(k, base)]
     out += ["", "## Open questions", "", table_questions(k, base), "", "## Iterations under way", ""]
     running = ["- %s · %s · %s · on %s" % (_link(i, base), i["fields"].get("status"),
                                           R.one_line(i["fields"].get("title", "")), i["fields"].get("question", ""))
