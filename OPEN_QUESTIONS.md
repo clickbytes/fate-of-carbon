@@ -48,9 +48,45 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 ## Q-0008 · Is there a sample in which the carbon compounds made without life are not spread over all that is possible: a few in quantity, or one hand over the other?
 
-**Status:** proposed · **Needs:** author, data · [record](questions/Q-0008.md)
+**Status:** open · **Needs:** data · [record](questions/Q-0008.md)
 
 **What would close it.** A recorded search, with its queries, dates and counts, for measurements of how the compounds of carbon are distributed, meaning how many kinds, how unevenly, and which hand, in samples from which life is shut out or in which it is counted: meteorites and samples returned from asteroids; rocks and fluids where water alters rock; syntheses in the laboratory. Each source is recorded with how far it was read, the unit observed, and how its authors kept out or counted what living things add. It is answered *yes* by one such sample whose source reports a distribution narrowed to a few compounds or to one hand, and does not put that down to contamination or to what the analysis was able to see. It is answered *no, for a kind of setting* by sources read in full that report the spread for that kind. An analysis that looked only for the compounds of living things can answer neither way, since the looking does the narrowing; the abstract on the meteorite says that the analyses before it were of that sort. A narrowing has ordinary causes that are no step toward anything, such as one mineral favouring one reaction. An answer of *yes* names the cause its source gives.
+
+## Q-0009 · From the carbon atom on, how far is each step of the road shown, and where does the showing first need something that a living thing made?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0009.md)
+
+**What would close it.** For each of the nine steps of D-0004: at least one claim placed by the words of a source that was read at least as an abstract, or a recorded search that found none. And, on each of the two branches, the naming of the first step that has no claim marked `earth`, `space` or `laboratory`. It is answered at the level of its reading. A reading of abstracts answers it for what the abstracts say, and a later reading in full may move a mark, which D-0004 allows.
+
+## Q-0010 · Which steps of the road go on somewhere on the Earth of today, at what rate, and what removes their products there?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0010.md)
+
+**What would close it.** For each step that has a claim marked `laboratory` or `space`: a source that measures the product of that step, or the conditions its route needs, in a named place on the Earth of today, with an amount or a rate and its denominator; or a recorded search that found none. And for each product so found, a measured rate of its removal in that place, or the statement that none was found, with the queries. A step is answered *going on* when a claim marked `earth` gives it a place and a date. It is answered *not known to go on* when the search is recorded and empty. It is answered *against* only by a measured negative: the conditions measured and found absent, or the removal measured and found faster than the making.
+
+## Q-0011 · Has one experiment, or one place, carried material through two neighbouring steps of the road?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0011.md)
+
+**What would close it.** For each pair of neighbouring steps of D-0004: a source in which the product of the first step, as it was made there and not purified by hand, was the starting material of the second; or a recorded search that found none. The pairs are: one carbon atom to small compounds, small compounds to chains, small compounds to bodies, chains or bodies to keeping, chains to copied, copied to variation. For a pair it is answered *shown* by one such source read at least as an abstract, and *not found* by the recorded search. It is answered *against* for a pair only as C-0024 says: by conditions that every known route to the second step needs and under which the product of the first is measured not to last.
+
+## Q-0012 · What is the smallest entity known to be copied, counted in carbon atoms, and what does its copying take from outside it?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0012.md)
+
+**What would close it.** A table computed from published sequences and formulas, by a script with a test, giving the number of carbon atoms of: the smallest entity known to be copied inside cells; the smallest copied in a vessel by an enzyme that a living thing made; the smallest that is copied with no enzyme; and, beside them, the largest compound and the longest chain reported as formed without living things. Each row names what its copying, or its forming, was supplied with. The count of atoms of a strand is made from its sequence, as C-0026 allows.
+
+## Q-0013 · Is there a material with nothing in it that a living thing made, that keeps or rebuilds itself while its material is replaced?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0013.md)
+
+**What would close it.** A claim at `keeping` marked `earth`, `space` or `laboratory`, in which what is kept is a function and not only a structure, under the conditions of D-0002: the composition, the exchange and what is kept measured on the same samples, and the exchange traced or the rebuilding observed. Or a recorded search that found none. For a material that holds carbon, the same material without it is asked for beside it (Q-0007).
+
+## Q-0014 · What singles out carbon among the elements: the number of forms its compounds can take, or that the forms last?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0014.md)
+
+**What would close it.** A count, by a script with a test, of the skeletons of n atoms for an atom that bonds to at most four others beside one that bonds to at most three and one that bonds to at most two, to a stated n. And a table, from a source that was read, of the strengths of the bonds that carbon makes with itself and with hydrogen, oxygen and nitrogen, beside those of silicon, with what is measured of how long each lasts in water. It is answered for the number of forms if the counts differ by orders of magnitude at the sizes of small compounds. It is answered for the lasting if they do not and the measured strengths and rates differ. A count of skeletons leaves out rings, double bonds, the other elements and the two hands of a molecule, and the answer says so.
 
 ## Settled
 

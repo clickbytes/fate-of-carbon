@@ -9,12 +9,12 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 26: 6 assumed, 6 checked, 1 reproduced, 10 computed, 1 open, 2 refuted |
-| Questions | 7 open or proposed, of 8 |
+| Questions | 13 open or proposed, of 14 |
 | Decisions | 4 in force, 0 superseded |
 | Iterations | 1: 1 closed |
 | Sources | 11: 2 fulltext, 4 abstract, 5 extract |
-| Open tasks | 14, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 27 neutral |
+| Open tasks | 13, of which 7 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 28 neutral |
 
 ## What has been overturned
 
@@ -93,7 +93,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0005](../questions/Q-0005.md) | Has the carbon of the particles themselves been measured, per mass, for either of the two groups the prompt names? | open | data | A recorded search: the indexes, the queries with their dates and counts, and how far each hit was read. It is answered *yes* by a carbon content of particles of either group with its numerator, its denominator of mass,… |
 | [Q-0006](../questions/Q-0006.md) | Is there a second system, of another kind than iron oxyhydroxide with organic matter, in which the carbon of the objects, a traced exchange and what is kept were measured on the same samples? | open | data | As for Q-0003. It is answered *yes* by one further system whose open data give the carbon of the objects stated as D-0002 requires, an exchange traced by a label and a kept property, on the same samples in one experimen… |
 | [Q-0007](../questions/Q-0007.md) | Does keeping a form through an exchange need the organic carbon: does a solid of the same kind without it, or with another substance in its place, keep the same form? | open | data | For iron oxyhydroxides, which is the one system the records hold: 1. the studies of solids without organic matter in which the exchange of iron was traced by a label and the form read on the same samples, recorded as so… |
-| [Q-0008](../questions/Q-0008.md) | Is there a sample in which the carbon compounds made without life are not spread over all that is possible: a few in quantity, or one hand over the other? | proposed | author, data | A recorded search, with its queries, dates and counts, for measurements of how the compounds of carbon are distributed, meaning how many kinds, how unevenly, and which hand, in samples from which life is shut out or in… |
+| [Q-0008](../questions/Q-0008.md) | Is there a sample in which the carbon compounds made without life are not spread over all that is possible: a few in quantity, or one hand over the other? | open | data | A recorded search, with its queries, dates and counts, for measurements of how the compounds of carbon are distributed, meaning how many kinds, how unevenly, and which hand, in samples from which life is shut out or in… |
+| [Q-0009](../questions/Q-0009.md) | From the carbon atom on, how far is each step of the road shown, and where does the showing first need something that a living thing made? | open | data | For each of the nine steps of D-0004: at least one claim placed by the words of a source that was read at least as an abstract, or a recorded search that found none. And, on each of the two branches, the naming of the f… |
+| [Q-0010](../questions/Q-0010.md) | Which steps of the road go on somewhere on the Earth of today, at what rate, and what removes their products there? | open | data | For each step that has a claim marked `laboratory` or `space`: a source that measures the product of that step, or the conditions its route needs, in a named place on the Earth of today, with an amount or a rate and its… |
+| [Q-0011](../questions/Q-0011.md) | Has one experiment, or one place, carried material through two neighbouring steps of the road? | open | data | For each pair of neighbouring steps of D-0004: a source in which the product of the first step, as it was made there and not purified by hand, was the starting material of the second; or a recorded search that found non… |
+| [Q-0012](../questions/Q-0012.md) | What is the smallest entity known to be copied, counted in carbon atoms, and what does its copying take from outside it? | open | data | A table computed from published sequences and formulas, by a script with a test, giving the number of carbon atoms of: the smallest entity known to be copied inside cells; the smallest copied in a vessel by an enzyme th… |
+| [Q-0013](../questions/Q-0013.md) | Is there a material with nothing in it that a living thing made, that keeps or rebuilds itself while its material is replaced? | open | data | A claim at `keeping` marked `earth`, `space` or `laboratory`, in which what is kept is a function and not only a structure, under the conditions of D-0002: the composition, the exchange and what is kept measured on the… |
+| [Q-0014](../questions/Q-0014.md) | What singles out carbon among the elements: the number of forms its compounds can take, or that the forms last? | open | data | A count, by a script with a test, of the skeletons of n atoms for an atom that bonds to at most four others beside one that bonds to at most three and one that bonds to at most two, to a stated n. And a table, from a so… |
 
 ## Iterations under way
 
@@ -107,7 +113,6 @@ None.
 - [T-0006](../tasks/T-0006.md) · blocked · needs access · Open Table 1 of Bratbak and Dundas 1984, which a person with a browser can
 - [T-0009](../tasks/T-0009.md) · decide · needs author · Whether anything found here is carried back to the parent project
 - [T-0010](../tasks/T-0010.md) · decide · needs author · Whether the repository is made public, and what then becomes of the tables read from supplements under a non-commercial licence
-- [T-0011](../tasks/T-0011.md) · decide · needs author · Which system the second iteration takes, and what its samples are chosen by
 - [T-0013](../tasks/T-0013.md) · decide · needs author · Whether the programme takes a rule for when it ends, and which
 
 ## Latest released changes

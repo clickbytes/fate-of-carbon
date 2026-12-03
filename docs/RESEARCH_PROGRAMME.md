@@ -50,3 +50,17 @@ They are to be compared on one measurable property if the data allow it. If they
 | the deliverables | the *Result*, *Decision* and *What it opens* sections of the iteration; the report to the author is given in conversation and is not a file here |
 
 The predictions of the first iteration as they were stamped, and its first report of results as it was written, are in [iteration-1/](iteration-1/README.md).
+
+## The change of direction of 4 December 2026
+
+Everything above describes the programme that the prompt of 3 December 2026 set. On 4 December 2026 the author changed the direction and the character of the repository. The author's words are kept as typed in the record of the first question, [Q-0001](../questions/Q-0001.md), and the decision is [D-0003](../decisions/D-0003.md). The prompt stays as it is, and its tasks stay as records.
+
+| | Under the prompt | Since the change |
+| --- | --- | --- |
+| The hypothesis | none adopted | the parent's, that life may still be arising on the Earth, held loosely |
+| The object | natural structures that keep a function while their material is exchanged | the road that carbon takes, atom by atom, from compounds of a single carbon atom to an entity that is copied and to a material that rebuilds itself |
+| The question of the programme | whether a share of carbon picks out such structures ([Q-0002](../questions/Q-0002.md)) | how far each step of the road is shown, and where the showing first needs something that a living thing made ([Q-0009](../questions/Q-0009.md)) |
+| The unit | an object, a preparation or a water ([D-0002](../decisions/D-0002.md)) | the atom; the earlier decision still governs a share of carbon |
+| The part of the parent it works on | its search for structures that keep a function | the chain that its Lines 1 and 2 hold in twelve clues, of which it says that it was seen link by link and never whole |
+
+The steps of the road and the marks that say how far a step is shown are defined by [D-0004](../decisions/D-0004.md). The questions that the change opens are Q-0009 to Q-0014, and the order in which they are to be taken is in [HYPOTHESIS.md](../HYPOTHESIS.md). The questions of the prompt stay open behind them, as questions about one step of the road.

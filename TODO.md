@@ -10,7 +10,6 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0005](tasks/T-0005.md) · Whether to ask the authors of the lake paper how the series of five concentrations was run · needs author, person · raised in 0.1.0
 - [T-0009](tasks/T-0009.md) · Whether anything found here is carried back to the parent project · needs author · raised in 0.1.0
 - [T-0010](tasks/T-0010.md) · Whether the repository is made public, and what then becomes of the tables read from supplements under a non-commercial licence · needs author · raised in 0.1.0
-- [T-0011](tasks/T-0011.md) · Which system the second iteration takes, and what its samples are chosen by · needs author · raised in 0.1.0
 - [T-0013](tasks/T-0013.md) · Whether the programme takes a rule for when it ends, and which · needs author · raised in 0.2.0
 
 ## Work the project can do unaided
@@ -33,4 +32,4 @@ Nothing.
 
 ## Closed
 
-None.
+1 superseded.
