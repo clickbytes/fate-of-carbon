@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.1.0** · a research programme, not peer reviewed
+**Version 0.2.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 26: 6 assumed, 6 checked, 1 reproduced, 10 computed, 1 open, 2 refuted |
 | Questions | 13 open or proposed, of 14 |
 | Decisions | 4 in force, 0 superseded |
-| Iterations | 1: 1 closed |
+| Iterations | 2: 1 running, 1 closed |
 | Sources | 11: 2 fulltext, 4 abstract, 5 extract |
 | Open tasks | 13, of which 7 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 28 neutral |
@@ -103,7 +103,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0002](../iterations/I-0002.md) · running · From the carbon atom on, how far is each step of the road shown, and where does the showing first need something that a living thing made? · on Q-0009
 
 ## What waits for a decision or for someone outside
 

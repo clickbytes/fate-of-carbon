@@ -50,7 +50,7 @@ A claim that shows a step of the road carries the step and a mark of how far the
 
 ## State
 
-**Version 0.1.0**, released 2026-12-03.
+**Version 0.2.0**, in progress, draft: this is not a release. The last released version is 0.1.0, on 2026-12-03.
 
 ## What is happening now
 
@@ -58,9 +58,10 @@ A claim that shows a step of the road carries the step and a mark of how far the
   - Question: [Q-0003](questions/Q-0003.md) Outside marine microgels, is there a system in which the carbon of the objects, the exchange of their material and what they keep were measured on the same samples?
   - Decision: Q-0003 is answered *yes*.
   - Direction of its changes: neutral
-- Recommended next: [Q-0009](questions/Q-0009.md) From the carbon atom on, how far is each step of the road shown, and where does the showing first need something that a living thing made?
+- Under way: [I-0002](iterations/I-0002.md) From the carbon atom on, how far is each step of the road shown, and where does the showing first need something that a living thing made? · running · on the branch `version/0.2`
+- Recommended next: [Q-0010](questions/Q-0010.md) Which steps of the road go on somewhere on the Earth of today, at what rate, and what removes their products there?
   - Needs: data
-  - To be worked on the branch `version/0.2`
+  - To be worked on the branch `version/0.3`
 
 ## What has been overturned
 

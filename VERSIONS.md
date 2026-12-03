@@ -8,4 +8,4 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0.1.0 | 2026-12-03 | [I-0001](iterations/I-0001.md) | Q-0003 Outside marine microgels, is there a system in which the carbon of the objects, the exchange of their material and what they keep were measured on the same samples? | Q-0003 is answered *yes*. | no | neutral | [v0.1.0](https://github.com/clickbytes/fate-of-carbon/tree/v0.1.0) | [notes](https://github.com/clickbytes/fate-of-carbon/releases/tag/v0.1.0) |
 
-No version is in progress.
+In progress: version 0.2.0, on the branch `version/0.2`; not released.
