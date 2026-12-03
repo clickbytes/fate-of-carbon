@@ -52,6 +52,14 @@ Each reads committed working tables under `data/` and nothing else, so it runs o
 
 C-0001, C-0002 and C-0006 are statements of absence and rest on the searches of `absences.py` above. C-0018 and C-0019 have no calculation. C-0021 and C-0022 are predictions of the first iteration that failed: the tests they name are those of C-0004, and of C-0012 and C-0013.
 
+### The calculation of the second iteration
+
+It reads no input: the formulas of its ten compounds are typed in the script, from general knowledge. `tests/test_calculations.py` regenerates its one table and compares it with the saved file.
+
+| Claim | Script | Inputs | Command | What a run verifies |
+| --- | --- | --- | --- | --- |
+| C-0067, the balances of formulas | `formula_balance.py` | none | `python analysis/formula_balance.py` | `results/formula-balances.csv`, one row for each balance, with what is left over where one does not hold. The test holds each of the seven balances and the waters given off, compares the reader of formulas with that of `formula_carbon.py`, and builds three balances that have to fail |
+
 
 ## Simulations
 

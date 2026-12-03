@@ -58,7 +58,7 @@ The steps of the road and the marks that say how far a step is shown are defined
 
 | Step | Shown | Claims |
 | --- | --- | --- |
-| `atom` | `calculation` | [C-0017](../claims/C-0017.md) By its formula the repeating unit of cellulose is 44.45 percent carbon by mass, and that of polygalacturonic acid 40.92 percent<br>[C-0023](../claims/C-0023.md) By formula, hydrogen cyanide is 44.44 percent carbon by mass beside the 44.45 of cellulose, formaldehyde 40.00 as glucose is, and methane 74.87 beside the 74.9… |
+| `atom` | `calculation` | [C-0017](../claims/C-0017.md) By its formula the repeating unit of cellulose is 44.45 percent carbon by mass, and that of polygalacturonic acid 40.92 percent<br>[C-0023](../claims/C-0023.md) By formula, hydrogen cyanide is 44.44 percent carbon by mass beside the 44.45 of cellulose, formaldehyde 40.00 as glucose is, and methane 74.87 beside the 74.9…<br>[C-0067](../claims/C-0067.md) By formula, adenine holds the atoms of five hydrogen cyanides, ribose of five formaldehydes, glycine of one of each with a water, and a nucleotide of its base,… |
 | `one-carbon` | `earth` | [C-0044](../claims/C-0044.md) Methane dissolved in the fluids that vent at the Lost City field has isotopes that fit its formation without living things (abstract of Proskurowski and others… |
 |  | `space` | [C-0043](../claims/C-0043.md) Samples brought back from the asteroid Bennu hold formaldehyde (abstract of Glavin and others 2025) |
 |  | `laboratory` | [C-0046](../claims/C-0046.md) Carbon dioxide and hydrogen in alkaline water at 100 °C, on any of three minerals of hydrothermal vents, give formate at up to 200 millimolar, with methanol an… |
@@ -147,6 +147,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0064](../claims/C-0064.md) | A viroid, a strand of RNA that codes for no protein and is copied by the enzymes of the plant it infects, is copied with one error in 400 units, the highest rate reported for any biological entity (abstract of Gago and others 2009) | observation | reported | known | found |
 | [C-0065](../claims/C-0065.md) | Prions, proteins that pass on a fold and hold no nucleic acid, vary and are selected: populations grown from one become mixed, and which kind prevails follows the surroundings (abstract of Li and others 2010) | observation | reported | known | found |
 | [C-0066](../claims/C-0066.md) | The smallest genome with which a cell is known to grow was reached by taking genes out of a bacterium's: 473 genes in 531 thousand base pairs, 149 of them of unknown function (abstract of Hutchison and others 2016) | observation | reported | known | found |
+| [C-0067](../claims/C-0067.md) | By formula, adenine holds the atoms of five hydrogen cyanides, ribose of five formaldehydes, glycine of one of each with a water, and a nucleotide of its base, its sugar and phosphoric acid less two waters | computation | computed | known | not compared |
 
 ## 3. What is open
 

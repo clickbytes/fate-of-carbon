@@ -1,4 +1,4 @@
-"""The calculations of the first iteration.
+"""The calculations of the first iteration, and the balances of formulas of the second.
 
 Every calculation reads committed working tables and nothing else, so all of this runs wherever the repository
 is cloned, with no input fetched. Three things are checked:
@@ -17,13 +17,14 @@ import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "analysis"))
+import formula_balance  # noqa: E402
 import formula_carbon  # noqa: E402
 import iron_exchange  # noqa: E402
 import lake_dose  # noqa: E402
 import rank_statistics  # noqa: E402
 import water_chemistry  # noqa: E402
 
-MODULES = (lake_dose, water_chemistry, iron_exchange, formula_carbon)
+MODULES = (lake_dose, water_chemistry, iron_exchange, formula_carbon, formula_balance)
 _made = {}
 
 
@@ -116,9 +117,49 @@ class Measures(unittest.TestCase):
 
 class Tables(unittest.TestCase):
     def test_every_table_of_results_is_what_its_script_gives(self):
-        self.assertEqual(len(made()), 18)
+        self.assertEqual(len(made()), 19)
         for name, text in made().items():
             self.assertEqual(text, saved("analysis/results/" + name), name)
+
+
+class Balances(unittest.TestCase):
+    def test_the_counter_of_atoms_reads_a_formula_as_written(self):
+        self.assertEqual(formula_balance.count("H3PO4"), {"H": 3, "P": 1, "O": 4})
+        # A second reader of formulas, written for the first iteration, gives the same counts.
+        for formula in ("C6H10O5", "C2H5NO2", "HCN", "CH2O"):
+            self.assertEqual(formula_balance.count(formula), formula_carbon.atoms(formula), formula)
+        with self.assertRaises(ValueError):
+            formula_balance.count("(CH2O)5")
+        self.assertEqual(formula_balance.written({"O": 7, "P": 1, "N": 5, "H": 14, "C": 10}), "C10H14N5O7P")
+
+    def test_a_balance_that_does_not_hold_is_seen_not_to(self):
+        # Guanine is adenine with one oxygen more: five hydrogen cyanides leave that oxygen unaccounted for.
+        self.assertEqual(formula_balance.left_over("C5H5N5O", [(5, "HCN")]), {"O": 1})
+        # Five formaldehydes less a water are not ribose.
+        self.assertEqual(formula_balance.left_over("C5H10O5", [(5, "CH2O"), (-1, "H2O")]), {"H": 2, "O": 1})
+        # Six hydrogen cyanides hold one of each atom too many for adenine.
+        self.assertEqual(formula_balance.left_over("C5H5N5", [(6, "HCN")]), {"C": -1, "H": -1, "N": -1})
+
+    def test_the_balances_of_formulas(self):
+        """C-0067. Each balance named in the prediction of the second iteration holds, atom for atom."""
+        rows = by(results("formula-balances.csv"), "formula", "built_from")
+        expected = [("C5H5N5", "5 HCN", "5", "0"), ("C5H10O5", "5 CH2O", "5", "0"), ("C2H5NO2", "HCN + CH2O + H2O", "2", "0"),
+                    ("C10H14N5O7P", "C5H5N5 + C5H10O5 + H3PO4 - 2 H2O", "10", "2"),
+                    ("C10H14N5O7P", "5 HCN + 5 CH2O + H3PO4 - 2 H2O", "10", "2"),
+                    ("C4H8N2O3", "2 C2H5NO2 - H2O", "4", "1"), ("C6H11N3O4", "3 C2H5NO2 - 2 H2O", "6", "2")]
+        self.assertEqual(len(rows), len(expected))
+        for formula, parts, carbon, waters in expected:
+            row = rows[(formula, parts)]
+            self.assertEqual((row["the_balance_holds"], row["left_over"]), ("yes", ""), parts)
+            self.assertEqual((row["atoms_of_the_parts"], row["carbon_atoms"], row["waters_given_off"]),
+                             (formula, carbon, waters), parts)
+        # A chain of n units holds the atoms of the n units less n - 1 waters: the two chains of the table,
+        # a chain of one, which gives off none, and the oxygen of a chain of ten.
+        self.assertEqual(formula_balance.written(formula_balance.chain("C2H5NO2", 2)), "C4H8N2O3")
+        self.assertEqual(formula_balance.written(formula_balance.chain("C2H5NO2", 3)), "C6H11N3O4")
+        self.assertEqual(formula_balance.chain("C2H5NO2", 1), formula_balance.count("C2H5NO2"))
+        ten = formula_balance.chain("C2H5NO2", 10)
+        self.assertEqual((ten["C"], ten["O"]), (20, 20 - 9))
 
 
 class Lake(unittest.TestCase):

@@ -8,7 +8,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 66: 6 assumed, 40 reported, 6 checked, 1 reproduced, 10 computed, 1 open, 2 refuted |
+| Claims | 67: 6 assumed, 40 reported, 6 checked, 1 reproduced, 11 computed, 1 open, 2 refuted |
 | Questions | 13 open or proposed, of 14 |
 | Decisions | 4 in force, 0 superseded |
 | Iterations | 2: 1 running, 1 closed |
@@ -87,6 +87,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0064](../claims/C-0064.md) · observation, reported · The abstract of Gago and others 2009 reports that a viroid of the chrysanthemum, a strand of RNA that codes for no protein and whose copying is done by the RNA polymerases of its host and by short parts of the strand that cut themselves, is copied with a muta…
 - [C-0065](../claims/C-0065.md) · observation, reported · The abstract of Li and others 2010 reports that populations of prions grown from a single one gradually became mixed, and that different kinds came to prevail under different pressures: kinds adapted to cultured cells outgrew kinds adapted to the brain when t…
 - [C-0066](../claims/C-0066.md) · observation, reported · The abstract of Hutchison and others 2016 reports that the genome of a bacterium, made by chemical synthesis, was cut down by design in three rounds to 531 thousand base pairs and 473 genes, which is smaller than the genome of any cell found in nature that re…
+- [C-0067](../claims/C-0067.md) · computation, computed · Counted by formula, each of these compounds holds exactly the atoms of the parts beside it. A part with a minus sign is given off. | Compound | Formula | Holds the atoms of | Carbon atoms | Waters given off | | --- | --- | --- | --- | --- | | adenine | C5H5N5…
 
 ## The road, step by step
 
@@ -113,7 +114,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | Step | Shown | Claims |
 | --- | --- | --- |
-| `atom` | `calculation` | [C-0017](../claims/C-0017.md) By its formula the repeating unit of cellulose is 44.45 percent carbon by mass, and that of polygalacturonic acid 40.92 percent<br>[C-0023](../claims/C-0023.md) By formula, hydrogen cyanide is 44.44 percent carbon by mass beside the 44.45 of cellulose, formaldehyde 40.00 as glucose is, and methane 74.87 beside the 74.9… |
+| `atom` | `calculation` | [C-0017](../claims/C-0017.md) By its formula the repeating unit of cellulose is 44.45 percent carbon by mass, and that of polygalacturonic acid 40.92 percent<br>[C-0023](../claims/C-0023.md) By formula, hydrogen cyanide is 44.44 percent carbon by mass beside the 44.45 of cellulose, formaldehyde 40.00 as glucose is, and methane 74.87 beside the 74.9…<br>[C-0067](../claims/C-0067.md) By formula, adenine holds the atoms of five hydrogen cyanides, ribose of five formaldehydes, glycine of one of each with a water, and a nucleotide of its base,… |
 | `one-carbon` | `earth` | [C-0044](../claims/C-0044.md) Methane dissolved in the fluids that vent at the Lost City field has isotopes that fit its formation without living things (abstract of Proskurowski and others… |
 |  | `space` | [C-0043](../claims/C-0043.md) Samples brought back from the asteroid Bennu hold formaldehyde (abstract of Glavin and others 2025) |
 |  | `laboratory` | [C-0046](../claims/C-0046.md) Carbon dioxide and hydrogen in alkaline water at 100 °C, on any of three minerals of hydrothermal vents, give formate at up to 200 millimolar, with methanol an… |
