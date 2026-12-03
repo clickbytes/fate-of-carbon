@@ -18,6 +18,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0004](tasks/T-0004.md) · Compute how much of the lake water's calcium and iron the binder holds at each concentration and at the lake's acidity · needs data · raised in 0.1.0
 - [T-0007](tasks/T-0007.md) · Set the mechanisms of the other materials side by side, which the prompt's second task asks and the first iteration did not do · needs data · raised in 0.1.0
 - [T-0008](tasks/T-0008.md) · Check the dependence on the surroundings, the prompt's fifth task, of which the first iteration answered one part · needs data · raised in 0.1.0
+- [T-0012](tasks/T-0012.md) · Watch the first release, and remove the note that the release pipeline was never exercised · needs data · raised in 0.1.0
 
 ## Work that needs someone or something outside
 
