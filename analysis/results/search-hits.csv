@@ -1,0 +1,161 @@
+search,occurrence,place,words_around_it
+wu-carbon,1,piece 15,"…ted by calcium and iron sulfates, silicon and aluminum oxides, sodium carbonate, and iron sulfide. Proteomic analysis indicates that the particles…"
+wu-carbon,2,piece 23,"…sides, seawater contained relatively low amounts of dissolved organic carbon (DOC; 0.547 ppm)."
+wu-carbon,3,piece 35,"…ing water was collected from various locations associated with either carbonated water (i.e., Jiaoxi hot spring, Wulai hot spring) or sulfur-conta…"
+wu-carbon,4,piece 50,"… and Wulai spring waters produced mineral particles containing sodium carbonate (Na2CO3), while YMS spring water yielded particles of iron (II) su…"
+wu-carbon,5,piece 50,"…(Fig. 6B–D), consistent with the descriptions of these hot springs as carbonated and sulfur hot springs, respectively. Other minerals were also no…"
+wu-carbon,6,piece 63,"…n). The observations presented here indicate that, in addition to the carbonate-, sulfate- and phosphate-based minerals identified earlier10,11,18…"
+wu-carbon,7,piece 65,"…t) have been described in various natural environments, including the carbonate hot springs of Viterbo in Italy45, chalcocite (Cu2S) deposits in N…"
+wu-carbon,8,piece 65,…dings which were attributed to the precipitation of amorphous calcium carbonate.
+wu-carbon,9,piece 66,"…ater spontaneously assembles to form a polymer gel containing calcium carbonate50. In the latter work, ocean water that had been filtrated through…"
+wu-carbon,10,piece 66,"…aining carbohydrates, proteins, and lipids found in seawater. Calcium carbonate crystals also formed inside the network and this process was attri…"
+wu-carbon,11,piece 74,"…using the 556 MPS multi-parameter instrument (YSI). Dissolved organic carbon (DOC), dissolved ions and trace elements were determined by the Amia …"
+wu-carbon,12,piece 80,"… ice. Aliquots were deposited onto nickel grids coated with a Formvar-carbon film, prior to drying in air under yellow fluorescent light. Dried gr…"
+wu-carbon,13,piece 86,…as before16. Pellets were treated with a solution of 25 mM ammonium bicarbonate containing 200 mM of the protein-reducing reagent dithiotreitol an…
+wu-carbon,14,piece 86,…bated for 30 min at 65 °C. Pellets were treated with 25 mM ammonium bicarbonate containing 200 mM of the protein-alkylating reagent iodothiotreito…
+wu-carbon,15,piece 106,"…u S., Heydenrych M. & Walubita L. F. Human health effects of residual carbon nanotubes and traditional water treatment chemicals in drinking water…"
+wu-carbon,16,piece 109,"…tel J. & Young J. D. Purported nanobacteria in human blood as calcium carbonate nanoparticles. Proc Natl Acad Sci USA 105, 5549–5554 (2008)."
+wu-carbon,17,piece 120,"… Membrane vesicles nucleate mineralo-organic nanoparticles and induce carbonate apatite precipitation in human body fluids. J Biol Chem 288, 30571…"
+wu-carbon,18,piece 144,"Folk R. L. SEM imaging of bacteria and nannobacteria in carbonate sediments and rocks. J Sediment Res 63, 990–999 (1993)."
+wu-carbon,19,piece 146,"Folk R. L. Nannobacteria and the precipitation of carbonates in unusual environments. Sediment Geol 126, 47–55 (1999)."
+wu-carbon,20,piece 148,Jones B. & Peng X. Amorphous calcium carbonate associated with biofilms in hot spring deposits. Sediment Geol 269…
+wu-carbon-not-carbonate,1,piece 23,"…sides, seawater contained relatively low amounts of dissolved organic carbon (DOC; 0.547 ppm)."
+wu-carbon-not-carbonate,2,piece 74,"…using the 556 MPS multi-parameter instrument (YSI). Dissolved organic carbon (DOC), dissolved ions and trace elements were determined by the Amia …"
+wu-carbon-not-carbonate,3,piece 80,"… ice. Aliquots were deposited onto nickel grids coated with a Formvar-carbon film, prior to drying in air under yellow fluorescent light. Dried gr…"
+wu-carbon-not-carbonate,4,piece 106,"…u S., Heydenrych M. & Walubita L. F. Human health effects of residual carbon nanotubes and traditional water treatment chemicals in drinking water…"
+wu-carbon-abbreviations,1,piece 23,…eawater contained relatively low amounts of dissolved organic carbon (DOC; 0.547 ppm).
+wu-carbon-abbreviations,2,piece 35,"…stics, whereas YMS water was more acidic (pH 2.99) and contained high DOC and sulfate levels (14,415 ppm and 410 ppm, respectively; Supplementa…"
+wu-carbon-abbreviations,3,piece 74,"…e 556 MPS multi-parameter instrument (YSI). Dissolved organic carbon (DOC), dissolved ions and trace elements were determined by the Amia Compa…"
+wu-elements-of-the-particles,1,piece 15,"…tes, silicon and aluminum oxides, sodium carbonate, and iron sulfide. Proteomic analysis indicates that the particles bind to proteins of bacterial, …"
+wu-elements-of-the-particles,2,piece 48,…lets were prepared for TEM observations without fixation or staining. EDX analysis was performed on the particles visualized under TEM. Nickel …
+wu-elements-of-the-particles,3,piece 49,We used energy-dispersive X-ray spectroscopy (EDX) to identify the main chemical elements found…
+wu-elements-of-the-particles,4,piece 49,We used energy-dispersive X-ray spectroscopy (EDX) to identify the main chemical elements found in the particles (Fig. …
+wu-elements-of-the-particles,5,piece 50,Powder X-ray diffraction (XRD) analysis was used to identify the chemical formulas of the mine…
+wu-elements-of-the-particles,6,piece 50,Powder X-ray diffraction (XRD) analysis was used to identify the chemical formulas of the minerals …
+wu-elements-of-the-particles,7,piece 50,…alline materials (Fig. 6A–F). Comparison of these peaks with existing XRD spectrum database indicated that each particle sample contained a mix…
+wu-elements-of-the-particles,8,piece 50,"…of diffraction peaks (Fig. 6). While minor variations were noted, the XRD results obtained were consistent with the EDX results described above…"
+wu-elements-of-the-particles,9,piece 50,"…iations were noted, the XRD results obtained were consistent with the EDX results described above (Fig. 5) and the initial chemical analysis of…"
+wu-elements-of-the-particles,10,piece 52,Powder X-ray diffraction analysis of mineral particles derived from surface waters.
+wu-elements-of-the-particles,11,piece 53,…20000 g for 2 hrs at 4 °C and the resulting pellets were prepared for X-ray diffraction analysis as described in Methods.
+wu-elements-of-the-particles,12,piece 54,Proteomic analysis of mineralo-organic particles derived from surface water
+wu-elements-of-the-particles,13,piece 55,"…morphous phases. In order to examine this possibility, we performed a proteomic analysis of the particles using a methodology that we established ear…"
+wu-elements-of-the-particles,14,piece 81,Energy-dispersive X-ray spectroscopy
+wu-elements-of-the-particles,15,piece 82,Mineral particles were prepared as above for electron microscopy. EDX spectra were obtained in triplicate with the INCA Energy Microanalysi…
+wu-elements-of-the-particles,16,piece 82,…INCA Energy Microanalysis System (Oxford Instruments). Representative EDX spectra are shown in Fig. 5.
+wu-elements-of-the-particles,17,piece 83,Powder X-ray diffraction analysis
+wu-elements-of-the-particles,18,piece 85,Proteomic analysis
+wu-elements-of-the-particles,19,piece 86,…eze-drying using a CentriVap Benchtop Vacuum Concentrator (Labconco). Proteomic analysis was performed as before16. Pellets were treated with a solut…
+wu-elements-of-the-particles,20,piece 115,Martel J. et al. Comprehensive proteomic analysis of mineral nanoparticles derived from human body fluids and …
+wu-supplement-carbon,1,line 26,"…0 | 18 | 38 | 4 | | EC (μS/cm) | 38,005 | 696 | 619 | 1,125 | 178 | | DOC (ppm) | 0.547 | 1.520 | 1.436 | 14.415 | 3.206 | | SO4 (ppm) | 1,592 …"
+wu-supplement-carbon,2,line 26,…6 | 0.0124 | 0.0081 | 0.0042 | 0.026 | | EC: electrical conductivity; DOC: dissolved organic carbon; GPS: global positioning system; ND: not de…
+wu-supplement-carbon,3,line 26,….0042 | 0.026 | | EC: electrical conductivity; DOC: dissolved organic carbon; GPS: global positioning system; ND: not detected; TP: total phosphat…
+lake-carbon,1,line 8,…rganic matter (POM) networks. This conversion from DOM to POM affects carbon transfer through microbial and particle food webs and export to sedim…
+lake-carbon,2,line 23,"…he formation of POM from DOM, influencing ecosystem processes such as carbon sedimentation and storage, and providing alternative pathways for het…"
+lake-carbon,3,line 26,Dissolved organic matter (DOM) is the main reservoir of reduced carbon in marine and freshwater ecosystems (Cole et al. 2007; Hansell et al.…
+lake-carbon,4,line 26,…ons are also more variable. The promotion of dissolved to particulate carbon has critical consequences for carbon export to sediments (Grossart an…
+lake-carbon,5,line 26,…tion of dissolved to particulate carbon has critical consequences for carbon export to sediments (Grossart and Simon 1998; de Vicente et al. 2009;…
+lake-carbon,6,line 31,"…n the ionic strength (sodium chloride, calcium chloride, or calcium bicarbonate additions) and pH altered the size and shape of humic acids. Other…"
+lake-carbon,7,line 31,…s between organic matter and major cations or trace metals can affect carbon processes such as flocculation and export rates toward the sediments …
+lake-carbon,8,line 32,Freshwater ecosystems contribute disproportionately to the global carbon cycle despite their small global surface area. Annual carbon inputs f…
+lake-carbon,9,line 32,"…e global carbon cycle despite their small global surface area. Annual carbon inputs from the terrestrial sources are about 1.9–2.7 Pg C ­y−1, of w…"
+lake-carbon,10,line 32,…ated to POM and exported to the sediments in humic lakes. The organic carbon
+lake-carbon,11,line 35,"burial in lake sediments builds a carbon pool for long-term storage (Tranvik et al. 2009), estimated to be app…"
+lake-carbon,12,line 35,"…hway could be more efficient than the microbial loop in incorporating carbon into higher trophic levels, as no carbon losses are associated with b…"
+lake-carbon,13,line 35,"…robial loop in incorporating carbon into higher trophic levels, as no carbon losses are associated with bacterial respiration. Indeed, several stu…"
+lake-carbon,14,line 35,"…e isotopes, the direct ingestion of allochthonous particulate organic carbon by zooplankton (Pulido-Villena et al. 2005; Cole et al. 2006)."
+lake-carbon,15,line 36,…culate organic matter can have implications for the export of organic carbon to sediments and its
+lake-carbon,16,line 41,"…ection. To determine fundamental variables, such as dissolved organic carbon (DOC) and cation concentrations, we collected epilimnetic water sampl…"
+lake-carbon,17,line 41,"…ed DOC using high-temperature catalytic oxidation in a Shimadzu Total Carbon Analyzer (TOC-5050, Shimadzu Corporation, Japan) with a laboratory pr…"
+lake-carbon,18,line 42,…ntary material). We gently filtered water samples through 0.22-µm polycarbonate membrane filters (pre-washed with Milli-Q water to minimize contam…
+lake-carbon,19,line 47,We re-filtered the water samples through 0.22 µm polycarbonate membrane filters (pre-washed with Milli-Q water or 0.1 mol/L hydro…
+lake-carbon,20,line 95,"…nsparent exopolymeric particles with gellike features, which enhances carbon export toward the seafloor (Passow et al. 2001; Engel et al. 2004; Gu…"
+lake-carbon,21,line 99,"…ic mine lake with high sinking velocity acting as carriers of organic carbon, microorganisms, and iron to sediments. In our study, we found a dire…"
+lake-carbon,22,line 105,…abilization of POM-sized particles with calcium and iron can increase carbon export to sediments contributing to the long-term carbon storage in l…
+lake-carbon,23,line 105,…can increase carbon export to sediments contributing to the long-term carbon storage in lakes and reservoirs (Fig. 3). DOM flocculation mediated b…
+lake-carbon,24,line 112,"…rsibility, can shed light on the role of these processes in long-term carbon and trace metal sequestration in aquatic ecosystems. Moreover, POM st…"
+lake-carbon,25,line 112,"…ver, POM stabilization with different cations will affect its role in carbon transfers in aquatic food webs depending on"
+lake-carbon,26,line 114,"…s can be stored for a long time in the sediments affecting the global carbon cycle or be directly consumed by protozoa and zooplankton, forming th…"
+lake-carbon,27,line 133,…ntial support of lake food webs by three types of terrestrial organic carbon. Ecol Lett 9(5):558–568. https://​doi.​org/​10.​1111/j.​1461-​0248.​ …
+lake-carbon,28,line 133,"…nen P, Downing JA, Middelburg JJ, Melack J (2007) Plumbing the global carbon cycle: integrating inland waters into the terrestrial carbon budget. …"
+lake-carbon,29,line 133,…e global carbon cycle: integrating inland waters into the terrestrial carbon budget. Ecosystems 10:171–184. https://​doi.​org/​10.​1007/​ s10021-​…
+lake-carbon,30,line 133,"… Kinne O, Reynolds CS, Seaman MN (2013) Freshwater ecosystems and the carbon cycle (Vol. 146). Oldendorf, Germany: International Ecology Institute…"
+lake-carbon,31,line 133,"…R, Reche I (2009) Contribution of transparent exopolymer particles to carbon sinking flux in an oligotrophic reservoir. Biogeochemistry 96:13–23. …"
+lake-carbon,32,line 133,…accharide aggregation as a potential sink of marine dissolved organic carbon. Nature 428:929– 932. https://​doi.​org/​10.​1038/​natur​e02453 Gross…
+lake-carbon,33,line 139,"Iversen MH, Ploug H (2010) Ballast minerals and the sinking carbon flux in the ocean: carbon-specific respiration rates and sinking velo…"
+lake-carbon,34,line 139,…g H (2010) Ballast minerals and the sinking carbon flux in the ocean: carbon-specific respiration rates and sinking velocity of marine snow aggreg…
+lake-carbon,35,line 143,"…d RF, Skrabal SA (2006) Photochemical production of dissolved organic carbon from resuspended sediments. Limnol Oceanogr 51:2187–2195. https://​do…"
+lake-carbon,36,line 152,"…ralta-Maraver I, Rodríguez-Velasco E et al (2024) Particulate organic carbon sedimentation triggers lagged methane emissions in a eutrophic reserv…"
+lake-carbon,37,line 152,"….​2006.​51.2.​1064 Mendonça R, Müller RA, Clow D et al (2017) Organic carbon burial in global lakes and reservoirs. Nat Commun 8:1694. https://​do…"
+lake-carbon,38,line 152,…7-​017-​01789-6 Mulholland PJ (1981) Formation of particulate organic carbon in water from a southeastern swamp-stream. Limnol Ocean 26:790–795. h…
+lake-carbon,39,line 152,"… Reche I, Morales-Baquero R (2005) Food web reliance on allochthonous carbon in two high mountain lakes with contrasting catchments: a stable isot…"
+lake-carbon,40,line 193,et al (2009) Lakes and reservoirs as regulators of carbon
+lake-carbon,41,line 222,…nking allochthonous dissolved organic matter and boreal lake sediment carbon sequestration: the role of light-mediated flocculation. Limnol Oceano…
+lake-carbon-not-carbonate,1,line 8,…rganic matter (POM) networks. This conversion from DOM to POM affects carbon transfer through microbial and particle food webs and export to sedim…
+lake-carbon-not-carbonate,2,line 23,"…he formation of POM from DOM, influencing ecosystem processes such as carbon sedimentation and storage, and providing alternative pathways for het…"
+lake-carbon-not-carbonate,3,line 26,Dissolved organic matter (DOM) is the main reservoir of reduced carbon in marine and freshwater ecosystems (Cole et al. 2007; Hansell et al.…
+lake-carbon-not-carbonate,4,line 26,…ons are also more variable. The promotion of dissolved to particulate carbon has critical consequences for carbon export to sediments (Grossart an…
+lake-carbon-not-carbonate,5,line 26,…tion of dissolved to particulate carbon has critical consequences for carbon export to sediments (Grossart and Simon 1998; de Vicente et al. 2009;…
+lake-carbon-not-carbonate,6,line 31,…s between organic matter and major cations or trace metals can affect carbon processes such as flocculation and export rates toward the sediments …
+lake-carbon-not-carbonate,7,line 32,Freshwater ecosystems contribute disproportionately to the global carbon cycle despite their small global surface area. Annual carbon inputs f…
+lake-carbon-not-carbonate,8,line 32,"…e global carbon cycle despite their small global surface area. Annual carbon inputs from the terrestrial sources are about 1.9–2.7 Pg C ­y−1, of w…"
+lake-carbon-not-carbonate,9,line 32,…ated to POM and exported to the sediments in humic lakes. The organic carbon
+lake-carbon-not-carbonate,10,line 35,"burial in lake sediments builds a carbon pool for long-term storage (Tranvik et al. 2009), estimated to be app…"
+lake-carbon-not-carbonate,11,line 35,"…hway could be more efficient than the microbial loop in incorporating carbon into higher trophic levels, as no carbon losses are associated with b…"
+lake-carbon-not-carbonate,12,line 35,"…robial loop in incorporating carbon into higher trophic levels, as no carbon losses are associated with bacterial respiration. Indeed, several stu…"
+lake-carbon-not-carbonate,13,line 35,"…e isotopes, the direct ingestion of allochthonous particulate organic carbon by zooplankton (Pulido-Villena et al. 2005; Cole et al. 2006)."
+lake-carbon-not-carbonate,14,line 36,…culate organic matter can have implications for the export of organic carbon to sediments and its
+lake-carbon-not-carbonate,15,line 41,"…ection. To determine fundamental variables, such as dissolved organic carbon (DOC) and cation concentrations, we collected epilimnetic water sampl…"
+lake-carbon-not-carbonate,16,line 41,"…ed DOC using high-temperature catalytic oxidation in a Shimadzu Total Carbon Analyzer (TOC-5050, Shimadzu Corporation, Japan) with a laboratory pr…"
+lake-carbon-not-carbonate,17,line 95,"…nsparent exopolymeric particles with gellike features, which enhances carbon export toward the seafloor (Passow et al. 2001; Engel et al. 2004; Gu…"
+lake-carbon-not-carbonate,18,line 99,"…ic mine lake with high sinking velocity acting as carriers of organic carbon, microorganisms, and iron to sediments. In our study, we found a dire…"
+lake-carbon-not-carbonate,19,line 105,…abilization of POM-sized particles with calcium and iron can increase carbon export to sediments contributing to the long-term carbon storage in l…
+lake-carbon-not-carbonate,20,line 105,…can increase carbon export to sediments contributing to the long-term carbon storage in lakes and reservoirs (Fig. 3). DOM flocculation mediated b…
+lake-carbon-not-carbonate,21,line 112,"…rsibility, can shed light on the role of these processes in long-term carbon and trace metal sequestration in aquatic ecosystems. Moreover, POM st…"
+lake-carbon-not-carbonate,22,line 112,"…ver, POM stabilization with different cations will affect its role in carbon transfers in aquatic food webs depending on"
+lake-carbon-not-carbonate,23,line 114,"…s can be stored for a long time in the sediments affecting the global carbon cycle or be directly consumed by protozoa and zooplankton, forming th…"
+lake-carbon-not-carbonate,24,line 133,…ntial support of lake food webs by three types of terrestrial organic carbon. Ecol Lett 9(5):558–568. https://​doi.​org/​10.​1111/j.​1461-​0248.​ …
+lake-carbon-not-carbonate,25,line 133,"…nen P, Downing JA, Middelburg JJ, Melack J (2007) Plumbing the global carbon cycle: integrating inland waters into the terrestrial carbon budget. …"
+lake-carbon-not-carbonate,26,line 133,…e global carbon cycle: integrating inland waters into the terrestrial carbon budget. Ecosystems 10:171–184. https://​doi.​org/​10.​1007/​ s10021-​…
+lake-carbon-not-carbonate,27,line 133,"… Kinne O, Reynolds CS, Seaman MN (2013) Freshwater ecosystems and the carbon cycle (Vol. 146). Oldendorf, Germany: International Ecology Institute…"
+lake-carbon-not-carbonate,28,line 133,"…R, Reche I (2009) Contribution of transparent exopolymer particles to carbon sinking flux in an oligotrophic reservoir. Biogeochemistry 96:13–23. …"
+lake-carbon-not-carbonate,29,line 133,…accharide aggregation as a potential sink of marine dissolved organic carbon. Nature 428:929– 932. https://​doi.​org/​10.​1038/​natur​e02453 Gross…
+lake-carbon-not-carbonate,30,line 139,"Iversen MH, Ploug H (2010) Ballast minerals and the sinking carbon flux in the ocean: carbon-specific respiration rates and sinking velo…"
+lake-carbon-not-carbonate,31,line 139,…g H (2010) Ballast minerals and the sinking carbon flux in the ocean: carbon-specific respiration rates and sinking velocity of marine snow aggreg…
+lake-carbon-not-carbonate,32,line 143,"…d RF, Skrabal SA (2006) Photochemical production of dissolved organic carbon from resuspended sediments. Limnol Oceanogr 51:2187–2195. https://​do…"
+lake-carbon-not-carbonate,33,line 152,"…ralta-Maraver I, Rodríguez-Velasco E et al (2024) Particulate organic carbon sedimentation triggers lagged methane emissions in a eutrophic reserv…"
+lake-carbon-not-carbonate,34,line 152,"….​2006.​51.2.​1064 Mendonça R, Müller RA, Clow D et al (2017) Organic carbon burial in global lakes and reservoirs. Nat Commun 8:1694. https://​do…"
+lake-carbon-not-carbonate,35,line 152,…7-​017-​01789-6 Mulholland PJ (1981) Formation of particulate organic carbon in water from a southeastern swamp-stream. Limnol Ocean 26:790–795. h…
+lake-carbon-not-carbonate,36,line 152,"… Reche I, Morales-Baquero R (2005) Food web reliance on allochthonous carbon in two high mountain lakes with contrasting catchments: a stable isot…"
+lake-carbon-not-carbonate,37,line 193,et al (2009) Lakes and reservoirs as regulators of carbon
+lake-carbon-not-carbonate,38,line 222,…nking allochthonous dissolved organic matter and boreal lake sediment carbon sequestration: the role of light-mediated flocculation. Limnol Oceano…
+lake-carbon-abbreviations,1,line 41,"…To determine fundamental variables, such as dissolved organic carbon (DOC) and cation concentrations, we collected epilimnetic water samples in…"
+lake-carbon-abbreviations,2,line 41,"…r samples in clean bottles (see Fig. S1, supplementary material). For DOC analyses, we filtered lake water through pre-combusted Whatman GF/F f…"
+lake-carbon-abbreviations,3,line 41,"…, USA) and then poured it into pre-combusted 20 mL glass ampules. The DOC samples were acidified with phosphoric acid (final pH < 2), sealed, a…"
+lake-carbon-abbreviations,4,line 41,"…conditions until analysis, approximately two weeks later. We analyzed DOC using high-temperature catalytic oxidation in a Shimadzu Total Carbon…"
+lake-carbon-abbreviations,5,line 41,"…-temperature catalytic oxidation in a Shimadzu Total Carbon Analyzer (TOC-5050, Shimadzu Corporation, Japan) with a laboratory precision of 0.1…"
+lake-carbon-abbreviations,6,line 68,The DOC concentration was more than fourfold higher in Hummingbird Lake (18.2…
+lake-carbon-abbreviations,7,line 99,…tion in the water was related to the loss of dissolved total iron and DOC. Reiche et al. (2011) also found the formation of iron-rich particles…
+lake-carbon-abbreviations,8,line 99,"…s larger than in Paul Lake, likely due to its higher concentration of DOC and greater ionic strength, which is particularly relevant in the cas…"
+lake-carbon-abbreviations,9,line 209,"Verdugo P, Santschi PH (2010) Polymer dynamics of DOC net-"
+lake-binder,1,line 50,…of the resulting polymers. We used ethylenediamine-tetra-acetic acid (EDTA) as a chelation agent for calcium and + 5 methyl amino methyl
+lake-binder,2,line 54,"…; Cilibrizzi et al. 2018). In two replicate vials, we added 10 mmol/L EDTA, and in the other two, + 5 methyl amino methyl pyridinone to the asse…"
+lake-binder,3,line 61,"…ously forming particulate organic matter (phase 1), we added 6 mmol/L EDTA to induce POM disaggregation. Then, we monitored by duplicate the cha…"
+lake-binder,4,line 61,…e 2). The control treatment consisted of a set of vials with 6 mmol/L EDTA that chelated the major cations and inhibited polymerization. A secon…
+lake-binder,5,line 69,"… and confirm that cations mediated the polymers aggregation, we added EDTA, which predominantly chelates calcium, and + 5 methyl amino methyl py…"
+lake-binder,6,line 83,"…eable hydrodynamic diameter larger than 8 µm. Then, in phase 2, after EDTA addition, the hydrodynamic diameter decreased to 3.2 µm (Fig. 2, blac…"
+lake-binder,7,line 83,"…ontrol, Ca addition, and Fe addition. The control treatment contained EDTA, and DOM self-assembly was prevented over time, maintaining a size ar…"
+lake-binder,8,line 86,"…lf-assembly to POM and POM disaggregation by addition of the chelator EDTA (phase 1, grey zone) and re-assembly (phase 2) by additions of ­CaCl2…"
+lake-binder,9,line 86,…or ­FeCl3 (orange dots). Black dots denote the control treatment with EDTA. Each point is the average ± se (standard error) of two replicates. T…
+lake-data-binder,1,sheet 'Exp. EDTA' row 2 column 2,Experimento de añadir EDTA
+lake-data-binder,2,sheet 'Exp. EDTA' row 6 column 2,Con EDTA 2 mM
+lake-data-binder,3,sheet 'Exp. EDTA' row 6 column 10,Con EDTA 4 mM
+lake-data-binder,4,sheet 'Exp. EDTA' row 6 column 18,EDTA 6 mM
+lake-data-binder,5,sheet 'Exp. EDTA' row 6 column 26,Con EDTA 8 mM
+lake-data-binder,6,sheet 'Exp. EDTA' row 6 column 34,Con EDTA 10 mM
+lake-data-binder,7,sheet '+Ca+Fe ' row 5 column 10,EDTA 6 mM
+lake-data-binder,8,sheet '+Ca+Fe ' row 5 column 18,EDTA 6 mM
+lake-data-binder,9,sheet '+Ca+Fe ' row 5 column 26,EDTA 6 mM
+lake-data-binder,10,sheet '+Ca+Fe ' row 5 column 42,EDTA 6 mM
+lake-data-binder,11,sheet '+Ca+Fe ' row 7 column 2,Control 6 mM EDTA
+lake-data-binder,12,sheet 'Final Data' row 18 column 1,Experimento EDTA
+lake-data-binder,13,sheet 'Final Data' row 36 column 1,Control EDTA 6 mM

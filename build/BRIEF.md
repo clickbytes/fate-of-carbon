@@ -12,9 +12,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Questions | 3 open or proposed, of 3 |
 | Decisions | 2 in force, 0 superseded |
 | Iterations | 1: 1 running |
-| Sources | 0: none |
+| Sources | 11: 2 fulltext, 4 abstract, 5 extract |
 | Open tasks | 1, of which 1 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 2 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 4 neutral |
 
 ## What has been overturned
 

@@ -1,0 +1,43 @@
+sample,treatment,species,population_pct,fit_error
+Fh,initial,Fh,100.0,
+Fh,1.0 mM Fe(II),Gt,59.8,0.2
+Fh,1.0 mM Fe(II),Lp,40.2,0.2
+Fh,5.0 mM Fe(II),not measured,,
+Fh-PGA_0.05,initial,Fh,100.0,
+Fh-PGA_0.05,1.0 mM Fe(II),Gt,87.9,0.4
+Fh-PGA_0.05,1.0 mM Fe(II),Lp,12.2,0.4
+Fh-PGA_0.05,5.0 mM Fe(II),not measured,,
+Fh-PGA_0.7,initial,Fh,100.0,
+Fh-PGA_0.7,1.0 mM Fe(II),Fh/Gt,51.6,0.7
+Fh-PGA_0.7,1.0 mM Fe(II),Lp,48.4,0.7
+Fh-PGA_0.7,5.0 mM Fe(II),not measured,,
+Fh-PGA_1.2,initial,Fh,100.0,
+Fh-PGA_1.2,1.0 mM Fe(II),Fe(II)-D,2.5,0.1
+Fh-PGA_1.2,1.0 mM Fe(II),Fh/Gt,63.3,0.6
+Fh-PGA_1.2,1.0 mM Fe(II),Lp,34.2,0.6
+Fh-PGA_1.2,5.0 mM Fe(II),Fe(II)-D,5.4,0.0
+Fh-PGA_1.2,5.0 mM Fe(II),Fh/Gt,31.9,0.1
+Fh-PGA_1.2,5.0 mM Fe(II),Lp,53.4,0.1
+Fh-PGA_1.2,5.0 mM Fe(II),Fe(III)-S3,9.3,0.1
+Floc 5S,initial,Fh,67.0,2.9
+Floc 5S,initial,Lp,33.0,2.9
+Floc 5S,0.5 mM Fe(II),Fe(II)-D,1.9,0.2
+Floc 5S,0.5 mM Fe(II),Lp,72.5,2.8
+Floc 5S,0.5 mM Fe(II),Fh/Gt,25.7,2.8
+Floc 5S,1.0 mM Fe(II),Fh/Gt,26.8,2.0
+Floc 5S,1.0 mM Fe(II),Lp,73.2,2.0
+Floc 5S,5.0 mM Fe(II),Fe(II)-D,2.0,0.0
+Floc 5S,5.0 mM Fe(II),Fh/Gt,24.3,0.3
+Floc 5S,5.0 mM Fe(II),Lp,61.5,0.3
+Floc 5S,5.0 mM Fe(II),Fe(III)-S3,12.3,0.1
+Fh-PGA_2.5,initial,Fh,100.0,
+Fh-PGA_2.5,0.5 mM Fe(II),Fe(II)-D,3.4,0.4
+Fh-PGA_2.5,0.5 mM Fe(II),Fh/Gt,57.9,3.2
+Fh-PGA_2.5,0.5 mM Fe(II),Lp,38.7,3.2
+Fh-PGA_2.5,1.0 mM Fe(II),Fe(II)-D,6.0,0.2
+Fh-PGA_2.5,1.0 mM Fe(II),Lp,33.6,1.1
+Fh-PGA_2.5,1.0 mM Fe(II),Fh/Gt,60.4,1.0
+Fh-PGA_2.5,5.0 mM Fe(II),Fe(II)-D,9.7,0.2
+Fh-PGA_2.5,5.0 mM Fe(II),Lp,38.7,0.8
+Fh-PGA_2.5,5.0 mM Fe(II),Fh/Gt,41.5,0.8
+Fh-PGA_2.5,5.0 mM Fe(II),Fe(III)-S3,10.1,0.2
