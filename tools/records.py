@@ -32,11 +32,11 @@ READ_ENOUGH = ["fulltext", "abstract", "extract"]
 # shows none carries neither. The glosses are a short form of the decision, which governs.
 STEPS = [
     ("atom", "the atom itself: what carbon can bond to, counted by formula"),
-    ("one-carbon", "a compound of a single carbon atom forms, other than carbon dioxide"),
-    ("small-compounds", "carbon is joined to carbon in a small compound: an amino acid, a sugar, a base, a fatty acid"),
+    ("one-carbon", "a compound of a single carbon atom forms, other than carbon dioxide and carbonate"),
+    ("small-compounds", "carbon is joined to carbon, or to nitrogen, in a small compound: an amino acid, a sugar, a base, a fatty acid, a nucleotide"),
     ("chains", "small compounds are joined in a row, giving off water: a peptide, a strand of nucleotides"),
-    ("bodies", "compounds gather into a body with an inside: a vesicle, a droplet, a particle"),
-    ("keeping", "a body or a set of reactions keeps or rebuilds itself while its material is replaced, and is not copied"),
+    ("bodies", "compounds gather, with no bond made between them, into a body with an inside: a vesicle, a droplet, a particle"),
+    ("keeping", "a body, a material or a set of reactions keeps a form or a function while its material is replaced, or builds it again after a loss, and is not copied"),
     ("copied", "an entity is made again from other material because one like it was there"),
     ("variation", "copies differ, the differences are copied, and which kinds persist depends on them"),
     ("lineage", "a body keeps itself and is copied with variation, generation after generation"),
@@ -44,7 +44,7 @@ STEPS = [
 MARKS = [
     ("earth", "found on the Earth, and by its source formed there without living things"),
     ("space", "found in material from beyond the Earth"),
-    ("laboratory", "made in a laboratory with nothing that a living thing made"),
+    ("laboratory", "made in a laboratory where, by what was read of the source, nothing made by a living thing was supplied"),
     ("with-life", "shown only with something that a living thing made"),
     ("calculation", "holds by arithmetic or in a model; no process was observed"),
     ("not-shown", "its source says that it has not been done"),
