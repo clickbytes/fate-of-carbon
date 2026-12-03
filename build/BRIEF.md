@@ -14,7 +14,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Iterations | 1: 1 closed |
 | Sources | 11: 2 fulltext, 4 abstract, 5 extract |
 | Open tasks | 11, of which 7 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 17 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 18 neutral |
 
 ## What has been overturned
 
@@ -89,3 +89,4 @@ None.
 - [neutral] Three questions are opened: whether the natural floc goes on holding its arsenic while its iron is exchanged (Q-0004), whether anyone has measured the carbon of the particles themselves in the two named groups (Q-0005), and whether there is a second system of another kind (Q-0006). The question of the programme stays open and now waits for the first and the third (Q-0002). The first of them fixes its measure after its tables were seen, and says so: nothing about their direction can be predicted any more.
 - [neutral] Two of the prompt's five tasks were not done, or done in part, and are recorded as owed: the mechanisms of the other materials side by side (T-0007) and the dependence on the surroundings (T-0008). Three choices are put to the author with their options and costs: what is carried back to the parent project (T-0009), whether the repository is made public and what then becomes of the tables read from supplements under a non-commercial licence (T-0010), and which system the second iteration takes (T-0011). The task of the first formulation now lists what a formulation could be after this iteration (T-0001).
 - [neutral] The paper has an abstract, written from the records, and its first section says that no hypothesis is adopted.
+- [neutral] Corrected before the release: the record of the first iteration said that the first step on Q-0004 is to read the floc's arsenic into a working table and to write a prediction before anything is computed. The values of one of the two studies are in a working table already, and nothing about their direction can be predicted any more, as the question itself says. The sentence is struck in the record, and the step is stated as the question has it (I-0001).
