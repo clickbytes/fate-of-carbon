@@ -42,5 +42,6 @@ Q-0003 is answered and has left the queue (I-0001).
 4. Q-0005: whether anyone has measured the carbon of the particles themselves in the two groups the prompt names. Its first step is a recorded search. Nothing above waits for it.
 5. Q-0002: the question of the programme. It waits for Q-0004 and Q-0006.
 6. Q-0001: the first formulation. It is the author's, and nothing above waits for it. What a formulation could be is listed in T-0001.
+7. Q-0008: whether carbon compounds made without life are anywhere narrowed to a few. It is proposed and not open: it would widen the programme from structures to mixtures, which is the author's to decide.
 
 The order of the first three is a recommendation; which the second iteration takes is the author's choice (T-0011).

@@ -9,12 +9,12 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 23: 3 assumed, 6 checked, 1 reproduced, 10 computed, 1 open, 2 refuted |
-| Questions | 6 open or proposed, of 7 |
+| Questions | 7 open or proposed, of 8 |
 | Decisions | 2 in force, 0 superseded |
 | Iterations | 1: 1 closed |
 | Sources | 11: 2 fulltext, 4 abstract, 5 extract |
 | Open tasks | 14, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 22 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 23 neutral |
 
 ## What has been overturned
 
@@ -55,6 +55,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0005](../questions/Q-0005.md) | Has the carbon of the particles themselves been measured, per mass, for either of the two groups the prompt names? | open | data | A recorded search: the indexes, the queries with their dates and counts, and how far each hit was read. It is answered *yes* by a carbon content of particles of either group with its numerator, its denominator of mass,… |
 | [Q-0006](../questions/Q-0006.md) | Is there a second system, of another kind than iron oxyhydroxide with organic matter, in which the carbon of the objects, a traced exchange and what is kept were measured on the same samples? | open | data | As for Q-0003. It is answered *yes* by one further system whose open data give the carbon of the objects stated as D-0002 requires, an exchange traced by a label and a kept property, on the same samples in one experimen… |
 | [Q-0007](../questions/Q-0007.md) | Does keeping a form through an exchange need the organic carbon: does a solid of the same kind without it, or with another substance in its place, keep the same form? | open | data | For iron oxyhydroxides, which is the one system the records hold: 1. the studies of solids without organic matter in which the exchange of iron was traced by a label and the form read on the same samples, recorded as so… |
+| [Q-0008](../questions/Q-0008.md) | Is there a sample in which the carbon compounds made without life are not spread over all that is possible: a few in quantity, or one hand over the other? | proposed | author, data | A recorded search, with its queries, dates and counts, for measurements of how the compounds of carbon are distributed, meaning how many kinds, how unevenly, and which hand, in samples from which life is shut out or in… |
 
 ## Iterations under way
 
