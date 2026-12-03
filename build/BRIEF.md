@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 23: 3 assumed, 6 checked, 1 reproduced, 10 computed, 1 open, 2 refuted |
+| Claims | 26: 6 assumed, 6 checked, 1 reproduced, 10 computed, 1 open, 2 refuted |
 | Questions | 7 open or proposed, of 8 |
-| Decisions | 2 in force, 0 superseded |
+| Decisions | 3 in force, 0 superseded |
 | Iterations | 1: 1 closed |
 | Sources | 11: 2 fulltext, 4 abstract, 5 extract |
 | Open tasks | 14, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 25 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 26 neutral |
 
 ## What has been overturned
 
@@ -44,6 +44,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0019](../claims/C-0019.md) · assumption, assumed · Two things are taken, and both are general knowledge of the method that was not read in a source for this repository. 1. The method records iron-57 and no other isotope of iron. In a solid that has taken up iron enriched in iron-57, the spectrum is therefore…
 - [C-0020](../claims/C-0020.md) · assumption, assumed · Before the reaction, 2.12 percent of the iron of each of the six solids is iron-57, the share in naturally occurring iron. The source does not measure it for these solids: it takes it from its authors' earlier work and uses it in every calculation, and so doe…
 - [C-0023](../claims/C-0023.md) · computation, computed · The mass of carbon over the mass of the formula, for eight small compounds, with the two repeating units of C-0017 beside them: | Compound | Formula | Mass, g/mol | Carbon, % of mass | Taken here as | | --- | --- | --- | --- | --- | | methane | CH4 | 16.043 |…
+- [C-0024](../claims/C-0024.md) · assumption, assumed · The scenario of this repository sets in one chain steps that were each shown apart: by different experiments, in different places, under different conditions, and each from material supplied afresh. It is taken that the product of one step can be the starting…
+- [C-0025](../claims/C-0025.md) · assumption, assumed · A claim is placed on the road by what its source says was supplied. Where the source says that nothing made by a living thing entered an experiment or a sample, or where its account of what was used names no such thing, the claim is marked as shown without on…
+- [C-0026](../claims/C-0026.md) · assumption, assumed · Every step of the road rearranges atoms and makes or unmakes none. So the carbon of a product can be counted from the formulas of what it is made from, and a product whose formula is a sum of the formulas of simpler compounds, less water, can be made from the…
 
 ## Open questions
 

@@ -5,7 +5,9 @@ This is a research compendium. What the project knows is held in records, one fi
 
 ## What the project proposes
 
-The statement of the hypothesis is not written yet.
+Life may still be arising on the Earth. This is the hypothesis of the parent project, *Recurrent Abiogenesis on Earth*, which states it of heredity: systems that copy themselves with heritable variation continue to form from matter that was not part of an existing lineage. This repository holds the same hypothesis and no other. It is held loosely. What can be noticed now are materials at stages on the way. The whole may never be observed, because it is a matter of chance and no laboratory holds the setting it needs. It may have been easier early, which does not exclude that it still happens.
+
+What this repository does is follow carbon along the road, atom by atom: from the compounds of a single carbon atom that form where nothing lives, to an entity that is copied, and to a material that keeps or rebuilds itself without being copied, since life need not replicate. It ties together the processes that are known and those that can be shown, and says of each step how far it is shown: found where nothing lives, made in a laboratory with nothing that a living thing made, made only with something that a living thing made, or not shown. The scenario is the chain of these steps, and it is as near as its least shown step.
 
 The full formulation, with what is assumed and what would refute it, is in [`HYPOTHESIS.md`](HYPOTHESIS.md).
 
@@ -30,7 +32,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-21 claims stand: 3 assumed, 6 checked, 1 reproduced, 10 computed, 1 open.
+24 claims stand: 6 assumed, 6 checked, 1 reproduced, 10 computed, 1 open.
 
 No claim is derived yet.
 
@@ -55,6 +57,9 @@ No claim is derived yet.
 - [C-0019](claims/C-0019.md) · assumption, assumed · Two things are taken, and both are general knowledge of the method that was not read in a source for this repository.
 - [C-0020](claims/C-0020.md) · assumption, assumed · Before the reaction, 2.12 percent of the iron of each of the six solids is iron-57, the share in naturally occurring iron.
 - [C-0023](claims/C-0023.md) · computation, computed · The mass of carbon over the mass of the formula, for eight small compounds, with the two repeating units of C-0017 beside them: | Compound | Formula | Mass, g/mol | Carbon, % of mass | Taken here as | | --- | --- | --- | --- | --- | | meth…
+- [C-0024](claims/C-0024.md) · assumption, assumed · The scenario of this repository sets in one chain steps that were each shown apart: by different experiments, in different places, under different conditions, and each from material supplied afresh.
+- [C-0025](claims/C-0025.md) · assumption, assumed · A claim is placed on the road by what its source says was supplied.
+- [C-0026](claims/C-0026.md) · assumption, assumed · Every step of the road rearranges atoms and makes or unmakes none.
 
 ## What is open, and who has to move it
 

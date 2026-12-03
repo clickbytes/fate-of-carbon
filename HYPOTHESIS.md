@@ -8,13 +8,21 @@ This file holds the current formulation and nothing else: no number that a recor
 
 ## Statement
 
-*Not yet written.* No hypothesis is adopted. The programme starts from a research question put by the author on 3 December 2026 and recorded as Q-0002: whether an organic-carbon share near that of a named biomass picks out natural structures that keep a function while their material is exchanged, or whether the form, the binding and the supply of the carbon explain more. A hypothesis would be one of its answers stated in advance, in a few sentences that an observation, a computation or a proof could count against. Q-0001 asks for it and T-0001 is the task; the choice is the author's.
+Life may still be arising on the Earth. This is the hypothesis of the parent project, *Recurrent Abiogenesis on Earth*, which states it of heredity: systems that copy themselves with heritable variation continue to form from matter that was not part of an existing lineage. This repository holds the same hypothesis and no other. It is held loosely. What can be noticed now are materials at stages on the way. The whole may never be observed, because it is a matter of chance and no laboratory holds the setting it needs. It may have been easier early, which does not exclude that it still happens.
+
+What this repository does is follow carbon along the road, atom by atom: from the compounds of a single carbon atom that form where nothing lives, to an entity that is copied, and to a material that keeps or rebuilds itself without being copied, since life need not replicate. It ties together the processes that are known and those that can be shown, and says of each step how far it is shown: found where nothing lives, made in a laboratory with nothing that a living thing made, made only with something that a living thing made, or not shown. The scenario is the chain of these steps, and it is as near as its least shown step.
 
 ## What is assumed
 
 Each assumption is a claim of type `assumption` with status `assumed`, kept apart from what is derived or computed.
 
-No hypothesis is adopted, so none has assumptions yet. The calculations of the first iteration take three, and each claim that rests on one names it:
+The scenario takes three:
+
+- C-0024: steps that were each shown apart can follow one another in one place;
+- C-0025: what a source says was supplied to an experiment is all that was supplied;
+- C-0026: no step makes or unmakes an atom, and a balance of formulas says which atoms a product needs and nothing of the path.
+
+The calculations of the first iteration take three more, and each claim that rests on one names it:
 
 - C-0007: a share of iron exchanged, computed from the dissolved iron, assumes that the exchanged iron is mixed evenly;
 - C-0019: in a spectrum of the second method, the share of the signal in a kind of site is the share of the solid's iron-57 in it;
@@ -23,6 +31,18 @@ No hypothesis is adopted, so none has assumptions yet. The calculations of the f
 ## What would refute it
 
 The observations that would end the hypothesis, as distinct from the ones that would end a single claim. Written before the results they concern, dated, and never reworded after a result without a decision saying so.
+
+Written on 4 December 2026, before the road was read.
+
+The hypothesis is the parent's. What would end it is stated there, one falsifier for each strength of the claim (its Section 2.3, as read at its commit `af7b51f`), and is not restated here. Nothing in this repository can end it.
+
+That the whole road has not been seen in one place counts neither for it nor against it. The author says that it may never be observed, and what is not observed supports nothing.
+
+What can be ended here is a part of the scenario:
+
+1. *A step, as one taken without living things.* It is ended when every showing of it is traced to something that a living thing made (C-0025).
+2. *A step, as one that goes on today.* It is ended when, for every known route to it, what the route needs is measured to be absent from the Earth of today, or its product is measured to be removed faster than it is made wherever it was looked for. A missing observation does not do this, and a measured negative does.
+3. *The chain between two neighbouring steps.* It is ended when every known route to the second needs conditions under which the product of the first does not last (C-0024).
 
 ## What is meant by the words
 
@@ -33,6 +53,8 @@ Each term is defined once, where it is introduced. When a word has several meani
 ## What remains
 
 The queue of the programme: the open questions in the order they should be taken, each with the first step that would decide it. The full list is generated in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md); this section holds only the order and the reason for it.
+
+The queue below is that of the first programme. Since the decision D-0003 the programme is the road, and its questions are not recorded yet; when they are, they come first.
 
 Q-0003 is answered and has left the queue (I-0001).
 

@@ -8,17 +8,19 @@ Paweł Potępa
 
 ## Abstract
 
-Does a share of organic carbon near that of a named biomass point out natural structures that keep a function while the material that carries it is exchanged, or do the form, the binding and the supply of the carbon explain more (Q-0002)? No hypothesis is adopted, and this version reports the first iteration of the question. It asked something narrower: whether, outside marine microgels, any open data give the carbon of the objects, a traced exchange of their material and what they keep, all on the same samples (Q-0003).
+Life may still be arising on the Earth: that is the hypothesis of the parent project, and by the decision D-0003 it is the hypothesis here, held loosely. This repository follows carbon atom by atom along the road from compounds of a single carbon atom to an entity that is copied, and to a material that rebuilds itself without being copied. The road has not been read yet.
+
+What follows reports the first iteration, which was run before that decision, when no hypothesis was adopted. Its question is now a question about one step of the road, the keeping of a form: does a share of organic carbon near that of a named biomass point out natural structures that keep a function while the material that carries it is exchanged, or do the form, the binding and the supply of the carbon explain more (Q-0002)? The iteration asked something narrower: whether, outside marine microgels, any open data give the carbon of the objects, a traced exchange of their material and what they keep, all on the same samples (Q-0003).
 
 For the two groups the question started from, particles that form in incubated natural waters and particles that form from the dissolved organic matter of lake water, they do not: carbon is given for the water and for no particle (C-0001, C-0002). For iron oxyhydroxide precipitated with organic matter they do. In the two solids richest in carbon a third of the iron is new after five weeks, and diffraction still finds the starting mineral (C-0010). A second method puts much of that new iron where diffraction does not report (C-0011), and in the one solid taken from the field the iron that never left can account for all that was kept (C-0012). What was kept is structure. No function was read.
 
 On selecting by a carbon share, what was read leans against it. No solid is near the share of a biomass, and what was kept rose by degrees with carbon, with no step at any share (C-0009, C-0016). Across kinds of organic matter the kind ordered the outcome and the amount did not (C-0014), and the share of iron exchanged went by how much iron was supplied and for how long (C-0013). The share of iron exchanged that this literature prints is itself the output of a model, and is kept apart here from what holds without it (C-0007).
 
-Of this iteration's own five predictions, three held. In a fourth, the part that mattered failed: that the size of the lake particles would not depend on the concentration of a binder of cations (C-0004, C-0021). In the fifth, one part failed where little iron was supplied and for the solid taken from the field (C-0012, C-0013, C-0022). The predictions are dated by the working session's own record alone. The question of the programme stays open: it needs a function (Q-0004) and a second system (Q-0006).
+Of this iteration's own five predictions, three held. In a fourth, the part that mattered failed: that the size of the lake particles would not depend on the concentration of a binder of cations (C-0004, C-0021). In the fifth, one part failed where little iron was supplied and for the solid taken from the field (C-0012, C-0013, C-0022). The predictions are dated by the working session's own record alone. That question stays open: it needs a function (Q-0004) and a second system (Q-0006). In every solid read the organic matter was made by living things, so nothing in this iteration shows a step taken without them (D-0003).
 
 ## 1. The hypothesis
 
-No hypothesis is adopted in this version, so there is nothing here to argue for. The programme is a question (Q-0002), and what its first iteration found is in the claims below and in the record of the iteration, I-0001. When a formulation exists it is kept in `HYPOTHESIS.md`, and this section argues for it. Prose here explains and connects. It never adds a claim: a claim is a record, and the tables below are rendered from the records.
+The hypothesis is the parent's, that life may still be arising on the Earth, and it is kept in `HYPOTHESIS.md` with what is assumed and what would end a part of it (D-0003). This section does not argue for it yet: the road that the repository follows has not been read. What the first iteration found, before the change of direction, is in the claims below and in the record of the iteration, I-0001. Prose here explains and connects. It never adds a claim: a claim is a record, and the tables below are rendered from the records.
 
 ### 1.1 Decisions in force
 
@@ -26,6 +28,7 @@ No hypothesis is adopted in this version, so there is nothing here to argue for.
 | --- | --- | --- |
 | [D-0001](../decisions/D-0001.md) | The project is kept as a research compendium of records, with one validator and generated views | 2026-12-03 |
 | [D-0002](../decisions/D-0002.md) | How a carbon share is stated, and what counts as a property kept through exchange | 2026-12-03 |
+| [D-0003](../decisions/D-0003.md) | The hypothesis is the parent's, and the repository follows carbon atom by atom along the road to an entity that is copied and to a material that rebuilds itself | 2026-12-04 |
 
 ## 2. Claims and their evidence
 
@@ -56,6 +59,9 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0021](../claims/C-0021.md) | The size of the lake particles after a binder of calcium and iron does not depend on the binder's concentration (a prediction of the first iteration) | conjecture | refuted | unknown | not compared |
 | [C-0022](../claims/C-0022.md) | In iron solids with organic matter the exchange of iron does not fall in step with what is kept: at the highest carbon per iron it is at least half of what it is at the lowest (a prediction of the first iteration) | conjecture | refuted | unknown | not compared |
 | [C-0023](../claims/C-0023.md) | By formula, hydrogen cyanide is 44.44 percent carbon by mass beside the 44.45 of cellulose, formaldehyde 40.00 as glucose is, and methane 74.87 beside the 74.94 of palmitic acid | computation | computed | known | not compared |
+| [C-0024](../claims/C-0024.md) | Steps of the road that were each shown apart are taken to be able to follow one another in one place | assumption | assumed | known | not compared |
+| [C-0025](../claims/C-0025.md) | What a source says was supplied to an experiment is taken as all that was supplied | assumption | assumed | known | not compared |
+| [C-0026](../claims/C-0026.md) | No step of the road makes or unmakes an atom, and a balance of formulas says which atoms a product needs and nothing of the path | assumption | assumed | known | not compared |
 
 ## 3. What is open
 
