@@ -1,0 +1,9 @@
+table,sample,carbon_pct_of_dry_mass,carbon_per_iron_mol_per_mol,fe2_added_mmol_per_l,ph,added_iron_pct_of_the_solids_iron,exchange_printed_pct,exchange_recomputed_pct,old_iron_now_dissolved_umol_per_l,old_iron_now_dissolved_pct_of_the_solid,f57_solid_pct,new_iron_in_the_solid_pct,iron_recovered_pct
+S4,5S,18.1,2.18,0.1,7,0.72,21.9,21.96,34.4,0.25,2.77,0.73,82
+S4,5L,21.8,3.22,0.1,7,0.88,24.6,24.50,45.0,0.40,2.90,0.84,90
+S4,Fh,,,0.1,7,0.51,75.7,75.27,19.9,0.10,2.39,0.38,105
+S4,Fh-PGA,16.7,2.46,0.1,7,0.88,9.2,9.17,51.5,0.46,2.75,0.70,107
+S5,5S,18.1,2.18,0.1,5.5,0.72,13.9,13.92,109.8,0.80,2.78,0.74,80
+S5,Fh,,,0.1,5.5,0.51,10.0,10.03,60.7,0.31,2.36,0.34,105
+S6,5S,18.1,2.18,1.0,7.0,7.25,29.7,29.79,164.8,1.19,9.68,8.16,82
+S6,Fh,,,1.0,7.0,5.05,89.0,88.53,165.5,0.84,6.83,5.15,91

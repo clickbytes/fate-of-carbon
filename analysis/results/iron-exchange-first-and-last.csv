@@ -1,0 +1,13 @@
+hours,dose_mmol_per_l,solid,mixed_share_pct,mixed_share_of_the_solid_with_no_carbon_pct,ratio,ratio_with_the_measure_held_to_100,ratio_of_approach_to_even_mixing,under_half
+168,0.5,Fh-PGA_2.5,85.6,181.7,0.47,0.86,0.97,yes
+168,0.5,Floc 5S,31.6,181.7,0.17,0.32,0.89,yes
+168,1.0,Fh-PGA_2.5,76.9,94.6,0.81,0.81,0.98,no
+168,1.0,Floc 5S,35.0,94.6,0.37,0.37,0.86,yes
+168,5.0,Fh-PGA_2.5,77.0,169.2,0.45,0.77,0.79,yes
+168,5.0,Floc 5S,34.4,169.2,0.20,0.34,0.53,yes
+840,0.5,Fh-PGA_2.5,95.4,133.7,0.71,0.95,0.99,no
+840,0.5,Floc 5S,45.9,133.7,0.34,0.46,0.94,yes
+840,1.0,Fh-PGA_2.5,89.0,122.8,0.72,0.89,0.97,no
+840,1.0,Floc 5S,46.1,122.8,0.38,0.46,0.89,yes
+840,5.0,Fh-PGA_2.5,84.5,171.4,0.49,0.84,0.81,yes
+840,5.0,Floc 5S,44.1,171.4,0.26,0.44,0.61,yes

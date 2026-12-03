@@ -1,0 +1,9 @@
+lake,quantity,value,unit,fragment_of_the_sentence
+hummingbird,dissolved organic carbon,18.2,mg/L,The DOC concentration was more than fourfold higher in Hummingbird Lake (18.2 mg/L) relative to Paul Lake (4.2 mg/L)
+paul,dissolved organic carbon,4.2,mg/L,The DOC concentration was more than fourfold higher in Hummingbird Lake (18.2 mg/L) relative to Paul Lake (4.2 mg/L)
+hummingbird,pH,3.8,,both lakes were acidic with a pH of 3.8 in Hummingbird and 5.6 in Paul
+paul,pH,5.6,,both lakes were acidic with a pH of 3.8 in Hummingbird and 5.6 in Paul
+hummingbird,calcium,1.57,mg/L,Calcium concentration was 1.57 mg/L in Hummingbird and 1.07 mg/L in Lake Paul
+paul,calcium,1.07,mg/L,Calcium concentration was 1.57 mg/L in Hummingbird and 1.07 mg/L in Lake Paul
+hummingbird,iron,0.55,mg/L,Iron concentration was about fourfold higher in Hummingbird (0.55 mg/L) than in Paul (0.13 mg/L)
+paul,iron,0.13,mg/L,Iron concentration was about fourfold higher in Hummingbird (0.55 mg/L) than in Paul (0.13 mg/L)

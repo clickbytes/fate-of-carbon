@@ -1,0 +1,9 @@
+# Inputs that are not committed: where each comes from and how to know it is the same file.
+# path	source	version_or_access_date	bytes	sha256
+external/reche2025/10533_2025_1284_MOESM1_ESM.xls	https://static-content.springer.com/esm/art%3A10.1007%2Fs10533-025-01284-x/MediaObjects/10533_2025_1284_MOESM1_ESM.xls	2026-12-03	125952	a5b964c2bb7852c12c94622834e909d9ea081138e4877660ada603733e8d364f
+external/reche2025/article.txt	https://raw.githubusercontent.com/clickbytes/recurrent-abiogenesis/f9111495eec3fe3e1996fb3a1d5c7274114014cf/sources/fulltext/reche2025-s10533-025-01284-x.txt	2026-12-03	50764	6ccb32d1ebdaa2c41a1b879ec2287d61bdfb1a2c7b465a623e78b67b0fc54489
+external/wu2016/41598_2016_BFsrep28817_MOESM60_ESM.doc	https://static-content.springer.com/esm/art%3A10.1038%2Fsrep28817/MediaObjects/41598_2016_BFsrep28817_MOESM60_ESM.doc	2026-12-03	329216	f6d7a093e9f446e411b3c284c841dd71b10956c0832a00382b724290397ab78e
+external/wu2016/PMC4923871.xml	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4923871/fullTextXML	2026-12-03	106521	81c6bcc61e871fdf7e5d75a52169c251e0042ddf8c8c8607f77f43044c2fbf71
+external/thomasarrigo2018/es8b03206_si_001.pdf	https://ndownloader.figshare.com/files/13273145	2026-12-03	5501425	04b09a217334aad0986d03c0f28c50c2d3dff93cf302d10c5dec0b7f2dea7810
+external/thomasarrigo2017/es7b01495_si_001.pdf	https://ndownloader.figshare.com/files/8622751	2026-12-03	3693427	27ecdd9035871f61bc4211f00a345c647346fbf1135800982355ef236a12e4c5
+external/zhou2018/es8b03407_si_001.pdf	https://ndownloader.figshare.com/files/13079675	2026-12-03	2675549	e34af95a7d008621782b1c77fc8261bc3b9b81c2c1f5abe7f8ff6588f5f8dc08

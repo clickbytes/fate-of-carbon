@@ -1,0 +1,13 @@
+hours,dose_mmol_per_l,carbon_stated_as,carbon_with_ferrihydrite_kept,carbon_with_approach_to_even_mixing,approach_with_ferrihydrite_kept,carbon_with_new_iron_in_the_solid,carbon_with_old_iron_now_dissolved
+168,0.5,percent of dry mass,+0.89,-0.71,-0.66,,
+168,0.5,moles per mole of iron,+0.77,-0.54,-0.66,,
+168,1.0,percent of dry mass,+0.94,-0.77,-0.71,,
+168,1.0,moles per mole of iron,+0.89,-0.66,-0.71,,
+168,5.0,percent of dry mass,+1.00,-1.00,-1.00,,
+168,5.0,moles per mole of iron,+0.94,-0.94,-1.00,,
+840,0.5,percent of dry mass,+0.89,-0.71,-0.66,+0.81,+0.03
+840,0.5,moles per mole of iron,+0.77,-0.54,-0.66,+0.64,-0.20
+840,1.0,percent of dry mass,+0.94,-0.89,-0.77,+0.83,+0.37
+840,1.0,moles per mole of iron,+0.89,-0.77,-0.77,+0.66,+0.09
+840,5.0,percent of dry mass,+1.00,-1.00,-1.00,-0.09,+0.49
+840,5.0,moles per mole of iron,+0.94,-0.94,-1.00,-0.03,+0.43

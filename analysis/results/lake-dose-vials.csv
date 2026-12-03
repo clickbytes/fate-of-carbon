@@ -1,0 +1,11 @@
+concentration_mmol_per_l,vial,readings,mean_of_readings_nm,median_of_readings_nm,mean_of_the_seven_column_means_nm,source_vial_mean_nm,column_means_left_out_by_the_source,sheet_column_means_agree
+2,1,54,7671.0,6901.0,7686.1,7802.0,places 1 and 6 of 7 from the smallest,yes
+2,2,54,6740.1,4814.0,6803.1,7043.5,places 1 and 7 of 7 from the smallest,yes
+4,1,56,5407.4,4166.0,5373.8,5087.4,places 1 and 7 of 7 from the smallest,yes
+4,2,59,5115.0,3666.0,5125.2,5118.5,places 1 and 7 of 7 from the smallest,yes
+6,1,46,3013.4,2489.5,2863.7,3051.0,places 1 and 7 of 7 from the smallest,yes
+6,2,43,3342.6,2401.0,3212.8,3285.2,places 1 and 7 of 7 from the smallest,yes
+8,1,51,4271.6,4370.0,4251.6,4293.7,places 1 and 7 of 7 from the smallest,yes
+8,2,45,3824.8,3134.0,3868.4,3930.3,places 1 and 7 of 7 from the smallest,yes
+10,1,52,1673.6,1382.5,1682.4,1605.6,places 1 and 7 of 7 from the smallest,yes
+10,2,60,1765.6,1256.5,1772.6,1692.2,places 1 and 7 of 7 from the smallest,yes
