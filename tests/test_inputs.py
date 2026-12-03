@@ -101,6 +101,10 @@ class WorkingTables(unittest.TestCase):
         for name, text in extract_lake.texts().items():
             self.assertEqual(text, saved("data/reche2025/" + name), name)
 
+    def test_the_typed_lake_water_is_in_the_article(self):
+        need(self, extract_lake.ARTICLE)
+        self.assertEqual(extract_lake.missing_quotes(), [])
+
     def test_the_water_table_is_what_the_supplement_gives(self):
         need(self, extract_wu.SUPPLEMENT)
         for name, text in extract_wu.texts().items():
@@ -124,7 +128,8 @@ class WorkingTables(unittest.TestCase):
 
     def test_the_committed_tables_are_whole(self):
         for rel, rows in (("data/reche2025/edta-readings.csv", 520), ("data/reche2025/edta-columns.csv", 70),
-                          ("data/reche2025/edta-final.csv", 12), ("data/wu2016/table-s1.csv", 23),
+                          ("data/reche2025/edta-final.csv", 12), ("data/reche2025/phase1-final.csv", 12),
+                          ("data/reche2025/water.csv", 8), ("data/wu2016/table-s1.csv", 23),
                           ("data/wu2016/formation.csv", 6), ("data/thomasarrigo2018/table-s1.csv", 6),
                           ("data/thomasarrigo2018/table-s3.csv", 5), ("data/thomasarrigo2018/isotopes.csv", 126),
                           ("data/thomasarrigo2018/minerals.csv", 126), ("data/thomasarrigo2018/table-s11.csv", 42),
@@ -168,6 +173,11 @@ class WorkingTables(unittest.TestCase):
         self.assertEqual(waters["DOC (ppm)"]["seawater"], "0.547")
         final = {(r["concentration_mmol_per_l"], r["vial"]): r for r in table("data/reche2025/edta-final.csv")}
         self.assertTrue(re.match(r"^1648\.88", final[("10", "2")]["mean_of_vials_nm"]))
+        before = {(r["hours"], r["vial"]): r for r in table("data/reche2025/phase1-final.csv")}
+        self.assertTrue(re.match(r"^542\.95", before[("0", "2")]["mean_of_vials_nm"]))
+        self.assertTrue(re.match(r"^9014\.75", before[("119", "2")]["mean_of_vials_nm"]))
+        # the first phase ends where the binder's block begins: its last time is that block's concentration 0
+        self.assertEqual(before[("119", "2")]["mean_of_vials_nm"], final[("0", "2")]["mean_of_vials_nm"])
 
 
 if __name__ == "__main__":

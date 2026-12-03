@@ -1,0 +1,5 @@
+days,f57_dissolved,mixed_share_pct,mixed_share_least_by_rounding_pct,mixed_share_most_by_rounding_pct,old_iron_now_dissolved_umol,old_iron_now_dissolved_pct_of_the_solid,old_iron_in_the_extract_umol,old_iron_in_the_extract_pct_of_the_solid,f57_solid,new_iron_in_the_solid_pct,new_iron_least_by_rounding_pct,new_iron_most_by_rounding_pct
+0.083,0.42,26.1,25.0,27.3,6.68,4.4,8.52,5.6,0.13,11.8,10.8,12.9
+1,0.30,45.8,43.5,48.2,7.24,4.7,9.23,6.0,0.16,15.1,14.0,16.1
+7,0.19,88.2,82.2,94.9,8.54,5.6,10.07,6.6,0.17,16.1,15.1,17.2
+14,0.19,88.2,82.2,94.9,8.73,5.7,9.76,6.4,0.18,17.2,16.1,18.3

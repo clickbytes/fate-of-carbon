@@ -7,10 +7,12 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 ## Needs a decision
 
 - [T-0001](tasks/T-0001.md) · Write the first formulation of the hypothesis and choose the question of the first iteration · needs author · raised in 0.1.0
+- [T-0005](tasks/T-0005.md) · Whether to ask the authors of the lake paper how the series of five concentrations was run · needs author, person · raised in 0.1.0
 
 ## Work the project can do unaided
 
-Nothing.
+- [T-0002](tasks/T-0002.md) · Read the table of successive extracts in the supporting information of Zhou and others 2018 · needs data · raised in 0.1.0
+- [T-0004](tasks/T-0004.md) · Compute how much of the lake water's calcium and iron the binder holds at each concentration and at the lake's acidity · needs data · raised in 0.1.0
 
 ## Work that needs someone or something outside
 
@@ -18,7 +20,8 @@ Nothing.
 
 ## Blocked
 
-Nothing.
+- [T-0003](tasks/T-0003.md) · Read the articles of the three studies of iron, which no open route gave · needs access · raised in 0.1.0
+- [T-0006](tasks/T-0006.md) · Open Table 1 of Bratbak and Dundas 1984, which a person with a browser can · needs access · raised in 0.1.0
 
 ## Closed
 

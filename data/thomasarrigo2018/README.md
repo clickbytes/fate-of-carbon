@@ -14,6 +14,6 @@ The PDF is not committed. It is fetched into `external/thomasarrigo2018/` and ch
 
 Every value is written as the source prints it. A cell the source leaves empty or marks with a dash is empty.
 
-Two cells are kept as printed although they look like slips of the source. In Table S5 the iron of the solid of `Fh` at 1.0 mmol/L and 840 hours is printed as 180 (110), the same as the dissolved iron beside it, with 98 percent of the iron recovered; no calculation here uses that cell. In Table S1 the arsenic of the floc after the lowest dose is printed as 0.7 (1).
+Three cells are kept as printed although they look like slips of the source. Two are in one row of Table S5, `Fh` at 1.0 mmol/L and 840 hours. The iron of the solid is printed as 180 (110), the same as the dissolved iron beside it, with 98 percent of the iron recovered. The ratio in the same row is printed as 0.19 (0.30); the fractions of iron-56 and iron-57 printed in that row and in Table S3 give 1.19, as the footnote of the table defines the ratio. No calculation here uses either cell. The third is in Table S1: the arsenic of the floc after the lowest dose is printed as 0.7 (1).
 
 **The licence of these tables is not settled.** The values are the source's, taken from a file under a non-commercial licence, and the text of this repository is offered under CC BY 4.0. How these tables are described and licensed before the repository is made public is the author's decision and is recorded as a task. Until then the repository is private.

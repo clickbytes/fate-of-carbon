@@ -27,14 +27,39 @@ Nothing has been refuted yet.
 
 ## What stands
 
-No claim is recorded yet.
+20 claims stand: 3 assumed, 6 checked, 1 reproduced, 9 computed, 1 open.
+
+No claim is derived yet.
+
+- [C-0001](claims/C-0001.md) · observation, checked · In the article of Wu and others 2016 and in its supplementary file, no value gives the carbon of the particles as a share of their mass, by any method.
+- [C-0002](claims/C-0002.md) · observation, checked · In the text of the article of Reche and others 2025 held here, and in its supplementary spreadsheet, no value gives the carbon of the particles, their mass, or carbon as a share of anything.
+- [C-0003](claims/C-0003.md) · observation, checked · Of the five waters of Wu and others 2016, four showed a size increase that the authors mark as significant after filtration through 0.22 µm and one week, and one, the water extract of soil, did not.
+- [C-0004](claims/C-0004.md) · computation, computed · The supplementary spreadsheet of Reche and others 2025 holds, in its sheet `Exp.
+- [C-0005](claims/C-0005.md) · computation, computed · In the supplementary spreadsheet of Reche and others 2025, the smallest size of any of the ten vials after the binder is 1674 nm by the mean of its readings, 1257 nm by their median and 1606 nm by the source's own vial mean.
+- [C-0006](claims/C-0006.md) · observation, checked · The supplementary spreadsheet of Reche and others 2025 holds sizes after the binder at five concentrations, 2, 4, 6, 8 and 10 mmol/L, two vials at each (its sheet `Exp.
+- [C-0007](claims/C-0007.md) · assumption, assumed · The share of a solid's iron said to be exchanged with dissolved iron, when it is computed from the fraction of the label left in the dissolved iron, is the output of a model and not a measurement of exchange.
+- [C-0008](claims/C-0008.md) · computation, reproduced · The measure stated in C-0007, applied to the amounts and isotope fractions printed in Tables S4 to S6 of the supporting information of ThomasArrigo and others 2017, gives back the column of iron atoms exchanged that the authors print besid…
+- [C-0009](claims/C-0009.md) · computation, computed · Six solids were reacted for 840 hours with dissolved iron(II) at three doses (S-0006).
+- [C-0010](claims/C-0010.md) · computation, computed · For the two coprecipitates of ferrihydrite with polygalacturonic acid that hold the most carbon, `Fh-PGA_1.2` (11.5 percent of dry mass, 1.19 moles per mole of iron) and `Fh-PGA_2.5` (16.7 percent, 2.47), reacted for 840 hours with 5.0 mmo…
+- [C-0011](claims/C-0011.md) · computation, computed · ThomasArrigo and others 2018 measured the reacted solids by a second method, Mössbauer spectroscopy at 5 K, and print for each fitted spectrum the share of the signal in each kind of site (their Table S11).
+- [C-0012](claims/C-0012.md) · computation, computed · One of the six solids of ThomasArrigo and others 2018 is not made in the laboratory: a floc from a peatland, sieved under 40 µm (`Floc 5S`), with 18.1 percent carbon of dry mass and 2.18 moles of carbon per mole of iron.
+- [C-0013](claims/C-0013.md) · computation, computed · In ThomasArrigo and others 2017 the dissolved iron(II) added was 0.1 mmol/L, under one percent of the iron of the solid it met.
+- [C-0014](claims/C-0014.md) · observation, checked · Zhou and others 2018 precipitated ferrihydrite with five kinds of natural organic matter, all at an intended molar ratio of carbon to iron of 1.6, and reacted the solids with dissolved iron(II).
+- [C-0015](claims/C-0015.md) · computation, computed · Table S2 of the supporting information of Zhou and others 2018 has a column headed as the carbon content of the solid, in percent.
+- [C-0016](claims/C-0016.md) · observation, checked · The carbon of every iron solid read in this iteration, stated as D-0002 requires: | Solid | Carbon | Numerator and denominator | Unit observed | | --- | --- | --- | --- | | ferrihydrite alone (ThomasArrigo and others 2018) | 0.1 % | total…
+- [C-0017](claims/C-0017.md) · computation, computed · The mass of carbon over the mass of the repeating unit is 44.45 percent for cellulose, C6H10O5 (162.141 g/mol), and 40.92 percent for polygalacturonic acid, C6H8O6 (176.124 g/mol).
+- [C-0018](claims/C-0018.md) · observation, open · The research prompt of this repository gives, as an example to check, a carbon content of about 48 percent of the dry mass of cells of *Escherichia coli*, and names Table 1 of Bratbak and Dundas 1984 as its place.
+- [C-0019](claims/C-0019.md) · assumption, assumed · Two things are taken, and both are general knowledge of the method that was not read in a source for this repository.
+- [C-0020](claims/C-0020.md) · assumption, assumed · Before the reaction, 2.12 percent of the iron of each of the six solids is iron-57, the share in naturally occurring iron.
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Does a carbon share near that of biomass pick out structures that keep a function while their material is exchanged, or do the form, binding and supply of the carbon explain more?<br>Q-0003 Outside marine microgels, is there a system in which the carbon of the objects, the exchange of their material and what they keep were measured on the same samples? |
-| author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
+| data (the project can do these unaided) | Q-0002 Does a carbon share near that of biomass pick out structures that keep a function while their material is exchanged, or do the form, binding and supply of the carbon explain more?<br>Q-0003 Outside marine microgels, is there a system in which the carbon of the objects, the exchange of their material and what they keep were measured on the same samples?<br>T-0002 Read the table of successive extracts in the supporting information of Zhou and others 2018<br>T-0004 Compute how much of the lake water's calcium and iron the binder holds at each concentration and at the lake's acidity |
+| access | T-0003 Read the articles of the three studies of iron, which no open route gave<br>T-0006 Open Table 1 of Bratbak and Dundas 1984, which a person with a browser can |
+| author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0005 Whether to ask the authors of the lake paper how the series of five concentrations was run |
+| person | T-0005 Whether to ask the authors of the lake paper how the series of five concentrations was run |
 
 ## Recent versions
 

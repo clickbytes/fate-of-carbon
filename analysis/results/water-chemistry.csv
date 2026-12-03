@@ -1,0 +1,22 @@
+quantity_as_printed,seawater,jiaoxi_spring,wulai_spring,yms_spring,soil_water,soil_water_stands,waters_not_detected,waters_that_formed_particles_above_the_soil_water
+pH,7.97,7.82,7.12,2.99,7.23,neither,0,2 of 4
+Salinity (‰),"19,409",20,18,38,4,alone at the bottom,0,4 of 4
+EC (μS/cm),"38,005",696,619,"1,125",178,alone at the bottom,0,4 of 4
+DOC (ppm),0.547,1.520,1.436,14.415,3.206,neither,0,1 of 4
+SO4 (ppm),"1,592",ND,212,410,10,neither,1,3 of 4
+TP (ppm),0.004,0.006,0.009,0.012,0.024,alone at the top,0,0 of 4
+Na (ppm),"13,923",188,40,48,15,alone at the bottom,0,4 of 4
+Ca (ppm),389.9,11.2,74.4,88.9,24.6,neither,0,3 of 4
+Mg (ppm),52.6,2.8,35.9,39.1,2.8,neither,0,3 of 4
+Si (ppm),1.5,19.4,60.7,62.4,23.2,neither,0,2 of 4
+Al (ppm),0.23,ND,0.08,1.08,5.51,alone at the top,1,0 of 4
+Co (ppm),ND,ND,ND,ND,0.0051,alone at the top,4,0 of 4
+Cd (ppm),0.0015,0.0008,ND,ND,ND,neither,3,2 of 4
+Cr (ppm),0.0031,ND,0.0009,0.0024,ND,neither,2,3 of 4
+Cu (ppm),ND,ND,ND,ND,0.0064,alone at the top,4,0 of 4
+Mn (ppm),0.011,0.017,0.6,0.81,0.022,neither,0,2 of 4
+Ni (ppm),0.0077,0.0313,0.0007,0.0012,0.0036,neither,0,2 of 4
+Pb (ppm),0.0108,ND,ND,0.0014,ND,neither,3,2 of 4
+Sn (ppm),0.0216,ND,0.0204,0.0058,0.0152,neither,1,2 of 4
+Fe (ppm),0.0043,ND,0.022,0.0633,4.415,alone at the top,1,0 of 4
+Zn (ppm),0.0136,0.0124,0.0081,0.0042,0.026,alone at the top,0,0 of 4

@@ -1,0 +1,4 @@
+size_of_a_vial,size_at_2_mmol_per_l_nm,size_at_4_mmol_per_l_nm,size_at_6_mmol_per_l_nm,size_at_8_mmol_per_l_nm,size_at_10_mmol_per_l_nm,rank_correlation_over_ten_vials,share_of_assignments_at_least_as_extreme,assignments_enumerated,rank_correlation_over_five_means,size_at_2_over_size_at_10,smallest_vial_value_nm
+mean of all readings of the vial,7205.6,5261.2,3178.0,4048.2,1719.6,-0.886,0.00162,113400,-0.90,4.19,1673.6
+median of all readings of the vial,5857.5,3916.0,2445.2,3752.0,1319.5,-0.788,0.01085,113400,-0.90,4.44,1256.5
+"the source's vial mean, five of seven column means",7422.8,5103.0,3168.1,4112.0,1648.9,-0.886,0.00162,113400,-0.90,4.50,1605.6

@@ -6,4 +6,23 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 
 | Id | Claim | Type | Status | Novelty | Against its source |
 | --- | --- | --- | --- | --- | --- |
-| | No claim is recorded yet. | | | | |
+| [C-0001](../claims/C-0001.md) | Wu and others 2016 give carbon for the waters and none for the particles that formed in them | observation | checked | unknown | found in part |
+| [C-0002](../claims/C-0002.md) | The lake paper and its data give carbon for the lake water and none for the particles | observation | checked | unknown | found in part |
+| [C-0003](../claims/C-0003.md) | Dissolved organic carbon does not order the five waters of Wu and others 2016 by whether particles formed | observation | checked | unknown | found in part |
+| [C-0004](../claims/C-0004.md) | In the lake paper's own data, the size after the binder falls with its concentration | computation | computed | unknown | found in part |
+| [C-0005](../claims/C-0005.md) | At no concentration of the binder does the size return to that of the lake water before assembly | computation | computed | unknown | found in part |
+| [C-0006](../claims/C-0006.md) | The five concentrations of the binder are in the lake paper's data and not in its text | observation | checked | unknown | found in part |
+| [C-0007](../claims/C-0007.md) | A share of iron exchanged, computed from the dissolved iron, assumes that the exchanged iron is mixed evenly | assumption | assumed | known | found in part |
+| [C-0008](../claims/C-0008.md) | The measure of mixed iron gives back the exchange that ThomasArrigo and others 2017 print | computation | reproduced | known | found in part |
+| [C-0009](../claims/C-0009.md) | Across the six solids of ThomasArrigo and others 2018, the more carbon a solid holds, the more of its ferrihydrite diffraction still finds after five weeks | computation | computed | known | found in part |
+| [C-0010](../claims/C-0010.md) | In the two coprecipitates richest in carbon, about a third of the iron is new after five weeks at the highest dose, and diffraction still finds 85 and 94 percent ferrihydrite | computation | computed | reformulation | found in part |
+| [C-0011](../claims/C-0011.md) | A second method puts a third to a half of the iron-57 of the carbon-rich coprecipitates in lepidocrocite-like sites, where diffraction finds almost no lepidocrocite | computation | computed | reformulation | found in part |
+| [C-0012](../claims/C-0012.md) | The natural floc keeps its share of ferrihydrite, and the iron it started with is enough to account for all of it | computation | computed | unknown | found in part |
+| [C-0013](../claims/C-0013.md) | With little iron supplied, the coprecipitate rich in carbon exchanged an eighth of what ferrihydrite without carbon did; with more supplied, the same kind of solid came near it | computation | computed | known | found in part |
+| [C-0014](../claims/C-0014.md) | In Zhou and others 2018 the solids that turned to goethite hold the most carbon per iron, so the amount of carbon cannot be the reason the others stayed ferrihydrite | observation | checked | known | found in part |
+| [C-0015](../claims/C-0015.md) | The carbon share Zhou and others 2018 print for their solids is computed from a molar ratio, over a denominator that leaves most of the organic matter out | computation | computed | unknown | found in part |
+| [C-0016](../claims/C-0016.md) | The iron solids that kept their ferrihydrite hold 11 to 18 percent carbon of dry mass, and no solid read stands near the carbon share of biomass | observation | checked | unknown | found in part |
+| [C-0017](../claims/C-0017.md) | By its formula the repeating unit of cellulose is 44.45 percent carbon by mass, and that of polygalacturonic acid 40.92 percent | computation | computed | known | found in part |
+| [C-0018](../claims/C-0018.md) | About 48 percent of the dry mass of cells of Escherichia coli is carbon (attributed to Table 1 of Bratbak and Dundas 1984) | observation | open | known | not found |
+| [C-0019](../claims/C-0019.md) | In a Mössbauer spectrum of these solids, the share of the signal in a kind of site is the share of the solid's iron-57 in it | assumption | assumed | known | not compared |
+| [C-0020](../claims/C-0020.md) | The iron of the six solids of ThomasArrigo and others 2018 holds the natural share of iron-57 before the reaction | assumption | assumed | known | found |
