@@ -137,6 +137,12 @@ def claim(root, old=None, new=None):
 # Checks that warn and fail nothing: the case requires the warning, and a zero exit.
 WARNINGS = ["branch", "readme"]
 
+def stated(root):
+    """The version the copy states. A case about a release writes this one and no number typed here,
+    so that it keeps testing when the version moves."""
+    return re.search(r'^version\s*=\s*"([^"]+)"', read(root, "pyproject.toml"), re.M).group(1)
+
+
 def in_progress(root):
     """Put the copy in the state 'version in progress', whatever state the repository is in."""
     write(root, "CHANGELOG.md", re.sub(r"^## \d+\.\d+\.\d+ \(\d{4}-\d{2}-\d{2}\)\n", "", read(root, "CHANGELOG.md"), flags=re.M))
@@ -146,7 +152,7 @@ def in_progress(root):
 def released(root):
     """Put the copy in the state 'released'."""
     in_progress(root)
-    write(root, "CHANGELOG.md", read(root, "CHANGELOG.md").replace("## Unreleased\n", "## Unreleased\n\n## 0.1.0 (2026-12-03)\n", 1))
+    write(root, "CHANGELOG.md", read(root, "CHANGELOG.md").replace("## Unreleased\n", "## Unreleased\n\n## %s (2026-12-03)\n" % stated(root), 1))
     write(root, "CITATION.cff", read(root, "CITATION.cff").rstrip("\n") + '\ndate-released: "2026-12-03"\n')
 
 
@@ -167,7 +173,7 @@ CASES = {
     "manuscript": (lambda r: write(r, "manuscript/99-stray.md", "## A section nobody listed\n"),
                    "manuscript/99-stray.md"),
     "generated": (lambda r: write(r, "TODO.md", read(r, "TODO.md") + "\n- a line typed by hand\n"), "TODO.md"),
-    # the repository is in progress at 0.1.0; a branch that is another version must refuse it
+    # the copy is put in the released state at the version it states; a branch of another version must refuse it
     "branch": (released, "pyproject.toml", {"RESEARCH_BRANCH": "version/0.9"}),
     "readme": (lambda r: write(r, "tools/readme-template.md", read(r, "tools/readme-template.md") + "\nIt has 37 claims.\n"),
                "tools/readme-template.md"),
@@ -179,7 +185,7 @@ MORE = [
     ("branch", released, "pyproject.toml", {"RESEARCH_BRANCH": "version/zero"}),
     ("version", lambda r: (in_progress(r), write(r, "CITATION.cff", read(r, "CITATION.cff") + 'date-released: "2026-12-03"\n')),
      "CITATION.cff"),
-    ("version", lambda r: (in_progress(r), sub(r, "CHANGELOG.md", "## Unreleased\n", "## Unreleased\n\n## 0.1.0 (2026-12-03)\n")),
+    ("version", lambda r: (in_progress(r), sub(r, "CHANGELOG.md", "## Unreleased\n", "## Unreleased\n\n## %s (2026-12-03)\n" % stated(r))),
      "CITATION.cff"),
     ("fields", lambda r: add(r, "iterations/I-9001.md", ITERATION.replace("version: 0.1", "version: one"), "I-9001"),
      "iterations/I-9001.md"),
