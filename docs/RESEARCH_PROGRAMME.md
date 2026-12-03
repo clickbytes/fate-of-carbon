@@ -49,4 +49,4 @@ They are to be compared on one measurable property if the data allow it. If they
 | tasks 2 and 5 | tasks, until an iteration takes them |
 | the deliverables | the *Result*, *Decision* and *What it opens* sections of the iteration; the report to the author is given in conversation and is not a file here |
 
-The predictions of the first iteration as they were stamped are in [iteration-1/](iteration-1/README.md).
+The predictions of the first iteration as they were stamped, and its first report of results as it was written, are in [iteration-1/](iteration-1/README.md).

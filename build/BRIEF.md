@@ -8,17 +8,18 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 20: 3 assumed, 6 checked, 1 reproduced, 9 computed, 1 open |
-| Questions | 3 open or proposed, of 3 |
+| Claims | 22: 3 assumed, 6 checked, 1 reproduced, 9 computed, 1 open, 2 refuted |
+| Questions | 5 open or proposed, of 6 |
 | Decisions | 2 in force, 0 superseded |
-| Iterations | 1: 1 running |
+| Iterations | 1: 1 closed |
 | Sources | 11: 2 fulltext, 4 abstract, 5 extract |
-| Open tasks | 6, of which 4 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 12 neutral |
+| Open tasks | 11, of which 7 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 17 neutral |
 
 ## What has been overturned
 
-Nothing yet.
+- [C-0021](../claims/C-0021.md) · refuted · The size of the lake particles after a binder of calcium and iron does not depend on the binder's concentration (a prediction of the first iteration)
+- [C-0022](../claims/C-0022.md) · refuted · In iron solids with organic matter the exchange of iron does not fall in step with what is kept: at the highest carbon per iron it is at least half of what it is at the lowest (a prediction of the first iteration)
 
 ## What stands
 
@@ -49,11 +50,13 @@ Nothing yet.
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
 | [Q-0002](../questions/Q-0002.md) | Does a carbon share near that of biomass pick out structures that keep a function while their material is exchanged, or do the form, binding and supply of the carbon explain more? | open | data | For at least two systems outside marine microgels: the organic-carbon share of the objects themselves, stated as the decision D-0002 requires, set beside a measured exchange of the active material and a readout of what… |
-| [Q-0003](../questions/Q-0003.md) | Outside marine microgels, is there a system in which the carbon of the objects, the exchange of their material and what they keep were measured on the same samples? | open | data | The supplements and data of the two named groups read for a carbon content of the particles with a denominator of mass, for a traced exchange and for a kept property, each located by its table, sheet and columns. It is… |
+| [Q-0004](../questions/Q-0004.md) | Does the natural iron floc go on holding its arsenic while its iron is exchanged, and can the iron that never left account for all of it? | open | data | The measure and the condition for each answer are fixed here, before anything is computed. They are fixed after the tables were seen, which is said below. The measure: 1. the arsenic in solution at each dose and hour, a… |
+| [Q-0005](../questions/Q-0005.md) | Has the carbon of the particles themselves been measured, per mass, for either of the two groups the prompt names? | open | data | A recorded search: the indexes, the queries with their dates and counts, and how far each hit was read. It is answered *yes* by a carbon content of particles of either group with its numerator, its denominator of mass,… |
+| [Q-0006](../questions/Q-0006.md) | Is there a second system, of another kind than iron oxyhydroxide with organic matter, in which the carbon of the objects, a traced exchange and what is kept were measured on the same samples? | open | data | As for Q-0003. It is answered *yes* by one further system whose open data give the carbon of the objects stated as D-0002 requires, an exchange traced by a label and a kept property, on the same samples in one experimen… |
 
 ## Iterations under way
 
-- [I-0001](../iterations/I-0001.md) · running · Where the carbon of the particles, the exchange of their material and what they keep meet on the same samples · on Q-0003
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -61,7 +64,28 @@ Nothing yet.
 - [T-0003](../tasks/T-0003.md) · blocked · needs access · Read the articles of the three studies of iron, which no open route gave
 - [T-0005](../tasks/T-0005.md) · decide · needs author, person · Whether to ask the authors of the lake paper how the series of five concentrations was run
 - [T-0006](../tasks/T-0006.md) · blocked · needs access · Open Table 1 of Bratbak and Dundas 1984, which a person with a browser can
+- [T-0009](../tasks/T-0009.md) · decide · needs author · Whether anything found here is carried back to the parent project
+- [T-0010](../tasks/T-0010.md) · decide · needs author · Whether the repository is made public, and what then becomes of the tables read from supplements under a non-commercial licence
+- [T-0011](../tasks/T-0011.md) · decide · needs author · Which system the second iteration takes, and what its samples are chosen by
 
 ## Latest released changes
 
-Nothing released yet.
+**0.1.0 (2026-12-03)**
+
+- [neutral] The repository starts from the research boilerplate: records, one validator, generated views (D-0001). `main` is an index and each iteration is one branch `version/0.Y`; the README is compiled from the records and `VERSIONS.md` lists the released versions.
+- [neutral] The author's research prompt of 3 December 2026 is kept whole, and the programme it sets is recorded: the question of the programme (Q-0002), the question the first iteration takes (Q-0003), and how a carbon share is stated and what counts as a property kept through exchange (D-0002). No hypothesis is adopted; its formulation stays the author's (Q-0001).
+- [neutral] The first iteration is opened (I-0001). Its five predictions are kept as the file stood when the last was written, before the data each concerns were opened and before this repository existed; the record says that only the working session's own clock dates them.
+- [neutral] The eleven sources of the first iteration are recorded with how far each was read (S-0001 to S-0011): two in full, five as named extracts and four as abstracts only. No file of anybody else's is committed: seven inputs are fetched and checked against recorded checksums, fifteen working tables are read out of them by scripts, each value as printed, and one is typed by hand and checked against the article's text. A statement that something is absent rests on a recorded search with its count and its hits, and every quotation in a record is looked up in the text of its source.
+- [neutral] The four calculations of the first iteration are in the repository as scripts that read the working tables and nothing else, with eighteen tables of results that a test regenerates, and twenty claims (C-0001 to C-0020), each of which names the tests that hold the numbers it computes; two of them compute nothing and name none. One more table is read from the lake spreadsheet and one more is typed by hand from the article: sixteen working tables are now read by scripts and two are typed. Nothing in this version is marked for or against a hypothesis, because none is adopted (Q-0001); each entry says which road of Q-0002 it bears on.
+- [neutral] Neither of the two groups the prompt names gives the carbon of its particles: the study of the five waters gives carbon for the waters, and the lake study and its data for the lake water (C-0001, C-0002). In the five waters the dissolved organic carbon does not order which formed particles (C-0003). For these groups the comparison by carbon share, the first road of Q-0002, cannot be made: the join breaks at the particle.
+- [neutral] In the lake study's own data the size after a binder of cations falls more than fourfold over five concentrations, the lowest of which is already forty times the calcium and iron of the water (C-0004), and at none does it return to the size before assembly (C-0005). The series is in the data and not in the article (C-0006). Overturned: this iteration's own prediction that the size would not depend on the concentration.
+- [neutral] Iron oxyhydroxide with organic matter is a system in which the carbon of the solid, an exchange traced by a label and a kept mineral phase are given for the same solids in one experiment. The more carbon, the more ferrihydrite diffraction still finds (C-0009). In the two made solids richest in carbon about a third of the iron is new at the highest dose and diffraction still finds most of the solid as ferrihydrite (C-0010); a second method puts a large part of the new iron in sites diffraction does not report (C-0011); in the natural floc the iron that never left is enough to be all the ferrihydrite found (C-0012). What is kept is structure. No function was read.
+- [neutral] On the second road of Q-0002: at one intended ratio of carbon to iron the outcome goes by the kind of organic matter and not its amount (C-0014); the share of iron exchanged depends on how much iron is supplied and for how long (C-0013); no solid read is near the carbon share of a biomass (C-0016), and the reference figure the prompt names for that share was not found in what was read of its source (C-0018).
+- [neutral] The share of iron exchanged that this literature prints is the output of a model of even mixing. It is recorded as an assumption (C-0007), with two more that the calculations take (C-0019, C-0020); it gives back the values one study prints (C-0008) and exceeds what a share can be for the solids poorest in carbon in the other. Every result here is stated first without the model. One source's carbon share of a solid is computed over a denominator that leaves most of the organic matter out (C-0015).
+- [neutral] Overturned, of what this project said in its working session before the repository existed: the third part of prediction F1 was reported as held for the made solid, and by its letter it failed at the highest dose (C-0013); the rank correlations were given by carbon per dry mass where the prediction was worded per iron (C-0009); and it was said that at the two lower doses the old iron could account for all the ferrihydrite found, which is not so at the middle dose (C-0010). In the records of this version: a sentence of a source record on how two constants enter the calculation is struck and corrected (S-0008), and a third cell of a source's table that looks like a slip is noted (S-0006).
+- [neutral] What the calculations leave owed is recorded as five tasks: a table of one supporting information that looks inside a solid and was not read (T-0002), the three articles that no open route gave (T-0003), what the binder holds at the lake's acidity (T-0004), whether to ask the lake study's authors about their series, which is the author's choice (T-0005), and the table that would give the reference carbon share of a bacterium (T-0006).
+- [neutral] The first iteration is closed (I-0001) and its question is answered (Q-0003). Yes: one system outside marine microgels has the carbon of the solid, an exchange traced by a label and a kept property on the same samples, iron oxyhydroxide with organic matter (C-0010). No, for the two groups the prompt names: the join breaks at the particle. Of the five predictions three held. In the fourth, on the lake particles, the part that mattered failed. In the fifth, on the iron solids, one part failed where little iron was supplied and for the natural floc, and one held only in part. The two predictions that failed stay in the record as refuted claims, so that the brief leads with them (C-0021, C-0022).
+- [neutral] The first report of the results, written in the working folder before this repository existed, is kept as it was beside the predictions, with a list of what in it does not stand: seven statements that the claims correct, and three that no record supports and nothing uses.
+- [neutral] Three questions are opened: whether the natural floc goes on holding its arsenic while its iron is exchanged (Q-0004), whether anyone has measured the carbon of the particles themselves in the two named groups (Q-0005), and whether there is a second system of another kind (Q-0006). The question of the programme stays open and now waits for the first and the third (Q-0002). The first of them fixes its measure after its tables were seen, and says so: nothing about their direction can be predicted any more.
+- [neutral] Two of the prompt's five tasks were not done, or done in part, and are recorded as owed: the mechanisms of the other materials side by side (T-0007) and the dependence on the surroundings (T-0008). Three choices are put to the author with their options and costs: what is carried back to the parent project (T-0009), whether the repository is made public and what then becomes of the tables read from supplements under a non-commercial licence (T-0010), and which system the second iteration takes (T-0011). The task of the first formulation now lists what a formulation could be after this iteration (T-0001).
+- [neutral] The paper has an abstract, written from the records, and its first section says that no hypothesis is adopted.

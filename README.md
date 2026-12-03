@@ -11,19 +11,22 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.1.0**, in progress, draft: this is not a release. No version has been released yet.
+**Version 0.1.0**, released 2026-12-03.
 
 ## What is happening now
 
-- No iteration has been closed yet.
-- Under way: [I-0001](iterations/I-0001.md) Where the carbon of the particles, the exchange of their material and what they keep meet on the same samples · running · on the branch `version/0.1`
-- Recommended next: [Q-0002](questions/Q-0002.md) Does a carbon share near that of biomass pick out structures that keep a function while their material is exchanged, or do the form, binding and supply of the carbon explain more?
+- Last closed iteration: [I-0001](iterations/I-0001.md) Where the carbon of the particles, the exchange of their material and what they keep meet on the same samples
+  - Question: [Q-0003](questions/Q-0003.md) Outside marine microgels, is there a system in which the carbon of the objects, the exchange of their material and what they keep were measured on the same samples?
+  - Decision: Q-0003 is answered *yes*.
+  - Direction of its changes: neutral
+- Recommended next: [Q-0004](questions/Q-0004.md) Does the natural iron floc go on holding its arsenic while its iron is exchanged, and can the iron that never left account for all of it?
   - Needs: data
   - To be worked on the branch `version/0.2`
 
 ## What has been overturned
 
-Nothing has been refuted yet.
+- [C-0021](claims/C-0021.md) · refuted · The size of the lake particles after a binder of calcium and iron does not depend on the binder's concentration (a prediction of the first iteration)
+- [C-0022](claims/C-0022.md) · refuted · In iron solids with organic matter the exchange of iron does not fall in step with what is kept: at the highest carbon per iron it is at least half of what it is at the lowest (a prediction of the first iteration)
 
 ## What stands
 
@@ -56,14 +59,16 @@ No claim is derived yet.
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Does a carbon share near that of biomass pick out structures that keep a function while their material is exchanged, or do the form, binding and supply of the carbon explain more?<br>Q-0003 Outside marine microgels, is there a system in which the carbon of the objects, the exchange of their material and what they keep were measured on the same samples?<br>T-0002 Read the table of successive extracts in the supporting information of Zhou and others 2018<br>T-0004 Compute how much of the lake water's calcium and iron the binder holds at each concentration and at the lake's acidity |
+| data (the project can do these unaided) | Q-0002 Does a carbon share near that of biomass pick out structures that keep a function while their material is exchanged, or do the form, binding and supply of the carbon explain more?<br>Q-0004 Does the natural iron floc go on holding its arsenic while its iron is exchanged, and can the iron that never left account for all of it?<br>Q-0005 Has the carbon of the particles themselves been measured, per mass, for either of the two groups the prompt names?<br>Q-0006 Is there a second system, of another kind than iron oxyhydroxide with organic matter, in which the carbon of the objects, a traced exchange and what is kept were measured on the same samples?<br>T-0002 Read the table of successive extracts in the supporting information of Zhou and others 2018<br>T-0004 Compute how much of the lake water's calcium and iron the binder holds at each concentration and at the lake's acidity<br>T-0007 Set the mechanisms of the other materials side by side, which the prompt's second task asks and the first iteration did not do<br>T-0008 Check the dependence on the surroundings, the prompt's fifth task, of which the first iteration answered one part |
 | access | T-0003 Read the articles of the three studies of iron, which no open route gave<br>T-0006 Open Table 1 of Bratbak and Dundas 1984, which a person with a browser can |
-| author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0005 Whether to ask the authors of the lake paper how the series of five concentrations was run |
+| author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration<br>T-0005 Whether to ask the authors of the lake paper how the series of five concentrations was run<br>T-0009 Whether anything found here is carried back to the parent project<br>T-0010 Whether the repository is made public, and what then becomes of the tables read from supplements under a non-commercial licence<br>T-0011 Which system the second iteration takes, and what its samples are chosen by |
 | person | T-0005 Whether to ask the authors of the lake paper how the series of five concentrations was run |
 
 ## Recent versions
 
-No version has been released yet.
+| Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.1.0 | 2026-12-03 | [I-0001](iterations/I-0001.md) | Q-0003 Outside marine microgels, is there a system in which the carbon of the objects, the exchange of their material and what they keep were measured on the same samples? | Q-0003 is answered *yes*. | no | neutral | [v0.1.0](https://github.com/clickbytes/fate-of-carbon/tree/v0.1.0) | [notes](https://github.com/clickbytes/fate-of-carbon/releases/tag/v0.1.0) |
 
 ## What to read
 

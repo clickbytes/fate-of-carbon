@@ -50,7 +50,7 @@ Each reads committed working tables under `data/` and nothing else, so it runs o
 | C-0014 to C-0017, carbon as a share with its denominator | `formula_carbon.py` | `data/thomasarrigo2018/table-s1.csv`, `data/zhou2018/table-s1.csv` and `table-s2.csv` | `python analysis/formula_carbon.py` | three tables `results/carbon-*.csv`. The atomic masses are typed in the script from general knowledge |
 | the measures themselves | `rank_statistics.py` | none | `python -m unittest tests.test_calculations` | ranks with ties, the rank correlation, and the exact share on a case small enough to count by hand |
 
-C-0001, C-0002 and C-0006 are statements of absence and rest on the searches of `absences.py` above. C-0018 and C-0019 have no calculation.
+C-0001, C-0002 and C-0006 are statements of absence and rest on the searches of `absences.py` above. C-0018 and C-0019 have no calculation. C-0021 and C-0022 are predictions of the first iteration that failed: the tests they name are those of C-0004, and of C-0012 and C-0013.
 
 
 ## Simulations
