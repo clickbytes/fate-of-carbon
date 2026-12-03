@@ -8,3 +8,4 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 
 - [neutral] The repository starts from the research boilerplate: records, one validator, generated views (D-0001). `main` is an index and each iteration is one branch `version/0.Y`; the README is compiled from the records and `VERSIONS.md` lists the released versions.
+- [neutral] The author's research prompt of 3 December 2026 is kept whole, and the programme it sets is recorded: the question of the programme (Q-0002), the question the first iteration takes (Q-0003), and how a carbon share is stated and what counts as a property kept through exchange (D-0002). No hypothesis is adopted; its formulation stays the author's (Q-0001).

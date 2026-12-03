@@ -10,6 +10,18 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by naming that decision in `answered_by`.
 
+## Q-0002 · Does a carbon share near that of biomass pick out structures that keep a function while their material is exchanged, or do the form, binding and supply of the carbon explain more?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0002.md)
+
+**What would close it.** For at least two systems outside marine microgels: the organic-carbon share of the objects themselves, stated as the decision D-0002 requires, set beside a measured exchange of the active material and a readout of what is kept, on the same samples. It is answered for the first road if the share orders the outcomes across those systems and across kinds of organic matter within one; it is answered against it if, at a comparable share, the outcome is ordered by the kind of organic matter, its binding or the supply instead. A single system, or shares taken from different samples than the outcomes, closes nothing.
+
+## Q-0003 · Outside marine microgels, is there a system in which the carbon of the objects, the exchange of their material and what they keep were measured on the same samples?
+
+**Status:** open · **Needs:** data · [record](questions/Q-0003.md)
+
+**What would close it.** The supplements and data of the two named groups read for a carbon content of the particles with a denominator of mass, for a traced exchange and for a kept property, each located by its table, sheet and columns. It is answered *yes* by one system, in the named groups or elsewhere, whose open data give all three on the same samples and allow one calculation; it is answered *no* by a recorded search that finds none, with its queries. Either answer names the unit observed: a particle, a preparation, a batch.
+
 ## Settled
 
 None yet.

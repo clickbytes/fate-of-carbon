@@ -9,12 +9,12 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 0: none |
-| Questions | 1 open or proposed, of 1 |
-| Decisions | 1 in force, 0 superseded |
+| Questions | 3 open or proposed, of 3 |
+| Decisions | 2 in force, 0 superseded |
 | Iterations | 0: none |
 | Sources | 0: none |
 | Open tasks | 1, of which 1 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 1 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 2 neutral |
 
 ## What has been overturned
 
@@ -29,6 +29,8 @@ Nothing yet.
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
+| [Q-0002](../questions/Q-0002.md) | Does a carbon share near that of biomass pick out structures that keep a function while their material is exchanged, or do the form, binding and supply of the carbon explain more? | open | data | For at least two systems outside marine microgels: the organic-carbon share of the objects themselves, stated as the decision D-0002 requires, set beside a measured exchange of the active material and a readout of what… |
+| [Q-0003](../questions/Q-0003.md) | Outside marine microgels, is there a system in which the carbon of the objects, the exchange of their material and what they keep were measured on the same samples? | open | data | The supplements and data of the two named groups read for a carbon content of the particles with a denominator of mass, for a traced exchange and for a kept property, each located by its table, sheet and columns. It is… |
 
 ## Iterations under way
 

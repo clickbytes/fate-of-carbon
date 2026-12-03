@@ -19,6 +19,7 @@ Paweł Potępa
 | Id | Decision | Date |
 | --- | --- | --- |
 | [D-0001](../decisions/D-0001.md) | The project is kept as a research compendium of records, with one validator and generated views | 2026-12-03 |
+| [D-0002](../decisions/D-0002.md) | How a carbon share is stated, and what counts as a property kept through exchange | 2026-12-03 |
 
 ## 2. Claims and their evidence
 
@@ -35,3 +36,5 @@ The questions this work has not settled, each with what would close it and what 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
+| [Q-0002](../questions/Q-0002.md) | Does a carbon share near that of biomass pick out structures that keep a function while their material is exchanged, or do the form, binding and supply of the carbon explain more? | open | data | For at least two systems outside marine microgels: the organic-carbon share of the objects themselves, stated as the decision D-0002 requires, set beside a measured exchange of the active material and a readout of what… |
+| [Q-0003](../questions/Q-0003.md) | Outside marine microgels, is there a system in which the carbon of the objects, the exchange of their material and what they keep were measured on the same samples? | open | data | The supplements and data of the two named groups read for a carbon content of the particles with a denominator of mass, for a traced exchange and for a kept property, each located by its table, sheet and columns. It is… |

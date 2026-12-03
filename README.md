@@ -16,8 +16,8 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 ## What is happening now
 
 - No iteration has been closed yet.
-- Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
-  - Needs: author
+- Recommended next: [Q-0003](questions/Q-0003.md) Outside marine microgels, is there a system in which the carbon of the objects, the exchange of their material and what they keep were measured on the same samples?
+  - Needs: data
   - To be worked on the branch `version/0.1`
 
 ## What has been overturned
@@ -32,6 +32,7 @@ No claim is recorded yet.
 
 | Needs | Open |
 | --- | --- |
+| data (the project can do these unaided) | Q-0002 Does a carbon share near that of biomass pick out structures that keep a function while their material is exchanged, or do the form, binding and supply of the carbon explain more?<br>Q-0003 Outside marine microgels, is there a system in which the carbon of the objects, the exchange of their material and what they keep were measured on the same samples? |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
 
 ## Recent versions
