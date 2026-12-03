@@ -16,9 +16,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 ## What is happening now
 
 - No iteration has been closed yet.
-- Recommended next: [Q-0003](questions/Q-0003.md) Outside marine microgels, is there a system in which the carbon of the objects, the exchange of their material and what they keep were measured on the same samples?
+- Under way: [I-0001](iterations/I-0001.md) Where the carbon of the particles, the exchange of their material and what they keep meet on the same samples · running · on the branch `version/0.1`
+- Recommended next: [Q-0002](questions/Q-0002.md) Does a carbon share near that of biomass pick out structures that keep a function while their material is exchanged, or do the form, binding and supply of the carbon explain more?
   - Needs: data
-  - To be worked on the branch `version/0.1`
+  - To be worked on the branch `version/0.2`
 
 ## What has been overturned
 

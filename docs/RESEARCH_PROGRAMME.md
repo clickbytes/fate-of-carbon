@@ -48,3 +48,5 @@ They are to be compared on one measurable property if the data allow it. If they
 | task 4, predictions before results | the *Prediction* section of an iteration, and the stamped file kept beside this one for the first iteration |
 | tasks 2 and 5 | tasks, until an iteration takes them |
 | the deliverables | the *Result*, *Decision* and *What it opens* sections of the iteration; the report to the author is given in conversation and is not a file here |
+
+The predictions of the first iteration as they were stamped are in [iteration-1/](iteration-1/README.md).
