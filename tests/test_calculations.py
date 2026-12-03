@@ -102,8 +102,9 @@ class Measures(unittest.TestCase):
         self.assertEqual(formula_carbon.atoms("C6H10O5"), {"C": 6, "H": 10, "O": 5})
         self.assertEqual(formula_carbon.atoms("FeOOH"), {"Fe": 1, "O": 2, "H": 1})
         self.assertAlmostEqual(formula_carbon.carbon_share("C"), 100.0)
+        self.assertEqual(formula_carbon.atoms("C2H5NO2"), {"C": 2, "H": 5, "N": 1, "O": 2})
         with self.assertRaises(ValueError):
-            formula_carbon.atoms("C6H10N")
+            formula_carbon.atoms("C6H10S")
 
     def test_not_detected_is_below_every_number_and_tied_with_itself(self):
         values = {"a": water_chemistry.value("ND"), "b": water_chemistry.value("0.0001"), "c": water_chemistry.value("1,592")}
@@ -466,6 +467,29 @@ class Iron(unittest.TestCase):
         formulas = by(results("carbon-of-formulas.csv"), "formula")
         self.assertEqual(formulas[("C6H10O5",)]["carbon_pct_of_mass"], "44.45")
         self.assertEqual(formulas[("C6H8O6",)]["carbon_pct_of_mass"], "40.92")
+
+    def test_carbon_of_eight_small_formulas(self):
+        """C-0023. A share by mass, of compounds that form where nothing lives and of compounds living things make."""
+        share = {f[0]: float(r["carbon_pct_of_mass"]) for f, r in by(results("carbon-of-formulas.csv"), "formula").items()}
+        printed = {f[0]: r["carbon_pct_of_mass"] for f, r in by(results("carbon-of-formulas.csv"), "formula").items()}
+        without_life = ["CH4", "HCN", "CH2O", "C2H5NO2", "CH2O2", "CH4N2O"]
+        of_life = ["C6H10O5", "C6H8O6", "C6H12O6", "C16H32O2"]
+        self.assertEqual([printed[f] for f in without_life], ["74.87", "44.44", "40.00", "32.00", "26.10", "20.00"])
+        self.assertEqual([printed[f] for f in of_life], ["44.45", "40.92", "40.00", "74.94"])
+        # The masses of the units, as the statement prints them.
+        mass = {f[0]: r["mass_of_the_unit_g_per_mol"] for f, r in by(results("carbon-of-formulas.csv"), "formula").items()}
+        self.assertEqual([mass[f] for f in without_life], ["16.043", "27.026", "30.026", "75.067", "46.025", "60.056"])
+        self.assertEqual([mass[f] for f in of_life], ["162.141", "176.124", "180.156", "256.430"])
+        # Three pairs, one of each kind in each, stand within a tenth of a point.
+        for a, b in (("CH4", "C16H32O2"), ("HCN", "C6H10O5"), ("CH2O", "C6H12O6")):
+            self.assertLess(abs(share[a] - share[b]), 0.1, (a, b))
+        # The six run from 20.00 to 74.87 and the four from 40.00 to 74.94: three of the four lie inside the range
+        # of the six, and the fourth stands 0.07 of a point above its top.
+        low, high = min(share[f] for f in without_life), max(share[f] for f in without_life)
+        self.assertEqual((low, high), (20.0, 74.87))
+        self.assertEqual((min(share[f] for f in of_life), max(share[f] for f in of_life)), (40.0, 74.94))
+        self.assertEqual(sorted(f for f in of_life if low <= share[f] <= high), ["C6H10O5", "C6H12O6", "C6H8O6"])
+        self.assertAlmostEqual(share["C16H32O2"] - high, 0.07)
 
 
 if __name__ == "__main__":

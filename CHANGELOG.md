@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [neutral] By formula, a share of carbon by mass does not tell a compound that living things make from one that forms without them: hydrogen cyanide is 44.44 percent carbon and cellulose 44.45, formaldehyde and glucose both 40.00, methane 74.87 and palmitic acid 74.94 (C-0023). The prompt's first task asked for material of abiotic origin beside cellulose, and the first iteration had not done it. It bears on the first road of Q-0002 and does not close it: these are pure compounds, and the question asks for objects.
+
 ## 0.1.0 (2026-12-03)
 
 

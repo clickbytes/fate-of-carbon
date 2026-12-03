@@ -30,7 +30,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-20 claims stand: 3 assumed, 6 checked, 1 reproduced, 9 computed, 1 open.
+21 claims stand: 3 assumed, 6 checked, 1 reproduced, 10 computed, 1 open.
 
 No claim is derived yet.
 
@@ -54,6 +54,7 @@ No claim is derived yet.
 - [C-0018](claims/C-0018.md) · observation, open · The research prompt of this repository gives, as an example to check, a carbon content of about 48 percent of the dry mass of cells of *Escherichia coli*, and names Table 1 of Bratbak and Dundas 1984 as its place.
 - [C-0019](claims/C-0019.md) · assumption, assumed · Two things are taken, and both are general knowledge of the method that was not read in a source for this repository.
 - [C-0020](claims/C-0020.md) · assumption, assumed · Before the reaction, 2.12 percent of the iron of each of the six solids is iron-57, the share in naturally occurring iron.
+- [C-0023](claims/C-0023.md) · computation, computed · The mass of carbon over the mass of the formula, for eight small compounds, with the two repeating units of C-0017 beside them: | Compound | Formula | Mass, g/mol | Carbon, % of mass | Taken here as | | --- | --- | --- | --- | --- | | meth…
 
 ## What is open, and who has to move it
 
