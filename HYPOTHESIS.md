@@ -44,6 +44,8 @@ What can be ended here is a part of the scenario:
 2. *A step, as one that goes on today.* It is ended when, for every known route to it, what the route needs is measured to be absent from the Earth of today, or its product is measured to be removed faster than it is made wherever it was looked for. A missing observation does not do this, and a measured negative does.
 3. *The chain between two neighbouring steps.* It is ended when every known route to the second needs conditions under which the product of the first does not last (C-0024).
 
+In this repository, the words *living* and *of living origin* carry four senses that must not be conflated. *Made by a living thing* is `alive:made-by-living`: a step falls on this sense. Comparisons with *living things* as a class, such as the amino acids living things use, are `alive:reference-class`: a comparison uses this sense and ends no step. *Of living origin* is `origin:provenance`, the origin of a sample or material. Claims that something is itself living use `alive:itself-living`, and the hypothesis is about this fourth sense. The senses are defined in the [vocabulary of likeness](https://github.com/clickbytes/recurrent-abiogenesis/blob/main/docs/VOCABULARY.md) (vocabulary of likeness, 4 December 2026), Section 4.
+
 ## What is meant by the words
 
 Each term is defined once, where it is introduced. When a word has several meanings that the evidence can reach separately, name them here and make every claim say which one it reaches.
