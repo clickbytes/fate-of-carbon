@@ -82,6 +82,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A count, by a script with a test, of the skeletons of n atoms for an atom that bonds to at most four others beside one that bonds to at most three and one that bonds to at most two, to a stated n. And a table, from a source that was read, of the strengths of the bonds that carbon makes with itself and with hydrogen, oxygen and nitrogen, beside those of silicon, with what is measured of how long each lasts in water. It is answered for the number of forms if the counts differ by orders of magnitude at the sizes of small compounds. It is answered for the lasting if they do not and the measured strengths and rates differ. A count of skeletons leaves out rings, double bonds, the other elements and the two hands of a molecule, and the answer says so.
 
+## Q-0015 · What span does the word still cover: a moment, a window of years, the conditions of the present Earth, or the time a place has been running?
+
+**Status:** proposed · **Needs:** author · [record](questions/Q-0015.md)
+
+**What would close it.** A decision of the author's that says what *still* covers, since it is a definition of a word of the hypothesis. It is closed *adopted* by a decision record that names the readings kept and rewords the second condition of `HYPOTHESIS.md` under *What would refute it*, which now says *a step, as one that goes on today* and gives *today* no span; that rewording is made before any result it concerns. It is closed *refused* by the author's saying that the word is to stay loose, in which case the plan keeps *goes on today* as Q-0010 has it and the third reading is not run as a test. Whether the decision changes the formulation is for the author to say with it. The statement itself, *life may still be arising on the Earth*, is not reworded by any of the three readings.
+
 ## Settled
 
 - [Q-0003](questions/Q-0003.md) · Outside marine microgels, is there a system in which the carbon of the objects, the exchange of their material and what they keep were measured on the same samples? · answered by I-0001, C-0010, C-0001, C-0002
