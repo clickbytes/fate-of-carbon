@@ -13,14 +13,16 @@ How a reader reproduces each number. Every calculation the records or the manusc
 
 ## Before anything else: the inputs
 
-No file of anybody else's is committed. The seven inputs are listed in [`data/inputs.tsv`](../data/inputs.tsv) with their source, the date they were fetched, their size and their SHA-256.
+No file of anybody else's is committed. The seven inputs of the first iteration and the subsequently retrieved primary papers, abstracts and supplements are listed in [`data/inputs.tsv`](../data/inputs.tsv) with their source, the date they were fetched, their size and their SHA-256.
 
 ```
 python analysis/fetch_inputs.py            fetch what is absent into external/, refusing a file that differs
 python analysis/fetch_inputs.py --check    say which are here and unchanged
 ```
 
-Three of them are PDFs, and the tables are read from the text that **Poppler's** `pdftotext -layout` gives. Xpdf ships a program of the same name that lays the pages out otherwise, and it is refused. If Poppler's is not the `pdftotext` on the path, name it in the environment variable `PDFTOTEXT`. The working tables were made with Poppler 26.09.0 (`python analysis/pdf_text.py --tool` says what a machine has). A test that needs an input that is absent, or Poppler where there is none, is skipped and says so.
+For T-0018, a PubMed abstract can be the locator of an earlier quotation while a separately listed article or supplement supplies the later methods audit. The individual source records name both. Two publisher article pages were obtained as HTML. Such a page can change bytes on refetch. The fetcher reports that difference and checksums identify the version actually used.
+
+Three of the original inputs are PDFs. Their working tables are read from the text that **Poppler's** `pdftotext -layout` gives. Xpdf ships a program of the same name that lays the pages out otherwise, and it is refused. If Poppler's is not the `pdftotext` on the path, name it in the environment variable `PDFTOTEXT`. The working tables were made with Poppler 26.09.0 (`python analysis/pdf_text.py --tool` says what a machine has). A test that needs an input that is absent, or Poppler where there is none, is skipped and says so.
 
 ### The readers of files
 

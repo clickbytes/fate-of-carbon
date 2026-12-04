@@ -73,3 +73,13 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0065](../claims/C-0065.md) | Prions, proteins that pass on a fold and hold no nucleic acid, vary and are selected: populations grown from one become mixed, and which kind prevails follows the surroundings (abstract of Li and others 2010) | observation | reported | known | found |
 | [C-0066](../claims/C-0066.md) | The smallest genome with which a cell is known to grow was reached by taking genes out of a bacterium's: 473 genes in 531 thousand base pairs, 149 of them of unknown function (abstract of Hutchison and others 2016) | observation | reported | known | found |
 | [C-0067](../claims/C-0067.md) | By formula, adenine holds the atoms of five hydrogen cyanides, ribose of five formaldehydes, glycine of one of each with a water, and a nucleotide of its base, its sugar and phosphoric acid less two waters | computation | computed | known | not compared |
+| [C-0068](../claims/C-0068.md) | Linear and cyclic glycine dimers were reported in processed extracts of two meteorites | observation | reported | known | found |
+| [C-0069](../claims/C-0069.md) | An independent search in Murchison gave a method-specific non-detection and a tentative glycine-dimer signal | observation | reported | known | found |
+| [C-0070](../claims/C-0070.md) | Hollow organic globules occur in the matrix of the Tagish Lake meteorite | observation | reported | known | found |
+| [C-0071](../claims/C-0071.md) | Added amphiphiles formed vesicles in water from two Yellowstone hot springs | observation | reported | known | found |
+| [C-0072](../claims/C-0072.md) | An isotope clock bounds acetate turnover at Kidd Creek under a steady-state assumption | observation | reported | known | found |
+| [C-0073](../claims/C-0073.md) | Kidd Creek fracture waters contain formate with evidence for an abiotic contribution | observation | reported | known | found |
+| [C-0074](../claims/C-0074.md) | A newly coupled triazole phospholipid assembled into vesicles in its reaction mixture | observation | reported | known | found |
+| [C-0075](../claims/C-0075.md) | An organic extract of Murchison yielded boundary structures after laboratory processing | observation | reported | known | found |
+| [C-0076](../claims/C-0076.md) | A serial experiment outside cells selected among RNAs supplied with biological copying machinery | observation | reported | known | found |
+| [C-0077](../claims/C-0077.md) | Two supplied precursors yielded a discrete triazole phospholipid in a copper-catalyzed reaction | observation | reported | known | found |

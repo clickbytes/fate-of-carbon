@@ -3,7 +3,8 @@
 An input is a path of `data/inputs.tsv`; its bytes are verified before they are read. The text comes in
 pieces, each with its place, so that a hit can be found again:
 
-    .xml    an article in JATS, as Europe PMC serves it     one piece per paragraph, heading, caption or cell
+    .xml    an article or indexed abstract in XML           one piece per recognised block
+    .html   a publisher's article page                      visible text of the first article element
     .txt    a text already extracted                        one piece per line
     .doc    an old Word file                                one piece per line of `doc_text.text`
     .pdf    a PDF                                           one piece per line of Poppler's `pdftotext -layout`
@@ -18,6 +19,7 @@ Standard library only; a PDF needs Poppler's pdftotext (see `pdf_text.py`).
 """
 
 import html
+from html.parser import HTMLParser
 import os
 import re
 import sys
@@ -51,6 +53,48 @@ def line_pieces(text):
             if line.strip()]
 
 
+class ArticleText(HTMLParser):
+    """Read the article in a publisher page, leaving out scripts, navigation and related articles."""
+
+    def __init__(self):
+        super().__init__()
+        self.started = False
+        self.depth = 0
+        self.hidden = 0
+        self.fragments = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "article" and (not self.started or self.depth):
+            self.started = True
+            self.depth += 1
+        if self.depth and tag in ("script", "style", "nav"):
+            self.hidden += 1
+        if self.depth and tag == "br":
+            self.fragments.append(" ")
+
+    def handle_endtag(self, tag):
+        if self.depth and tag in ("script", "style", "nav"):
+            self.hidden -= 1
+        if self.depth and tag in ("p", "h1", "h2", "h3", "li", "td", "div", "section"):
+            self.fragments.append("\n")
+        if self.depth and tag == "article":
+            self.depth -= 1
+
+    def handle_data(self, data):
+        if self.depth == 1 and not self.hidden:
+            self.fragments.append(data)
+
+
+def html_pieces(data):
+    article = ArticleText()
+    article.feed(data.decode("utf-8"))
+    article.close()
+    pieces = line_pieces("".join(article.fragments))
+    if not pieces:
+        raise ValueError("the HTML input contains no readable article element")
+    return pieces
+
+
 def xls_pieces(data):
     out = []
     for name, cells in xls_cells.sheets(data):
@@ -66,6 +110,8 @@ def pieces(rel):
     kind = os.path.splitext(rel)[1].lower()
     if kind == ".xml":
         return xml_pieces(data)
+    if kind == ".html":
+        return html_pieces(data)
     if kind == ".txt":
         return line_pieces(data.decode("utf-8", "replace"))
     if kind == ".doc":

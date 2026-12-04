@@ -6,9 +6,8 @@ between the marks must be in the text.
 
 Where the text comes from: a source record names, in its field `locator`, the input of `data/inputs.tsv` that
 holds it. A quotation in a source record is looked up in that input; a quotation in a claim is looked up in
-the inputs of the sources the claim cites. A source read only as an abstract has no input here, and its
-quotations are reported as not held: they were typed from the service's reply and nothing in this repository
-can check them.
+the inputs of the sources the claim cites. An archived abstract can be checked in the same way. Where a
+source names no input in the manifest, its quotations are reported as not held.
 
 White space is compared as single spaces, and the two signs for micro (µ and μ) as one. Nothing else is
 forgiven.

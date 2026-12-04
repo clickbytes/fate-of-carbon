@@ -11,6 +11,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0009](tasks/T-0009.md) · Whether anything found here is carried back to the parent project · needs author · raised in 0.1.0
 - [T-0010](tasks/T-0010.md) · Whether the repository is made public, and what then becomes of the tables read from supplements under a non-commercial licence · needs author · raised in 0.1.0
 - [T-0013](tasks/T-0013.md) · Whether the programme takes a rule for when it ends, and which · needs author · raised in 0.2.0
+- [T-0019](tasks/T-0019.md) · Choose how the road classifies inputs manufactured in vitro by a cell-produced enzyme · needs author · raised in 0.2.0
 
 ## Work the project can do unaided
 
@@ -21,8 +22,6 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0012](tasks/T-0012.md) · Watch the first release, and remove the note that the release pipeline was never exercised · needs data · raised in 0.1.0
 - [T-0014](tasks/T-0014.md) · Read the sources behind the comparison of the author's statement on carbon with the standard account, which was made from memory and from five abstracts · needs data · raised in 0.2.0
 - [T-0015](tasks/T-0015.md) · Read in full the sources whose mark on the road rests on what an abstract leaves out, the open copies first · needs data · raised in 0.2.0
-- [T-0016](tasks/T-0016.md) · Find by another road the three sources of the second iteration's list that the index did not serve · needs data · raised in 0.2.0
-- [T-0017](tasks/T-0017.md) · Search, and record the search, for chains and bodies reported from nature with no living thing making them · needs data · raised in 0.2.0
 
 ## Work that needs someone or something outside
 
@@ -35,4 +34,4 @@ Nothing.
 
 ## Closed
 
-1 superseded.
+3 done, 1 superseded.
