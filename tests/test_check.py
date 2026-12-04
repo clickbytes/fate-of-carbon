@@ -52,6 +52,37 @@ A counterexample.
 ## Against the source
 """
 
+CLUE = """---
+id: L-9001
+kind: clue
+title: "A clue written by the test"
+status: recorded
+step: chains
+shown: laboratory
+certainty: C
+discriminates: 0
+strength: S3
+sources: [S-0001]
+introduced: 0.3.0
+---
+
+## What was observed
+
+Something was observed.
+
+## The standard explanation
+
+Something explains it.
+
+## What was supplied, and how it was made
+
+## The span and the exposure
+
+## What would raise it
+
+A measurement.
+"""
+
 QUESTION = """---
 id: Q-9001
 kind: question
@@ -214,6 +245,14 @@ MORE = [
     ("fields", lambda r: claim(r, "proof:", "proof:\nstep: ladder\nshown: laboratory"), "claims/C-9001.md"),
     ("fields", lambda r: claim(r, "proof:", "proof:\nstep: chains"), "claims/C-9001.md"),
     ("fields", lambda r: claim(r, "proof:", "proof:\nshown: earth"), "claims/C-9001.md"),
+    # The clue of D-0006: one that names no work; one that names a record that is not a source; and a grade that
+    # is not one of the parent's.
+    ("links", lambda r: add(r, "clues/L-9001.md", CLUE.replace("sources: [S-0001]", "sources: []"), "L-9001"),
+     "clues/L-9001.md"),
+    ("links", lambda r: add(r, "clues/L-9001.md", CLUE.replace("sources: [S-0001]", "sources: [Q-0001]"), "L-9001"),
+     "clues/L-9001.md"),
+    ("fields", lambda r: add(r, "clues/L-9001.md", CLUE.replace("discriminates: 0", "discriminates: 3"), "L-9001"),
+     "clues/L-9001.md"),
     # The index of D-0005: a file at the root; a file under a folder whose README does not name it; and a name that
     # is found only inside another name, as `s.py` is inside `absences.py`.
     ("index", lambda r: write(r, "STRAY.md", "A file that no README names.\n"), "STRAY.md"),

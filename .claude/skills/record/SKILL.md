@@ -1,6 +1,6 @@
 ---
 name: record
-description: Use when adding or changing a claim, question, decision, task or source in this repository, including when the user says "dopisz twierdzenie", "dodaj pytanie", "zapisz to jako rekord", "zanotuj to na później", or asks for something to be recorded rather than discussed.
+description: Use when adding or changing a claim, clue, question, decision, task or source in this repository, including when the user says "dopisz twierdzenie", "dodaj pytanie", "zapisz to jako rekord", "zanotuj to na później", or asks for something to be recorded rather than discussed.
 ---
 
 # Adding or changing a record
@@ -9,7 +9,7 @@ Records are the source of truth; the tables of the paper, the README and the lis
 
 ## Steps
 
-1. Decide the kind. A statement that can be checked is a **claim**. A fork in the thinking is a **question**. A reformulation of the hypothesis, a criterion, a falsifier or a definition is a **decision**. A thing owed is a **task**. A publication or dataset is a **source**.
+1. Decide the kind. A statement that can be checked is a **claim**. A fork in the thinking is a **question**. A reformulation of the hypothesis, a criterion, a falsifier or a definition is a **decision**. A thing owed is a **task**. An observation that fits a step of the road being taken with no living thing making it, and that has a standard explanation, is a **clue**, which is graded and is never called evidence: give it a source, say what was supplied and how it was made, and say what would raise it. A publication or dataset is a **source**.
 2. `python research.py new KIND "TITLE"`, with fields as `--field value` (for example `--type observation --sources S-0003`). It takes the next identifier and registers it in `IDS.txt`.
 3. Fill every section the template shows. The validator refuses a record whose carrying sections are empty.
 4. `python build.py`, then read `python research.py stat` before writing the commit message.

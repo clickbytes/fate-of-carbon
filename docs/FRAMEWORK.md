@@ -44,7 +44,7 @@ The project's knowledge is not the paper. It is a set of small records with perm
 
 ## 3. The records
 
-Six kinds. Each is one Markdown file with a small frontmatter block and fixed sections; [tools/records.py](../tools/records.py) is the one place that defines them.
+Seven kinds. Each is one Markdown file with a small frontmatter block and fixed sections; [tools/records.py](../tools/records.py) is the one place that defines them.
 
 | Kind | Id | Answers | Status values |
 | --- | --- | --- | --- |
@@ -54,6 +54,7 @@ Six kinds. Each is one Markdown file with a small frontmatter block and fixed se
 | task | `T-NNNN` | What is owed, of what sort (`work`, `decide`, `blocked`), needing what? | `open`, `done`, `dropped`, `superseded` |
 | source | `S-NNNN` | Which publication or dataset, read how far, with what limits? | reading level: `fulltext`, `abstract`, `extract`, `secondary`, `not read` |
 | iteration | `I-NNNN` | Which question, what prediction, what method, what result, what decision, what next? | `planned`, `running`, `closed`, `abandoned` |
+| clue | `L-NNNN` | What was observed that fits a step of the road with no living thing making it, what else explains it, what was supplied, what would raise it? | `recorded`, `short-listed`, `withdrawn`; graded `certainty` A to C, `discriminates` 0 to 2 |
 
 A claim's `type` is one of `assumption`, `observation`, `computation`, `theorem`, `conjecture`. That covers both a mathematical programme (theorems with proofs, computations with tests) and an empirical audit (observations with sources).
 

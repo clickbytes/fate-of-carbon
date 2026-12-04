@@ -72,6 +72,12 @@ Every publication and dataset recorded, how far it was read, and the claims that
 
 <!-- index: sources -->
 
+## The clues
+
+Every clue recorded: an observation that fits a step of the road being taken with no living thing making it, and that also has a standard explanation. A clue is not evidence and cannot support the hypothesis; it says what there is to be explained. Each carries the two grades of the parent project and what was supplied to the measured step, as [a decision](decisions/D-0006.md) sets out.
+
+<!-- index: clues -->
+
 ## The tasks
 
 Everything owed, open or closed. The open tasks, by who can move them, are in [`TODO.md`](TODO.md).
@@ -115,12 +121,13 @@ One file per record, named by its identifier. A record is never deleted and an i
 | [`decisions/`](decisions/README.md) | a definition, a criterion, a rule of this repository, or a reformulation of the hypothesis | [the decisions](#the-decisions) |
 | [`iterations/`](iterations/README.md) | one question taken from a prediction to a decision | [the iterations](#the-iterations) |
 | [`sources/`](sources/README.md) | one publication or dataset, and how far it was read | [the sources](#the-sources) |
+| [`clues/`](clues/README.md) | one observation that fits a step of the road with no living thing making it, graded, and never evidence | [the clues](#the-clues) |
 | [`tasks/`](tasks/README.md) | one thing owed, and what it needs | [the tasks](#the-tasks) |
 | [`proofs/`](proofs/README.md) | the written proof of a derived claim, or the counterexample that refutes one | the claim that names it |
 | [`reviews/`](reviews/README.md) | outside reviews and audits, kept whole, and whether each was acted on | its README |
 | [`IDS.txt`](IDS.txt) | the ledger: every identifier given, so that none is given twice | |
 | [`references.bib`](references.bib) | the bibliography: a source record names its entry by its key | [the sources](#the-sources) |
-| [`templates/`](templates/) | the form of each kind of record, which `python research.py new` fills: `templates/claim.md`, `templates/question.md`, `templates/decision.md`, `templates/iteration.md`, `templates/source.md`, `templates/task.md` | |
+| [`templates/`](templates/) | the form of each kind of record, which `python research.py new` fills: `templates/claim.md`, `templates/question.md`, `templates/decision.md`, `templates/iteration.md`, `templates/source.md`, `templates/task.md`, `templates/clue.md` | |
 
 ### Data and analysis
 

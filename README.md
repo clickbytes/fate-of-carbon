@@ -16,6 +16,7 @@ Every record is listed on this page, kind by kind. Every file is named on it, in
 - [What has been overturned](#what-has-been-overturned)
 - [What stands](#what-stands)
 - [The sources](#the-sources)
+- [The clues](#the-clues)
 - [The tasks](#the-tasks)
 - [What is open, and who has to move it](#what-is-open-and-who-has-to-move-it)
 - [Recent versions](#recent-versions)
@@ -146,6 +147,7 @@ Definitions, criteria, rules of this repository, and every reformulation of the 
 | [D-0003](decisions/D-0003.md) | The hypothesis is the parent's, and the repository follows carbon atom by atom along the road to an entity that is copied and to a material that rebuilds itself | 2026-12-04 | accepted | changed |  |
 | [D-0004](decisions/D-0004.md) | The steps of the road from the carbon atom, and the marks that say how far a step is shown | 2026-12-04 | accepted | unchanged |  |
 | [D-0005](decisions/D-0005.md) | The README is the index of the repository: every record is listed in it by kind, and every file is named in a README | 2026-12-04 | accepted | unchanged |  |
+| [D-0006](decisions/D-0006.md) | What the project looks for first is a clue: what is taken in is loosened, and what each thing taken in is worth is kept strict | 2026-12-04 | accepted | unchanged |  |
 
 ## What has been overturned
 
@@ -303,6 +305,14 @@ Every publication and dataset recorded, how far it was read, and the claims that
 | [S-0058](sources/S-0058.md) | Lang and colleagues 2013, sources of organic nitrogen at Lost City | `lang2013` | abstract | none |
 | [S-0059](sources/S-0059.md) | Nakamura and colleagues 2002, Raman spectroscopy and the embedding control at Tagish Lake | `nakamura2002raman` | fulltext | [C-0070](claims/C-0070.md) |
 
+## The clues
+
+Every clue recorded: an observation that fits a step of the road being taken with no living thing making it, and that also has a standard explanation. A clue is not evidence and cannot support the hypothesis; it says what there is to be explained. Each carries the two grades of the parent project and what was supplied to the measured step, as [a decision](decisions/D-0006.md) sets out.
+
+| Id | Clue | Step | Shown | Grade | Strength | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| | No clue is recorded yet. | | | | | |
+
 ## The tasks
 
 Everything owed, open or closed. The open tasks, by who can move them, are in [`TODO.md`](TODO.md).
@@ -377,12 +387,13 @@ One file per record, named by its identifier. A record is never deleted and an i
 | [`decisions/`](decisions/README.md) | a definition, a criterion, a rule of this repository, or a reformulation of the hypothesis | [the decisions](#the-decisions) |
 | [`iterations/`](iterations/README.md) | one question taken from a prediction to a decision | [the iterations](#the-iterations) |
 | [`sources/`](sources/README.md) | one publication or dataset, and how far it was read | [the sources](#the-sources) |
+| [`clues/`](clues/README.md) | one observation that fits a step of the road with no living thing making it, graded, and never evidence | [the clues](#the-clues) |
 | [`tasks/`](tasks/README.md) | one thing owed, and what it needs | [the tasks](#the-tasks) |
 | [`proofs/`](proofs/README.md) | the written proof of a derived claim, or the counterexample that refutes one | the claim that names it |
 | [`reviews/`](reviews/README.md) | outside reviews and audits, kept whole, and whether each was acted on | its README |
 | [`IDS.txt`](IDS.txt) | the ledger: every identifier given, so that none is given twice | |
 | [`references.bib`](references.bib) | the bibliography: a source record names its entry by its key | [the sources](#the-sources) |
-| [`templates/`](templates/) | the form of each kind of record, which `python research.py new` fills: `templates/claim.md`, `templates/question.md`, `templates/decision.md`, `templates/iteration.md`, `templates/source.md`, `templates/task.md` | |
+| [`templates/`](templates/) | the form of each kind of record, which `python research.py new` fills: `templates/claim.md`, `templates/question.md`, `templates/decision.md`, `templates/iteration.md`, `templates/source.md`, `templates/task.md`, `templates/clue.md` | |
 
 ### Data and analysis
 

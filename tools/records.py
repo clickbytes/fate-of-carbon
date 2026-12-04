@@ -123,6 +123,35 @@ KINDS = {
                      "Result", "Decision", "What it opens"],
         "nonempty": ["Question", "Prediction, written before the result", "Method"],
     },
+    # A clue (D-0006): an observation that fits a step of the road being taken with no living thing making it,
+    # and that also has a standard explanation. It is graded on the two axes of the parent project, which are
+    # kept under their names there so that the two registers can be set side by side, and it is never evidence.
+    # The span of time and the exposure of the place are a section and not a field, since what *still* covers
+    # (Q-0015) is the author's to decide and a field would decide it.
+    "clue": {
+        "folder": "clues",
+        "prefix": "L",
+        "required": ["id", "kind", "title", "status", "step", "shown", "certainty", "discriminates",
+                     "strength", "sources", "introduced"],
+        "lists": ["sources"],
+        "enums": {
+            "status": ["recorded", "short-listed", "withdrawn"],
+            "step": [name for name, _ in STEPS],
+            "shown": [name for name, _ in MARKS],
+            # How certain the observation is: A reproduced or measured and not in dispute, B reported once or
+            # in part, C disputed or an inference of ours.
+            "certainty": ["A", "B", "C"],
+            # Whether the two views predict differently: 0 equally, 1 in a way that is not yet measured, 2 in a
+            # way a stated measurement could tell apart.
+            "discriminates": ["0", "1", "2"],
+            # What was supplied to the measured step: S1 parts of living things, S2 debris of the biosphere,
+            # S3 matter that was never alive.
+            "strength": ["S1", "S2", "S3"],
+        },
+        "sections": ["What was observed", "The standard explanation", "What was supplied, and how it was made",
+                     "The span and the exposure", "What would raise it"],
+        "nonempty": ["What was observed", "The standard explanation", "What would raise it"],
+    },
 }
 
 PREFIX_KIND = {spec["prefix"]: kind for kind, spec in KINDS.items()}

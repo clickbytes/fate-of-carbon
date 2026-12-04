@@ -1,11 +1,11 @@
 """Every quotation in a record is looked up in the text of its source. A quotation is the source's own words.
 
-The convention: in a source record or a claim, a quotation that is to be checked is a Markdown block
+The convention: in a source record, a claim or a clue, a quotation that is to be checked is a Markdown block
 quotation, one or more lines beginning with `> `. Words left out inside it are marked `[…]`, and each part
 between the marks must be in the text.
 
 Where the text comes from: a source record names, in its field `locator`, the input of `data/inputs.tsv` that
-holds it. A quotation in a source record is looked up in that input; a quotation in a claim is looked up in
+holds it. A quotation in a source record is looked up in that input; a quotation in a claim or a clue is looked up in
 the inputs of the sources the claim cites. An archived abstract can be checked in the same way. Where a
 source names no input in the manifest, its quotations are reported as not held.
 
@@ -84,7 +84,7 @@ def check(records=None, text_of=None, have=None, manifest=None):
 
     for rid in sorted(by_id):
         record = by_id[rid]
-        if record["kind"] not in ("source", "claim"):
+        if record["kind"] not in ("source", "claim", "clue"):
             continue
         places = held_by(record, by_id, manifest)
         for quotation in quotations(record["body"]):

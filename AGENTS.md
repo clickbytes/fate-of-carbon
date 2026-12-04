@@ -23,6 +23,7 @@ Whoever you are, a person or an agent, read this before changing anything. Why e
 | task | `tasks/T-NNNN.md` | a thing owed | status, with a line saying by what |
 | source | `sources/S-NNNN.md` | one publication or dataset and how far it was read | its reading level, as it is read further |
 | iteration | `iterations/I-NNNN.md` | one question taken from a prediction to a decision | filled in order; the prediction is fixed before the result |
+| clue | `clues/L-NNNN.md` | one observation that fits a step of the road with no living thing making it, and has a standard explanation; graded, never evidence ([D-0006](decisions/D-0006.md)) | its status, never what it observed or its grades without a dated line saying why |
 
 `python research.py new KIND "TITLE"` makes one from its template with the next identifier. `python research.py set ID FIELD VALUE` changes one field and is undone if the validator refuses it. An identifier is never reused and a record is never deleted.
 

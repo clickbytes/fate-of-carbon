@@ -29,6 +29,7 @@ A marker is a line of its own, never a string inside a sentence:
     <!-- index: decisions -->   every decision, in force or superseded
     <!-- index: sources -->     every source, how far it was read, and the claims that cite it
     <!-- index: tasks -->       every task, open or closed
+    <!-- index: clues -->       every clue, along the road, with its grades and its strength
 
 A `table` shows what a reader needs now and leaves out what is settled; an `index` lists every record of
 its kind, so that nothing recorded is out of reach of the README (D-0005).
@@ -46,7 +47,8 @@ AWAY = ["access", "laboratory", "field", "author", "person"]
 
 MARKERS = ["version", "status", "latest", "statement", "state", "now", "overturned", "standing", "open",
            "versions", "table: claims", "table: questions", "table: decisions", "table: road", "contents",
-           "index: iterations", "index: questions", "index: decisions", "index: sources", "index: tasks"]
+           "index: iterations", "index: questions", "index: decisions", "index: sources", "index: tasks",
+           "index: clues"]
 # Any marker-shaped line, known or not, so that the validator can name an unknown one.
 ANY_MARKER_RE = re.compile(r"^<!-- ([a-z]+(?:: [a-z]+)?) -->[ 	]*$", re.M)
 RECENT = 5
@@ -313,8 +315,20 @@ def index_tasks(k, base):
     return _index(["Id", "Task", "Sort", "Status", "Needs"], rows, "No task is recorded yet.")
 
 
+def index_clues(k, base):
+    """The register of clues, one row each, by step along the road and then by id (D-0006)."""
+    steps = [name for name, _ in R.STEPS]
+    ordered = sorted(k["clue"], key=lambda r: (steps.index(r["fields"].get("step")) if r["fields"].get("step") in steps
+                                               else len(steps), r["id"]))
+    rows = ["| %s | %s | `%s` | `%s` | %s%s | %s | %s |" % (
+        _link(r, base), _cell(r["fields"].get("title", "")), r["fields"].get("step", ""),
+        r["fields"].get("shown", ""), r["fields"].get("certainty", ""), r["fields"].get("discriminates", ""),
+        r["fields"].get("strength", ""), r["fields"].get("status", "")) for r in ordered]
+    return _index(["Id", "Clue", "Step", "Shown", "Grade", "Strength", "Status"], rows, "No clue is recorded yet.")
+
+
 INDEXES = {"iterations": index_iterations, "questions": index_questions, "decisions": index_decisions,
-           "sources": index_sources, "tasks": index_tasks}
+           "sources": index_sources, "tasks": index_tasks, "clues": index_clues}
 
 
 def statement_block():

@@ -30,7 +30,7 @@ MARKER_RE = generate.ANY_MARKER_RE
 # What the README template must carry, so that every part of the page has its computed source.
 README_MARKERS = ["statement", "table: road", "state", "now", "overturned", "standing", "open", "versions",
                   "contents", "index: iterations", "index: questions", "index: decisions", "index: sources",
-                  "index: tasks"]
+                  "index: tasks", "index: clues"]
 # The README that names the files of a folder where no folder above it has a README of its own (D-0005).
 TEMPLATE = "tools/readme-template.md"
 # A record is listed by the generated indexes and by IDS.txt, and is not looked for in a README.
@@ -166,6 +166,10 @@ def check_links(s):
     for r in s.of("claim"):
         _refs(s, r, "assumes", ["claim"])
         _refs(s, r, "sources", ["source"])
+    for r in s.of("clue"):
+        _refs(s, r, "sources", ["source"])
+        if not R.aslist(r, "sources"):
+            s.err("links", r["path"], "a clue names no source: an observation with no work behind it is not a clue")
     for r in s.of("question"):
         for t in _refs(s, r, "blocks", ["question"]):
             if r["id"] not in R.aslist(t, "blocked_by"):
