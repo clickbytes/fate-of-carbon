@@ -99,7 +99,8 @@ python build.py --test      # before a version: every suite, each seen to pass o
 This project is one of several compiled into the README of [clickbytes/clickbytes](https://github.com/clickbytes/clickbytes). The index runs `python tools/findings.py` on a clone of `main` and ranks what it prints; it reads nothing else. So what reaches the index is what the records say: a claim's title, type, status, novelty and the start of its *Statement*.
 
 - **Write a claim's title so that it stands alone**, outside this repository: it is what the index shows.
-- **Keep `tools/findings.py` when updating the tooling.** Its shape, `clickbytes-findings/1`, is a contract with the index: a key is never removed or renamed under that number. `tests/test_findings.py` holds it.
+- **Keep `tools/findings.py` when updating the tooling.** Its shape, `clickbytes-findings/1`, is a contract with the index: a key is never removed or renamed under that number. A key may be added under it. `tests/test_findings.py` holds it.
+- **What it reports beyond the claims**: where each claim stands on the road, `step` and `shown`, the road step by step, and the published work a claim rests on, as the keys of `references.bib` and their digital object identifiers. Those identifiers are there so that this project's findings can be set beside another project's: two projects are unlikely to spell a work's name alike and likely to spell its identifier alike. **A claim that rests on a published work gives its source a `bibkey` whose entry in `references.bib` carries a `doi`,** or it drops out of any comparison between projects. This reports and does not judge: a clue is a record of this repository, and nothing in the findings grades one.
 - On a push to `main`, `.github/workflows/findings.yml` tells the index to compile again. Without the secret `CLICKBYTES_DISPATCH_TOKEN` it does nothing, and the index picks the change up on its daily run.
 
 ## Language

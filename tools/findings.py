@@ -17,6 +17,7 @@ records say, in their words.
 
 import json
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -25,9 +26,26 @@ import generate as G  # noqa: E402
 
 SCHEMA = "clickbytes-findings/1"
 KEYS = ["schema", "title", "repository", "version", "state", "released", "hypothesis", "counts",
-        "claims", "overturned", "last_iteration", "open_questions"]
+        "claims", "overturned", "last_iteration", "open_questions", "road"]
 STATEMENT_LIMIT = 400
 NOT_WRITTEN = "The statement of the hypothesis is not written yet."
+
+# A key may be added under the same schema number, and `road`, and `step`, `shown`, `sources`, `cites`
+# and `dois` on a claim, were added so that one project's findings can be set beside another's. Two
+# things are needed for that and were missing: where a claim stands on the road of this project, and
+# which published work it rests on. A digital object identifier is the only name of a work that two
+# projects are likely to spell the same way, so it is what they can be joined on.
+
+
+def dois():
+    """What work each key of `references.bib` names, where the entry gives an identifier."""
+    text = R.read_text(R.path("references.bib"))
+    out = {}
+    for entry in re.finditer(r"@\w+\{\s*([^,\s]+)\s*,(.*?)\n\}", text, re.S):
+        found = re.search(r"\bdoi\s*=\s*[{\"]\s*(.*?)\s*[}\"]", entry.group(2), re.I | re.S)
+        if found:
+            out[entry.group(1)] = " ".join(found.group(1).split())
+    return out
 
 
 def title():
@@ -43,8 +61,10 @@ def hypothesis():
     return None if text == NOT_WRITTEN else G._plain(text, 1200)
 
 
-def claim(c):
+def claim(c, bibkey_of=None, doi_of=None):
     f = c["fields"]
+    cited = R.aslist(c, "sources")
+    keys = [bibkey_of[s] for s in cited if (bibkey_of or {}).get(s)]
     return {
         "id": c["id"],
         "path": c["path"],
@@ -55,7 +75,35 @@ def claim(c):
         "statement_check": f.get("statement_check", ""),
         "introduced": f.get("introduced", ""),
         "statement": G._plain(R.section(c["body"], "Statement"), STATEMENT_LIMIT),
+        # Where it stands on the road of this project, and nothing where it stands nowhere (D-0004).
+        "step": f.get("step") or None,
+        "shown": f.get("shown") or None,
+        "sources": cited,
+        "cites": keys,
+        "dois": [doi_of[k] for k in keys if (doi_of or {}).get(k)],
     }
+
+
+def road(k):
+    """How far each step of the road is shown, by the claims placed on it (D-0004).
+
+    A claim that was refuted or withdrawn places nothing, which is how the generated table of the
+    road reads it too; the step is then reported with no mark, not left out.
+    """
+    placed = [c for c in k["claim"]
+              if c["fields"].get("step") and c["fields"].get("status") not in ("refuted", "withdrawn")]
+    marks = [name for name, _ in R.MARKS]
+    out = []
+    for name, gloss in R.STEPS:
+        here = [c for c in placed if c["fields"]["step"] == name]
+        shown = sorted({c["fields"]["shown"] for c in here}, key=marks.index)
+        out.append({
+            "step": name,
+            "means": gloss,
+            "shown": shown,
+            "claims": sorted(c["id"] for c in here),
+        })
+    return {"steps": out, "marks": [{"mark": name, "means": gloss} for name, gloss in R.MARKS]}
 
 
 def last_iteration(k):
@@ -95,6 +143,8 @@ def counts(k):
 def collect():
     k = G._by_kind()
     done = R.released()
+    bibkey_of = {s["id"]: s["fields"].get("bibkey", "") for s in k["source"] if s["fields"]}
+    doi_of = dois()
     return {
         "schema": SCHEMA,
         "title": title(),
@@ -104,7 +154,8 @@ def collect():
         "released": {"version": done[0][0], "date": done[0][1]} if done else None,
         "hypothesis": hypothesis(),
         "counts": counts(k),
-        "claims": [claim(c) for c in k["claim"]],
+        "claims": [claim(c, bibkey_of, doi_of) for c in k["claim"]],
+        "road": road(k),
         "overturned": [c["id"] for c in k["claim"] if c["fields"].get("status") in ("refuted", "withdrawn")],
         "last_iteration": last_iteration(k),
         "open_questions": [{"id": q["id"], "title": G._plain(q["fields"].get("title", "")),
