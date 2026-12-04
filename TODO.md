@@ -25,6 +25,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0014](tasks/T-0014.md) · Read the sources behind the comparison of the author's statement on carbon with the standard account, which was made from memory and from five abstracts · needs data · raised in 0.2.0
 - [T-0015](tasks/T-0015.md) · Read in full the sources whose mark on the road rests on what an abstract leaves out, the open copies first · needs data · raised in 0.2.0
 - [T-0020](tasks/T-0020.md) · Hold the index's text of every abstract that a record quotes, so that the quotations are checked by the script · needs data · raised in 0.2.0
+- [T-0023](tasks/T-0023.md) · Five works and one design from an outside supplement go to the register of clues of the third iteration, under its protocol and not before · needs data · raised in 0.3.0
 
 ## Work that needs someone or something outside
 
