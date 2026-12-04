@@ -83,3 +83,4 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0075](../claims/C-0075.md) | An organic extract of Murchison yielded boundary structures after laboratory processing | observation | reported | known | found |
 | [C-0076](../claims/C-0076.md) | A serial experiment outside cells selected among RNAs supplied with biological copying machinery | observation | reported | known | found |
 | [C-0077](../claims/C-0077.md) | Two supplied precursors yielded a discrete triazole phospholipid in a copper-catalyzed reaction | observation | reported | known | found |
+| [C-0078](../claims/C-0078.md) | No chain and no body is marked as found on the Earth or beyond it (the second half of prediction R2 of the second iteration) | conjecture | refuted | unknown | not compared |

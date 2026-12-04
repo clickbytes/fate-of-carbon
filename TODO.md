@@ -12,6 +12,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0010](tasks/T-0010.md) · Whether the repository is made public, and what then becomes of the tables read from supplements under a non-commercial licence · needs author · raised in 0.1.0
 - [T-0013](tasks/T-0013.md) · Whether the programme takes a rule for when it ends, and which · needs author · raised in 0.2.0
 - [T-0019](tasks/T-0019.md) · Choose how the road classifies inputs manufactured in vitro by a cell-produced enzyme · needs author · raised in 0.2.0
+- [T-0021](tasks/T-0021.md) · Whether the road and its rule of placing are put before a reader from the field, and how · needs author · raised in 0.2.0
 
 ## Work the project can do unaided
 
@@ -22,6 +23,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0012](tasks/T-0012.md) · Watch the first release, and remove the note that the release pipeline was never exercised · needs data · raised in 0.1.0
 - [T-0014](tasks/T-0014.md) · Read the sources behind the comparison of the author's statement on carbon with the standard account, which was made from memory and from five abstracts · needs data · raised in 0.2.0
 - [T-0015](tasks/T-0015.md) · Read in full the sources whose mark on the road rests on what an abstract leaves out, the open copies first · needs data · raised in 0.2.0
+- [T-0020](tasks/T-0020.md) · Hold the index's text of every abstract that a record quotes, so that the quotations are checked by the script · needs data · raised in 0.2.0
 
 ## Work that needs someone or something outside
 

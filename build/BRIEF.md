@@ -8,18 +8,19 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 77: 6 assumed, 50 reported, 6 checked, 1 reproduced, 11 computed, 1 open, 2 refuted |
+| Claims | 78: 6 assumed, 50 reported, 6 checked, 1 reproduced, 11 computed, 1 open, 3 refuted |
 | Questions | 12 open or proposed, of 14 |
 | Decisions | 5 in force, 0 superseded |
 | Iterations | 2: 2 closed |
 | Sources | 59: 9 fulltext, 40 abstract, 10 extract |
-| Open tasks | 15, of which 8 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 34 neutral |
+| Open tasks | 17, of which 9 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 36 neutral |
 
 ## What has been overturned
 
 - [C-0021](../claims/C-0021.md) · refuted · The size of the lake particles after a binder of calcium and iron does not depend on the binder's concentration (a prediction of the first iteration)
 - [C-0022](../claims/C-0022.md) · refuted · In iron solids with organic matter the exchange of iron does not fall in step with what is kept: at the highest carbon per iron it is at least half of what it is at the lowest (a prediction of the first iteration)
+- [C-0078](../claims/C-0078.md) · refuted · No chain and no body is marked as found on the Earth or beyond it (the second half of prediction R2 of the second iteration)
 
 ## What stands
 
@@ -172,6 +173,7 @@ None.
 - [T-0010](../tasks/T-0010.md) · decide · needs author · Whether the repository is made public, and what then becomes of the tables read from supplements under a non-commercial licence
 - [T-0013](../tasks/T-0013.md) · decide · needs author · Whether the programme takes a rule for when it ends, and which
 - [T-0019](../tasks/T-0019.md) · decide · needs author · Choose how the road classifies inputs manufactured in vitro by a cell-produced enzyme
+- [T-0021](../tasks/T-0021.md) · decide · needs author · Whether the road and its rule of placing are put before a reader from the field, and how
 
 ## Latest released changes
 
