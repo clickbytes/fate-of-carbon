@@ -393,7 +393,7 @@ One file per record, named by its identifier. A record is never deleted and an i
 | [`.github/`](.github/) | `.github/workflows/ci.yml` validates and tests every pull request and every push to a branch `version/` or `research/`; `.github/workflows/release.yml`, on a push to `main`, decides whether it is a release, and if it is, tests it, tags it and publishes it; `.github/pull_request_template.md` is the form of the pull request that releases a version |
 | [`pyproject.toml`](pyproject.toml) | the version, and the Python packages that the analyses need: none so far |
 | [`CITATION.cff`](CITATION.cff) | how to cite a version |
-| [`LICENSES/`](LICENSES/) | the full texts of the licences: `LICENSES/CC-BY-4.0.txt` and `LICENSES/MIT.txt` |
+| [`LICENSES/`](LICENSES/) | the full texts of the licences: `LICENSES/CC-BY-4.0.txt`, under which the text is offered, and `LICENSES/MIT.txt`, under which the code is |
 | [`.gitattributes`](.gitattributes), [`.gitignore`](.gitignore) | the line endings that git keeps, and what git leaves out |
 
 ## Reproducing the numbers
@@ -410,4 +410,4 @@ Nothing needs installing: the framework runs on the Python standard library. Any
 
 ## Citing and licence
 
-[`CITATION.cff`](CITATION.cff). Cite the tag you read, not the branch. Text and code are under open licences; both texts are in [`LICENSES/`](LICENSES/).
+[`CITATION.cff`](CITATION.cff). Cite the tag you read, not the branch. The text is offered under the Creative Commons Attribution licence and the code under the MIT licence; both texts are in [`LICENSES/`](LICENSES/). The licence of the working tables read out of three supplements under a non-commercial licence is not settled: the README of each of their folders under [`data/`](data/README.md) says so, and the choice is the author's, in [an open decision](tasks/T-0010.md).
