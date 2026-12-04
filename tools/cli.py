@@ -9,6 +9,9 @@
     python research.py set T-0001 status done    change one field; undone if the validator refuses it
     python research.py set C-0001 step chains shown laboratory    several fields that have to change together
     python research.py check C-0001              run the tests a claim names as its evidence
+    python research.py grader                    the blind sheet of the clues for a second reader (D-0006)
+    python research.py grader --key              the author's grading, to read only after the sheet is back
+    python research.py grader --agree FILE      how often the returned sheet agrees with the author's grading
 
 Reach for this before writing a throwaway script.
 """
@@ -173,8 +176,31 @@ def cmd_check(args):
     return code
 
 
+def cmd_grader(args):
+    """The blind sheet of the clues, the author's grading, or the agreement of a returned sheet (D-0006)."""
+    import grader
+    clues = [r for r in R.load("clue") if r["fields"] is not None]
+    if args[:1] == ["--agree"]:
+        if len(args) != 2 or not os.path.isfile(args[1]):
+            sys.exit("usage: python research.py grader --agree FILE, the returned sheet")
+        with open(args[1], encoding="utf-8") as f:
+            print(grader.report(grader.agreement(f.read(), clues)))
+        return 0
+    sources = [r for r in R.load("source") if r["fields"] is not None]
+    os.makedirs(grader.out_dir(), exist_ok=True)
+    if args[:1] == ["--key"]:
+        name, text = grader.KEY, grader.key(clues)
+    else:
+        name, text = grader.SHEET, grader.sheet(clues, sources)
+    path = os.path.join(grader.out_dir(), name)
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(text)
+    print("wrote %s, %d clue%s" % (os.path.relpath(path, R.ROOT), len(clues), "" if len(clues) == 1 else "s"))
+    return 0
+
+
 COMMANDS = {"stat": cmd_stat, "show": cmd_show, "context": cmd_context, "work": cmd_work,
-            "new": cmd_new, "set": cmd_set, "check": cmd_check}
+            "new": cmd_new, "set": cmd_set, "check": cmd_check, "grader": cmd_grader}
 
 
 def main(argv):

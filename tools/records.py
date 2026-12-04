@@ -154,6 +154,26 @@ KINDS = {
     },
 }
 
+# What each grade of a clue means, as the parent project defines them, read by the blind sheet (tools/grader.py) and
+# by nothing else: a reader grades from these words, never from the record's own grade.
+GRADE_MEANINGS = {
+    "certainty": [
+        ("A", "reproduced or measured, and not in dispute among those who have measured it"),
+        ("B", "reported once, or reported in part, or measured without a control"),
+        ("C", "disputed, or an inference of the record's own and not a measurement"),
+    ],
+    "discriminates": [
+        ("0", "the two views predict it alike"),
+        ("1", "the two views may predict it differently, in a way no measurement yet tests"),
+        ("2", "the two views predict it differently, and a stated measurement could tell them apart"),
+    ],
+    "strength": [
+        ("S1", "parts of living things were supplied to the measured step"),
+        ("S2", "debris of the biosphere was supplied to the measured step"),
+        ("S3", "matter that was never alive was supplied to the measured step"),
+    ],
+}
+
 PREFIX_KIND = {spec["prefix"]: kind for kind, spec in KINDS.items()}
 ID_RE = re.compile(r"\b([%s])-(\d{4})\b" % "".join(sorted(PREFIX_KIND)))
 VERSION_RE = re.compile(r"^\d+\.\d+\.\d+$")
