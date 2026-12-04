@@ -13,7 +13,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Decisions | 6 in force, 0 superseded |
 | Iterations | 3: 1 running, 2 closed |
 | Sources | 59: 9 fulltext, 40 abstract, 10 extract |
-| Open tasks | 18, of which 10 wait for a decision or for someone outside |
+| Open tasks | 22, of which 13 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 42 neutral |
 
 ## What has been overturned
@@ -177,6 +177,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [T-0019](../tasks/T-0019.md) · decide · needs author · Choose how the road classifies inputs manufactured in vitro by a cell-produced enzyme
 - [T-0021](../tasks/T-0021.md) · decide · needs author · Whether the road and its rule of placing are put before a reader from the field, and how
 - [T-0022](../tasks/T-0022.md) · decide · needs author · How the hypothesis is tested from here, together with the other three repositories, and whether they are pinned here as submodules
+- [T-0025](../tasks/T-0025.md) · decide · needs author · Changes in the main checkout of this repository that were not made in this session await the author's decision
+- [T-0026](../tasks/T-0026.md) · decide · needs author · Pull request 1 of the index repository, which reads the road and the clues of this project, awaits the author's merge
+- [T-0027](../tasks/T-0027.md) · decide · needs author · This repository is public, and the author has not decided that it should be
 
 ## Latest released changes
 

@@ -14,6 +14,9 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0019](tasks/T-0019.md) · Choose how the road classifies inputs manufactured in vitro by a cell-produced enzyme · needs author · raised in 0.2.0
 - [T-0021](tasks/T-0021.md) · Whether the road and its rule of placing are put before a reader from the field, and how · needs author · raised in 0.2.0
 - [T-0022](tasks/T-0022.md) · How the hypothesis is tested from here, together with the other three repositories, and whether they are pinned here as submodules · needs author · raised in 0.2.0
+- [T-0025](tasks/T-0025.md) · Changes in the main checkout of this repository that were not made in this session await the author's decision · needs author · raised in 0.3.0
+- [T-0026](tasks/T-0026.md) · Pull request 1 of the index repository, which reads the road and the clues of this project, awaits the author's merge · needs author · raised in 0.3.0
+- [T-0027](tasks/T-0027.md) · This repository is public, and the author has not decided that it should be · needs author · raised in 0.3.0
 
 ## Work the project can do unaided
 
@@ -25,6 +28,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0014](tasks/T-0014.md) · Read the sources behind the comparison of the author's statement on carbon with the standard account, which was made from memory and from five abstracts · needs data · raised in 0.2.0
 - [T-0015](tasks/T-0015.md) · Read in full the sources whose mark on the road rests on what an abstract leaves out, the open copies first · needs data · raised in 0.2.0
 - [T-0023](tasks/T-0023.md) · Five works and one design from an outside supplement go to the register of clues of the third iteration, under its protocol and not before · needs data · raised in 0.3.0
+- [T-0024](tasks/T-0024.md) · Three inputs of the manifest could not be fetched again today: restore them from the pinned copies and make the fetch of the Adamala PDF work · needs data · raised in 0.3.0
 
 ## Work that needs someone or something outside
 
