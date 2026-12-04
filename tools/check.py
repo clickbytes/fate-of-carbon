@@ -11,6 +11,7 @@ not been seen to fail is not a check. To add a rule: write the function, add it
 to CHECKS, add its breaking case to the test.
 """
 
+import fnmatch
 import os
 import re
 import sys
@@ -27,7 +28,13 @@ MARKERS = generate.MARKERS
 MARKER_RE = generate.ANY_MARKER_RE
 
 # What the README template must carry, so that every part of the page has its computed source.
-README_MARKERS = ["statement", "state", "now", "overturned", "standing", "open", "versions"]
+README_MARKERS = ["statement", "table: road", "state", "now", "overturned", "standing", "open", "versions",
+                  "contents", "index: iterations", "index: questions", "index: decisions", "index: sources",
+                  "index: tasks"]
+# The README that names the files of a folder where no folder above it has a README of its own (D-0005).
+TEMPLATE = "tools/readme-template.md"
+# A record is listed by the generated indexes and by IDS.txt, and is not looked for in a README.
+RECORD_FILE = re.compile(r"^[A-Z]-\d{4}\.md$")
 # A template states a form and no judgement. This is a lint for the common words of a verdict, not a proof.
 JUDGEMENT = re.compile(r"\b(best|better|worse|excellent|robust|significant(ly)?|promising|novel|important|strong(ly)?|"
                        r"remarkable|breakthrough|state-of-the-art|groundbreaking|convincing|proven|unprecedented)\b", re.I)
@@ -85,6 +92,9 @@ def check_fields(s):
             if key in f and f[key] not in allowed:
                 s.err("fields", r["path"], "%s is '%s'; it is one of: %s"
                       % (key, f[key], ", ".join(allowed)))
+        if r["kind"] == "claim" and bool(f.get("step")) != bool(f.get("shown")):
+            s.err("fields", r["path"], "a claim placed on the road carries both 'step' and 'shown'; "
+                  "a claim that shows no step carries neither")
         if not f.get("title"):
             s.err("fields", r["path"], "the title is empty")
         for key in ("introduced", "raised"):
@@ -377,6 +387,70 @@ def check_readme(s):
         s.warn("readme", rel, "'%s' is a judgement; the template states a form, and the records state the rest" % word.group(0))
 
 
+def _left_out():
+    """The patterns of `.gitignore`. A pattern that ends in `/` names a folder anywhere; one with a `/` inside it is
+    matched against the path from the root; any other against the name alone. A negation, `!`, is not read, and no
+    pattern here uses one."""
+    p = R.path(".gitignore")
+    if not os.path.isfile(p):
+        return []
+    lines = [x.strip() for x in R.read_text(p).split("\n")]
+    return [x for x in lines if x and not x.startswith("#") and not x.startswith("!")]
+
+
+def _is_left_out(rel, is_folder, patterns):
+    name = rel.rsplit("/", 1)[-1]
+    if name == ".git":
+        return True
+    for pattern in patterns:
+        if pattern.endswith("/"):
+            if is_folder and fnmatch.fnmatch(name, pattern[:-1]):
+                return True
+        elif "/" in pattern:
+            if fnmatch.fnmatch(rel, pattern.lstrip("/")):
+                return True
+        elif fnmatch.fnmatch(name, pattern):
+            return True
+    return False
+
+
+def _documented_by(folder):
+    """The README that names the files of a folder: its own, or that of the nearest folder above it that has one,
+    below the root; the README template where none has."""
+    while folder:
+        if os.path.isfile(R.path(folder, "README.md")):
+            return folder + "/README.md"
+        folder = folder.rsplit("/", 1)[0] if "/" in folder else ""
+    return TEMPLATE
+
+
+def check_index(s):
+    """Every file is named in a README: that of its own folder, or of the nearest folder above it that has one, by
+    its path from that folder; and where no folder above it has one, the README template, by its path from the root
+    (D-0005). A README, a record and what .gitignore leaves out are not looked for."""
+    patterns = _left_out()
+    folders = {R.KINDS[k]["folder"] for k in R.KINDS}
+    texts = {}
+    for top, dirs, names in os.walk(R.ROOT):
+        here = os.path.relpath(top, R.ROOT).replace(os.sep, "/")
+        here = "" if here == "." else here
+        dirs[:] = sorted(d for d in dirs if not _is_left_out((here + "/" + d).lstrip("/"), True, patterns))
+        for name in sorted(names):
+            rel = (here + "/" + name).lstrip("/")
+            if name == "README.md" or _is_left_out(rel, False, patterns):
+                continue
+            if here in folders and RECORD_FILE.match(name):
+                continue
+            doc = _documented_by(here)
+            if doc not in texts:
+                texts[doc] = R.read_text(R.path(doc))
+            named = rel if doc == TEMPLATE else rel[len(doc) - len("README.md"):]
+            # The name as a whole: `inputs.py` is not named by `fetch_inputs.py`.
+            if not re.search(r"(?<![\w.-])%s(?![\w/-])" % re.escape(named), texts[doc]):
+                s.err("index", rel, "is named in no README: name it in %s as %s, or leave it out in .gitignore"
+                      % (doc, named))
+
+
 def check_generated(s):
     """The generated files are what the sources produce now."""
     try:
@@ -409,6 +483,7 @@ CHECKS = [
     ("changelog", check_changelog),
     ("manuscript", check_manuscript),
     ("readme", check_readme),
+    ("index", check_index),
     ("generated", check_generated),
 ]
 

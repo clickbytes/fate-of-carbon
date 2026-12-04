@@ -4,4 +4,5 @@
 - Everything in the repository is written in English. The user may write to you in Polish; answer in the language you are addressed in.
 - `python build.py --check` before every commit. Never hand-edit a generated file.
 - Every new result is a claim record with its evidence. Keep assumed and derived claims apart. Never delete or renumber a record.
+- A claim's title leaves this repository: an index outside it compiles several projects by running `python tools/findings.py`, which reports what the records say and judges nothing. Write a title that stands alone, and keep that command's shape when changing the tooling. AGENTS.md, *The clickbytes index*, has the rule.
 - The procedures are written as skills under `.claude/skills/`, so that they are followed and not remembered: `record`, `iteration`, `version-bump`, `integrate-review`.

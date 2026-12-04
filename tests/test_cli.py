@@ -96,6 +96,33 @@ class CommandLine(unittest.TestCase):
         self.assertIn("[status] %s" % rel, r.stdout)
         self.assertEqual(before, self.read(rel))
 
+    def test_a_claim_is_placed_on_the_road_by_two_fields_set_together(self):
+        ident, rel = self.new("claim", "A claim that shows a step")
+        self.fill(rel, "Statement", "What would end it")
+        self.assertEqual(self.run_py("build.py").returncode, 0)
+        before = self.read(rel)
+        # One of the two alone is refused and undone: a step with no mark says nothing of how far it is shown.
+        r = self.run_py("research.py", "set", ident, "step", "chains")
+        self.assertNotEqual(r.returncode, 0, "a step was set without its mark")
+        self.assertIn("[fields] %s" % rel, r.stdout)
+        self.assertEqual(before, self.read(rel))
+        r = self.run_py("research.py", "set", ident, "step", "chains", "shown", "laboratory")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertIn("step: chains", self.read(rel))
+        self.assertIn("shown: laboratory", self.read(rel))
+        self.assertEqual(self.run_py("build.py", "--check").returncode, 0)
+        # The table of the road carries it, in the row of its step and its mark, and nowhere else.
+        rows = [line for line in self.read("README.md").split("\n") if "claims/%s.md" % ident in line and "`laboratory`" in line]
+        self.assertEqual(len(rows), 1, self.read("README.md"))
+        self.assertTrue(rows[0].startswith("| `chains` | `laboratory` |") or rows[0].startswith("|  | `laboratory` |"), rows[0])
+        self.assertIn("on the road: chains, shown: laboratory", self.run_py("research.py", "context", ident).stdout)
+        # A refuted claim leaves the table: the road shows what stands.
+        self.write(rel, self.read(rel).replace("evidence: []", "evidence: [tools/check.py]"))
+        r = self.run_py("research.py", "set", ident, "status", "refuted")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertFalse([line for line in self.read("README.md").split("\n")
+                          if "claims/%s.md" % ident in line and "`laboratory`" in line])
+
     def test_an_identifier_is_never_changed(self):
         ident, rel = self.new("task", "A task")
         r = self.run_py("research.py", "set", ident, "id", "T-9009")

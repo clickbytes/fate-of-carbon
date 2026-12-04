@@ -1,4 +1,4 @@
-"""The calculations of the first iteration.
+"""The calculations of the first iteration, and the balances of formulas of the second.
 
 Every calculation reads committed working tables and nothing else, so all of this runs wherever the repository
 is cloned, with no input fetched. Three things are checked:
@@ -17,13 +17,14 @@ import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "analysis"))
+import formula_balance  # noqa: E402
 import formula_carbon  # noqa: E402
 import iron_exchange  # noqa: E402
 import lake_dose  # noqa: E402
 import rank_statistics  # noqa: E402
 import water_chemistry  # noqa: E402
 
-MODULES = (lake_dose, water_chemistry, iron_exchange, formula_carbon)
+MODULES = (lake_dose, water_chemistry, iron_exchange, formula_carbon, formula_balance)
 _made = {}
 
 
@@ -102,8 +103,9 @@ class Measures(unittest.TestCase):
         self.assertEqual(formula_carbon.atoms("C6H10O5"), {"C": 6, "H": 10, "O": 5})
         self.assertEqual(formula_carbon.atoms("FeOOH"), {"Fe": 1, "O": 2, "H": 1})
         self.assertAlmostEqual(formula_carbon.carbon_share("C"), 100.0)
+        self.assertEqual(formula_carbon.atoms("C2H5NO2"), {"C": 2, "H": 5, "N": 1, "O": 2})
         with self.assertRaises(ValueError):
-            formula_carbon.atoms("C6H10N")
+            formula_carbon.atoms("C6H10S")
 
     def test_not_detected_is_below_every_number_and_tied_with_itself(self):
         values = {"a": water_chemistry.value("ND"), "b": water_chemistry.value("0.0001"), "c": water_chemistry.value("1,592")}
@@ -115,9 +117,49 @@ class Measures(unittest.TestCase):
 
 class Tables(unittest.TestCase):
     def test_every_table_of_results_is_what_its_script_gives(self):
-        self.assertEqual(len(made()), 18)
+        self.assertEqual(len(made()), 19)
         for name, text in made().items():
             self.assertEqual(text, saved("analysis/results/" + name), name)
+
+
+class Balances(unittest.TestCase):
+    def test_the_counter_of_atoms_reads_a_formula_as_written(self):
+        self.assertEqual(formula_balance.count("H3PO4"), {"H": 3, "P": 1, "O": 4})
+        # A second reader of formulas, written for the first iteration, gives the same counts.
+        for formula in ("C6H10O5", "C2H5NO2", "HCN", "CH2O"):
+            self.assertEqual(formula_balance.count(formula), formula_carbon.atoms(formula), formula)
+        with self.assertRaises(ValueError):
+            formula_balance.count("(CH2O)5")
+        self.assertEqual(formula_balance.written({"O": 7, "P": 1, "N": 5, "H": 14, "C": 10}), "C10H14N5O7P")
+
+    def test_a_balance_that_does_not_hold_is_seen_not_to(self):
+        # Guanine is adenine with one oxygen more: five hydrogen cyanides leave that oxygen unaccounted for.
+        self.assertEqual(formula_balance.left_over("C5H5N5O", [(5, "HCN")]), {"O": 1})
+        # Five formaldehydes less a water are not ribose.
+        self.assertEqual(formula_balance.left_over("C5H10O5", [(5, "CH2O"), (-1, "H2O")]), {"H": 2, "O": 1})
+        # Six hydrogen cyanides hold one of each atom too many for adenine.
+        self.assertEqual(formula_balance.left_over("C5H5N5", [(6, "HCN")]), {"C": -1, "H": -1, "N": -1})
+
+    def test_the_balances_of_formulas(self):
+        """C-0067. Each balance named in the prediction of the second iteration holds, atom for atom."""
+        rows = by(results("formula-balances.csv"), "formula", "built_from")
+        expected = [("C5H5N5", "5 HCN", "5", "0"), ("C5H10O5", "5 CH2O", "5", "0"), ("C2H5NO2", "HCN + CH2O + H2O", "2", "0"),
+                    ("C10H14N5O7P", "C5H5N5 + C5H10O5 + H3PO4 - 2 H2O", "10", "2"),
+                    ("C10H14N5O7P", "5 HCN + 5 CH2O + H3PO4 - 2 H2O", "10", "2"),
+                    ("C4H8N2O3", "2 C2H5NO2 - H2O", "4", "1"), ("C6H11N3O4", "3 C2H5NO2 - 2 H2O", "6", "2")]
+        self.assertEqual(len(rows), len(expected))
+        for formula, parts, carbon, waters in expected:
+            row = rows[(formula, parts)]
+            self.assertEqual((row["the_balance_holds"], row["left_over"]), ("yes", ""), parts)
+            self.assertEqual((row["atoms_of_the_parts"], row["carbon_atoms"], row["waters_given_off"]),
+                             (formula, carbon, waters), parts)
+        # A chain of n units holds the atoms of the n units less n - 1 waters: the two chains of the table,
+        # a chain of one, which gives off none, and the oxygen of a chain of ten.
+        self.assertEqual(formula_balance.written(formula_balance.chain("C2H5NO2", 2)), "C4H8N2O3")
+        self.assertEqual(formula_balance.written(formula_balance.chain("C2H5NO2", 3)), "C6H11N3O4")
+        self.assertEqual(formula_balance.chain("C2H5NO2", 1), formula_balance.count("C2H5NO2"))
+        ten = formula_balance.chain("C2H5NO2", 10)
+        self.assertEqual((ten["C"], ten["O"]), (20, 20 - 9))
 
 
 class Lake(unittest.TestCase):
@@ -466,6 +508,29 @@ class Iron(unittest.TestCase):
         formulas = by(results("carbon-of-formulas.csv"), "formula")
         self.assertEqual(formulas[("C6H10O5",)]["carbon_pct_of_mass"], "44.45")
         self.assertEqual(formulas[("C6H8O6",)]["carbon_pct_of_mass"], "40.92")
+
+    def test_carbon_of_eight_small_formulas(self):
+        """C-0023. A share by mass, of compounds that form where nothing lives and of compounds living things make."""
+        share = {f[0]: float(r["carbon_pct_of_mass"]) for f, r in by(results("carbon-of-formulas.csv"), "formula").items()}
+        printed = {f[0]: r["carbon_pct_of_mass"] for f, r in by(results("carbon-of-formulas.csv"), "formula").items()}
+        without_life = ["CH4", "HCN", "CH2O", "C2H5NO2", "CH2O2", "CH4N2O"]
+        of_life = ["C6H10O5", "C6H8O6", "C6H12O6", "C16H32O2"]
+        self.assertEqual([printed[f] for f in without_life], ["74.87", "44.44", "40.00", "32.00", "26.10", "20.00"])
+        self.assertEqual([printed[f] for f in of_life], ["44.45", "40.92", "40.00", "74.94"])
+        # The masses of the units, as the statement prints them.
+        mass = {f[0]: r["mass_of_the_unit_g_per_mol"] for f, r in by(results("carbon-of-formulas.csv"), "formula").items()}
+        self.assertEqual([mass[f] for f in without_life], ["16.043", "27.026", "30.026", "75.067", "46.025", "60.056"])
+        self.assertEqual([mass[f] for f in of_life], ["162.141", "176.124", "180.156", "256.430"])
+        # Three pairs, one of each kind in each, stand within a tenth of a point.
+        for a, b in (("CH4", "C16H32O2"), ("HCN", "C6H10O5"), ("CH2O", "C6H12O6")):
+            self.assertLess(abs(share[a] - share[b]), 0.1, (a, b))
+        # The six run from 20.00 to 74.87 and the four from 40.00 to 74.94: three of the four lie inside the range
+        # of the six, and the fourth stands 0.07 of a point above its top.
+        low, high = min(share[f] for f in without_life), max(share[f] for f in without_life)
+        self.assertEqual((low, high), (20.0, 74.87))
+        self.assertEqual((min(share[f] for f in of_life), max(share[f] for f in of_life)), (40.0, 74.94))
+        self.assertEqual(sorted(f for f in of_life if low <= share[f] <= high), ["C6H10O5", "C6H12O6", "C6H8O6"])
+        self.assertAlmostEqual(share["C16H32O2"] - high, 0.07)
 
 
 if __name__ == "__main__":

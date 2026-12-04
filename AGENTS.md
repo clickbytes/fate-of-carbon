@@ -34,6 +34,7 @@ Whoever you are, a person or an agent, read this before changing anything. Why e
 - **Novelty is recorded honestly**: `known`, `reformulation`, `new` (not found in a literature search the record describes; not a claim of priority) or `unknown` (no search yet). Most mechanisms have precedents.
 - **Do not introduce a parameter only to fit an expected result.**
 - **Never add a claim to the manuscript prose.** Add the record; the table follows.
+- **A claim that shows a step of the road carries two fields, `step` and `shown`**, both or neither, with the values of the decision D-0004. It is placed by the words of its source, quoted in the claim. `python research.py set C-NNNN step chains shown laboratory` sets the two together; the table of the road is generated from them.
 
 ## How sources and numbers are handled
 
@@ -81,6 +82,7 @@ python build.py --test      # before a version: every suite, each seen to pass o
 ```
 
 - **Never hand-edit a generated file**: `README.md`, `TODO.md`, `OPEN_QUESTIONS.md`, `claims/README.md`, everything under `build/`.
+- **Every file is named in a README**, in the same change that adds it: the README of its folder, or of the nearest folder above it that has one, and `tools/readme-template.md` where none has (D-0005). The check `index` refuses a file that no README names. A file that only one machine has goes in `.gitignore`.
 - One substantive change per commit. The message says what was overturned, not only what was added.
 - A command that gates a commit is never piped through a filter, and commit and push are joined by a condition (`&&`), never by a semicolon.
 - After a change of status, read `python research.py stat` before writing the message: the record and the report of it are one step.
@@ -97,7 +99,8 @@ python build.py --test      # before a version: every suite, each seen to pass o
 This project is one of several compiled into the README of [clickbytes/clickbytes](https://github.com/clickbytes/clickbytes). The index runs `python tools/findings.py` on a clone of `main` and ranks what it prints; it reads nothing else. So what reaches the index is what the records say: a claim's title, type, status, novelty and the start of its *Statement*.
 
 - **Write a claim's title so that it stands alone**, outside this repository: it is what the index shows.
-- **Keep `tools/findings.py` when updating the tooling.** Its shape, `clickbytes-findings/1`, is a contract with the index: a key is never removed or renamed under that number. `tests/test_findings.py` holds it.
+- **Keep `tools/findings.py` when updating the tooling.** Its shape, `clickbytes-findings/1`, is a contract with the index: a key is never removed or renamed under that number. A key may be added under it. `tests/test_findings.py` holds it.
+- **What it reports beyond the claims**: where each claim stands on the road, `step` and `shown`, the road step by step, and the published work a claim rests on, as the keys of `references.bib` and their digital object identifiers. Those identifiers are there so that this project's findings can be set beside another project's: two projects are unlikely to spell a work's name alike and likely to spell its identifier alike. **A claim that rests on a published work gives its source a `bibkey` whose entry in `references.bib` carries a `doi`,** or it drops out of any comparison between projects. This reports and does not judge: a clue is a record of this repository, and nothing in the findings grades one.
 - On a push to `main`, `.github/workflows/findings.yml` tells the index to compile again. Without the secret `CLICKBYTES_DISPATCH_TOKEN` it does nothing, and the index picks the change up on its daily run.
 
 ## Language

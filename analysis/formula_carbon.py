@@ -5,7 +5,9 @@ calculations that turn what the sources print into a share with a stated denomin
 what the source prints.
 
 1. From a formula. The carbon of cellulose, (C6H10O5)n, and of polygalacturonic acid, which the supplement of
-   ThomasArrigo and others 2018 writes (C6H8O6)n: carbon over the mass of the repeating unit.
+   ThomasArrigo and others 2018 writes (C6H8O6)n: carbon over the mass of the repeating unit. And of eight small
+   compounds, six that are known to form where nothing lives and two that living things make, to see what a
+   share by mass can tell apart (C-0023). Their formulas, and which is which, are typed from general knowledge.
 2. From two mass shares. The molar ratio of carbon to iron of each solid of ThomasArrigo and others 2018,
    from carbon and iron in mg per g of the freeze-dried solid (their Table S1), beside the ratio they print.
 3. From a molar ratio. The carbon share of each solid of Zhou and others 2018, from the measured molar ratio
@@ -13,13 +15,13 @@ what the source prints.
    what their footnote describes, and iron as FeOOH plus the whole organic matter, whose own carbon share is
    in their Table S1. The source's printed share stands beside both.
 
-Atomic masses: the abridged standard atomic weights, C 12.011, H 1.008, O 15.999, Ca 40.078, Fe 55.845. They
-are typed here from general reference knowledge and not from a source read for this repository; the other
-calculations take them from this file.
+Atomic masses: the abridged standard atomic weights, C 12.011, H 1.008, N 14.007, O 15.999, Ca 40.078,
+Fe 55.845. They are typed here from general reference knowledge and not from a source read for this repository;
+the other calculations take them from this file.
 
 What it writes, under `analysis/results/`:
 
-    carbon-of-formulas.csv        the two formulas
+    carbon-of-formulas.csv        the formulas: two repeating units and eight small compounds
     carbon-per-iron-2018.csv      the six solids of ThomasArrigo and others 2018
     carbon-share-zhou.csv         the five solids of Zhou and others 2018
 
@@ -37,9 +39,13 @@ from math import fsum
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "analysis", "results")
-MASS = {"C": 12.011, "H": 1.008, "O": 15.999, "Ca": 40.078, "Fe": 55.845}
+MASS = {"C": 12.011, "H": 1.008, "N": 14.007, "O": 15.999, "Ca": 40.078, "Fe": 55.845}
 ROUNDING = 0.05  # half a step of a value printed to one decimal
-FORMULAS =[("cellulose, repeating unit", "C6H10O5"), ("polygalacturonic acid, repeating unit", "C6H8O6")]
+FORMULAS = [("cellulose, repeating unit", "C6H10O5"), ("polygalacturonic acid, repeating unit", "C6H8O6"),
+            # C-0023. Six compounds that form where nothing lives, then two that living things make.
+            ("methane", "CH4"), ("hydrogen cyanide", "HCN"), ("formaldehyde", "CH2O"), ("glycine", "C2H5NO2"),
+            ("formic acid", "CH2O2"), ("urea", "CH4N2O"),
+            ("glucose", "C6H12O6"), ("palmitic acid", "C16H32O2")]
 # Zhou and others 2018 abbreviate the five organic matters in Table S2 and name them in Table S1.
 ZHOU_NAMES = {"PPHA": "Pahokee Peat Humic Acid", "ESHA": "Elliot Soil Humic Acid", "SRFA": "Suwannee River Fulvic Acid",
               "PPFA": "Pahokee Peat Fulvic Acid", "SRNOM": "Suwannee River NOM"}

@@ -5,6 +5,11 @@ __pycache__/
 *.egg-info/
 dist/
 external/
+# Files that an assistant, an editor or the system leaves on one machine. Every other file is named in a README.
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+desktop.ini
 # build/BRIEF.md and build/paper.md are generated and tracked; printed editions are not.
 build/*.html
 build/*.pdf

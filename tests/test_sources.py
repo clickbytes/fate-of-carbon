@@ -31,6 +31,14 @@ def record(rid, kind, body, **fields):
 class BuiltQuotations(unittest.TestCase):
     """Constructed records and texts: a quotation that is not in its text must be reported."""
 
+    def test_publisher_html_reads_article_words_only(self):
+        page = (b"<nav>menu</nav><article><p>A <i>hollow</i> shell &amp; core.</p>"
+                b"<script>hidden</script><nav>link</nav><article>related</article></article>"
+                b"<article>recommendation</article>")
+        self.assertEqual(["A hollow shell & core."], [s for _, s in texts.html_pieces(page)])
+        with self.assertRaisesRegex(ValueError, "article element"):
+            texts.html_pieces(b"<html>Please sign in</html>")
+
     TEXT = {"external/a.txt": "The cat sat on the mat. Pores of 0.22 μm let nothing through. The dog, tired, barked twice."}
 
     def run_check(self, records, have=lambda rel: True):
