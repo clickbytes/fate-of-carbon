@@ -57,25 +57,24 @@ Each term is defined once, where it is introduced. When a word has several meani
 
 The queue of the programme: the open questions in the order they should be taken, each with the first step that would decide it. The full list is generated in [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md); this section holds only the order and the reason for it.
 
-Q-0003 is answered and has left the queue (I-0001).
+Q-0003 is answered and has left the queue (I-0001). Q-0009 is answered at the level of abstracts and has left it (I-0002): each step of the road has been read once, and the first step with no claim marked as shown without living things is the lineage.
 
 The questions of the road come first (D-0003).
 
-1. Q-0009: how far each step of the road is shown, and where the showing first needs something that a living thing made. It comes first because every other question of the road asks about a step, and none can be put well until each step has been read once. Its first step is the reading of the sources that the parent holds for this chain and of the abstracts seen for T-0014.
-2. Q-0010: which steps go on somewhere on the Earth of today, and what removes their products. It is the nearest of all to the hypothesis, which says *still*, and it is where a result can cut against it. Its first step is the list of steps that Q-0009 leaves marked only in a laboratory or in material from beyond the Earth.
+1. Q-0010: which steps go on somewhere on the Earth of today, and what removes their products. It is the nearest of all to the hypothesis, which says *still*, and it is where a result can cut against it. The first reading leaves five steps marked from laboratories alone: chains, bodies, keeping, copying and variation. Its first step is a recorded search for chains and bodies reported from nature (T-0017), and, for the three claims marked on the Earth, when the compounds formed.
+2. Q-0011: whether one experiment or one place has carried material through two neighbouring steps. It tries the assumption C-0024. It moves up because the first reading found that every join of nucleotides, and every copying of a strand, starts from what was supplied as triphosphates, activated, or already in order. Its first step is the reading in full of the seven sources in which two steps meet (T-0015).
 3. Q-0012: the smallest entity known to be copied, counted in carbon atoms, and what its copying takes from outside it. It is the author's question about RNA viruses. Its first step is a count of atoms from published sequences.
 4. Q-0013: whether a material with nothing in it that a living thing made keeps or rebuilds itself. It is the second end of the road. Its first step is a recorded search, and Q-0007 is part of it.
-5. Q-0011: whether one experiment or one place has carried material through two neighbouring steps. It tries the assumption C-0024. Its first step is the list of neighbouring steps that Q-0009 leaves shown.
-6. Q-0014: what singles out carbon among the elements, the number of forms or that they last. Its first step is a count that needs no source.
+5. Q-0014: what singles out carbon among the elements, the number of forms or that they last. Its first step is a count that needs no source.
 
 The questions of the first programme follow. They concern one step of the road, the keeping of a form, and their order among themselves is as it was.
 
-7. Q-0007: whether the keeping found in the one system needs the organic carbon. Its first step is the reading of two studies of a mineral without organic matter, whose abstracts were seen (T-0014).
-8. Q-0004: whether the natural floc of that system goes on holding its arsenic while its iron is exchanged. Its data are in hand, and it decides whether the one system found can speak of a function.
-9. Q-0006: whether there is a second system of another kind. Its first step is the reading of the prompt's other materials (T-0007), looking first where the carbon itself is exchanged.
-10. Q-0005: whether anyone has measured the carbon of the particles themselves in the two groups the prompt names. Its first step is a recorded search.
-11. Q-0002: the question the repository started from. It waits for Q-0004 and Q-0006.
-12. Q-0008: whether carbon compounds made without life are anywhere narrowed to a few. It concerns the first steps of the road, and is open since the decision D-0003 widened the programme.
-13. Q-0001: the formulation. It is written (D-0003) and waits for the author's reading of it.
+6. Q-0007: whether the keeping found in the one system needs the organic carbon. Its first step is the reading in full of two studies of a mineral without organic matter, whose abstracts are recorded (C-0037, C-0038).
+7. Q-0004: whether the natural floc of that system goes on holding its arsenic while its iron is exchanged. Its data are in hand, and it decides whether the one system found can speak of a function.
+8. Q-0006: whether there is a second system of another kind. Its first step is the reading of the prompt's other materials (T-0007), looking first where the carbon itself is exchanged.
+9. Q-0005: whether anyone has measured the carbon of the particles themselves in the two groups the prompt names. Its first step is a recorded search.
+10. Q-0002: the question the repository started from. It waits for Q-0004 and Q-0006.
+11. Q-0008: whether carbon compounds made without life are anywhere narrowed to a few. It concerns the first steps of the road, and is open since the decision D-0003 widened the programme.
+12. Q-0001: the formulation. It is written (D-0003) and waits for the author's reading of it.
 
-The order is a recommendation. The second iteration takes Q-0009.
+The order is a recommendation. The third iteration takes Q-0010, and reads in full, where it can, the sources it leans on (T-0015).

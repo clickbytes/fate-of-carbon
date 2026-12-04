@@ -9,12 +9,12 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 67: 6 assumed, 40 reported, 6 checked, 1 reproduced, 11 computed, 1 open, 2 refuted |
-| Questions | 13 open or proposed, of 14 |
+| Questions | 12 open or proposed, of 14 |
 | Decisions | 4 in force, 0 superseded |
-| Iterations | 2: 1 running, 1 closed |
+| Iterations | 2: 2 closed |
 | Sources | 50: 2 fulltext, 40 abstract, 5 extract, 3 not read |
-| Open tasks | 13, of which 7 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 28 neutral |
+| Open tasks | 16, of which 7 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 31 neutral |
 
 ## What has been overturned
 
@@ -142,7 +142,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0006](../questions/Q-0006.md) | Is there a second system, of another kind than iron oxyhydroxide with organic matter, in which the carbon of the objects, a traced exchange and what is kept were measured on the same samples? | open | data | As for Q-0003. It is answered *yes* by one further system whose open data give the carbon of the objects stated as D-0002 requires, an exchange traced by a label and a kept property, on the same samples in one experimen… |
 | [Q-0007](../questions/Q-0007.md) | Does keeping a form through an exchange need the organic carbon: does a solid of the same kind without it, or with another substance in its place, keep the same form? | open | data | For iron oxyhydroxides, which is the one system the records hold: 1. the studies of solids without organic matter in which the exchange of iron was traced by a label and the form read on the same samples, recorded as so… |
 | [Q-0008](../questions/Q-0008.md) | Is there a sample in which the carbon compounds made without life are not spread over all that is possible: a few in quantity, or one hand over the other? | open | data | A recorded search, with its queries, dates and counts, for measurements of how the compounds of carbon are distributed, meaning how many kinds, how unevenly, and which hand, in samples from which life is shut out or in… |
-| [Q-0009](../questions/Q-0009.md) | From the carbon atom on, how far is each step of the road shown, and where does the showing first need something that a living thing made? | open | data | For each of the nine steps of D-0004: at least one claim placed by the words of a source that was read at least as an abstract, or a recorded search that found none. And, on each of the two branches, the naming of the f… |
 | [Q-0010](../questions/Q-0010.md) | Which steps of the road go on somewhere on the Earth of today, at what rate, and what removes their products there? | open | data | For each step that has a claim marked `laboratory` or `space`: a source that measures the product of that step, or the conditions its route needs, in a named place on the Earth of today, with an amount or a rate and its… |
 | [Q-0011](../questions/Q-0011.md) | Has one experiment, or one place, carried material through two neighbouring steps of the road? | open | data | For each pair of neighbouring steps of D-0004: a source in which the product of the first step, as it was made there and not purified by hand, was the starting material of the second; or a recorded search that found non… |
 | [Q-0012](../questions/Q-0012.md) | What is the smallest entity known to be copied, counted in carbon atoms, and what does its copying take from outside it? | open | data | A table computed from published sequences and formulas, by a script with a test, giving the number of carbon atoms of: the smallest entity known to be copied inside cells; the smallest copied in a vessel by an enzyme th… |
@@ -151,7 +150,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-- [I-0002](../iterations/I-0002.md) · running · From the carbon atom on, how far is each step of the road shown, and where does the showing first need something that a living thing made? · on Q-0009
+None.
 
 ## What waits for a decision or for someone outside
 

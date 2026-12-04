@@ -52,12 +52,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A recorded search, with its queries, dates and counts, for measurements of how the compounds of carbon are distributed, meaning how many kinds, how unevenly, and which hand, in samples from which life is shut out or in which it is counted: meteorites and samples returned from asteroids; rocks and fluids where water alters rock; syntheses in the laboratory. Each source is recorded with how far it was read, the unit observed, and how its authors kept out or counted what living things add. It is answered *yes* by one such sample whose source reports a distribution narrowed to a few compounds or to one hand, and does not put that down to contamination or to what the analysis was able to see. It is answered *no, for a kind of setting* by sources read in full that report the spread for that kind. An analysis that looked only for the compounds of living things can answer neither way, since the looking does the narrowing; the abstract on the meteorite says that the analyses before it were of that sort. A narrowing has ordinary causes that are no step toward anything, such as one mineral favouring one reaction. An answer of *yes* names the cause its source gives.
 
-## Q-0009 · From the carbon atom on, how far is each step of the road shown, and where does the showing first need something that a living thing made?
-
-**Status:** open · **Needs:** data · [record](questions/Q-0009.md)
-
-**What would close it.** For each of the nine steps of D-0004: at least one claim placed by the words of a source that was read at least as an abstract, or a recorded search that found none. And, on each of the two branches, the naming of the first step that has no claim marked `earth`, `space` or `laboratory`. It is answered at the level of its reading. A reading of abstracts answers it for what the abstracts say, and a later reading in full may move a mark, which D-0004 allows.
-
 ## Q-0010 · Which steps of the road go on somewhere on the Earth of today, at what rate, and what removes their products there?
 
 **Status:** open · **Needs:** data · [record](questions/Q-0010.md)
@@ -91,3 +85,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 ## Settled
 
 - [Q-0003](questions/Q-0003.md) · Outside marine microgels, is there a system in which the carbon of the objects, the exchange of their material and what they keep were measured on the same samples? · answered by I-0001, C-0010, C-0001, C-0002
+- [Q-0009](questions/Q-0009.md) · From the carbon atom on, how far is each step of the road shown, and where does the showing first need something that a living thing made? · answered by I-0002, C-0066, C-0062, C-0058, C-0044, C-0027

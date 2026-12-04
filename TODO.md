@@ -20,6 +20,9 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0008](tasks/T-0008.md) · Check the dependence on the surroundings, the prompt's fifth task, of which the first iteration answered one part · needs data · raised in 0.1.0
 - [T-0012](tasks/T-0012.md) · Watch the first release, and remove the note that the release pipeline was never exercised · needs data · raised in 0.1.0
 - [T-0014](tasks/T-0014.md) · Read the sources behind the comparison of the author's statement on carbon with the standard account, which was made from memory and from five abstracts · needs data · raised in 0.2.0
+- [T-0015](tasks/T-0015.md) · Read in full the sources whose mark on the road rests on what an abstract leaves out, the open copies first · needs data · raised in 0.2.0
+- [T-0016](tasks/T-0016.md) · Find by another road the three sources of the second iteration's list that the index did not serve · needs data · raised in 0.2.0
+- [T-0017](tasks/T-0017.md) · Search, and record the search, for chains and bodies reported from nature with no living thing making them · needs data · raised in 0.2.0
 
 ## Work that needs someone or something outside
 
