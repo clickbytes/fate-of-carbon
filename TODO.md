@@ -13,6 +13,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0013](tasks/T-0013.md) · Whether the programme takes a rule for when it ends, and which · needs author · raised in 0.2.0
 - [T-0019](tasks/T-0019.md) · Choose how the road classifies inputs manufactured in vitro by a cell-produced enzyme · needs author · raised in 0.2.0
 - [T-0021](tasks/T-0021.md) · Whether the road and its rule of placing are put before a reader from the field, and how · needs author · raised in 0.2.0
+- [T-0022](tasks/T-0022.md) · How the hypothesis is tested from here, together with the other three repositories, and whether they are pinned here as submodules · needs author · raised in 0.2.0
 
 ## Work the project can do unaided
 

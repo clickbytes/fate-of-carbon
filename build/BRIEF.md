@@ -13,8 +13,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Decisions | 5 in force, 0 superseded |
 | Iterations | 2: 2 closed |
 | Sources | 59: 9 fulltext, 40 abstract, 10 extract |
-| Open tasks | 17, of which 9 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 36 neutral |
+| Open tasks | 18, of which 10 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 37 neutral |
 
 ## What has been overturned
 
@@ -174,6 +174,7 @@ None.
 - [T-0013](../tasks/T-0013.md) · decide · needs author · Whether the programme takes a rule for when it ends, and which
 - [T-0019](../tasks/T-0019.md) · decide · needs author · Choose how the road classifies inputs manufactured in vitro by a cell-produced enzyme
 - [T-0021](../tasks/T-0021.md) · decide · needs author · Whether the road and its rule of placing are put before a reader from the field, and how
+- [T-0022](../tasks/T-0022.md) · decide · needs author · How the hypothesis is tested from here, together with the other three repositories, and whether they are pinned here as submodules
 
 ## Latest released changes
 
