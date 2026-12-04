@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.2.0 (2026-12-04)
+
 - [neutral] After the first release the author says what the hypothesis is meant to be about: carbon as the building material, of which the share was one rendering (Q-0001). The idea is compared with the standard account, from memory and from five abstracts whose sources are owed (T-0014), and three formulations are put beside the four of the first iteration: that the exchange which counts is that of the carbon, that carbon keeps a form which would otherwise be lost, and that carbon is what can be one of very many forms (T-0001). None is adopted. Whether the keeping found in the first iteration needs the carbon at all is a question of its own, and is recommended as the next (Q-0007, T-0011).
 - [neutral] By formula, a share of carbon by mass does not tell a compound that living things make from one that forms without them: hydrogen cyanide is 44.44 percent carbon and cellulose 44.45, formaldehyde and glucose both 40.00, methane 74.87 and palmitic acid 74.94 (C-0023). The prompt's first task asked for material of abiotic origin beside cellulose, and the first iteration had not done it. It bears on the first road of Q-0002 and does not close it: these are pure compounds, and the question asks for objects.
 - [neutral] A forecast is written down before a second system is read: that selection by a carbon share will end with nothing in its support, and that the programme will most likely end as a negative result (Q-0002). A rule for when the programme ends is put to the author with its options (T-0013), and what was said of the parent project's question is recorded as a judgement on which nothing rests (T-0009).

@@ -89,7 +89,7 @@ A claim that shows a step of the road carries the step and a mark of how far the
 
 ## State
 
-**Version 0.2.0**, in progress, draft: this is not a release. The last released version is 0.1.0, on 2026-12-03.
+**Version 0.2.0**, released 2026-12-04.
 
 ## What is happening now
 
@@ -343,6 +343,7 @@ Everything owed, open or closed. The open tasks, by who can move them, are in [`
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.2.0 | 2026-12-04 | [I-0002](iterations/I-0002.md) | Q-0009 From the carbon atom on, how far is each step of the road shown, and where does the showing first need something that a living thing made? | Q-0009 is answered at the level of its reading, as its own text allows. | yes | neutral | [v0.2.0](https://github.com/clickbytes/fate-of-carbon/tree/v0.2.0) | [notes](https://github.com/clickbytes/fate-of-carbon/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-03 | [I-0001](iterations/I-0001.md) | Q-0003 Outside marine microgels, is there a system in which the carbon of the objects, the exchange of their material and what they keep were measured on the same samples? | Q-0003 is answered *yes*. | no | neutral | [v0.1.0](https://github.com/clickbytes/fate-of-carbon/tree/v0.1.0) | [notes](https://github.com/clickbytes/fate-of-carbon/releases/tag/v0.1.0) |
 
 ## The map of the repository
