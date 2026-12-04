@@ -89,7 +89,7 @@ A claim that shows a step of the road carries the step and a mark of how far the
 
 ## State
 
-**Version 0.2.0**, released 2026-12-04.
+**Version 0.3.0**, in progress, draft: this is not a release. The last released version is 0.2.0, on 2026-12-04.
 
 ## What is happening now
 
@@ -97,9 +97,10 @@ A claim that shows a step of the road carries the step and a mark of how far the
   - Question: [Q-0009](questions/Q-0009.md) From the carbon atom on, how far is each step of the road shown, and where does the showing first need something that a living thing made?
   - Decision: Q-0009 is answered at the level of its reading, as its own text allows.
   - Direction of its changes: neutral
+- Under way: [I-0003](iterations/I-0003.md) What clues are there, at each step of the road and at each span of time, that carbon takes it with no living thing making it? · running · on the branch `version/0.3`
 - Recommended next: [Q-0010](questions/Q-0010.md) Which steps of the road go on somewhere on the Earth of today, at what rate, and what removes their products there?
   - Needs: data
-  - To be worked on the branch `version/0.3`
+  - To be worked on the branch `version/0.4`
 
 ## The iterations
 
@@ -109,6 +110,7 @@ Each takes one question from a prediction, written before the result, to a decis
 | --- | --- | --- | --- | --- | --- | --- |
 | [I-0001](iterations/I-0001.md) | [Q-0003](questions/Q-0003.md) Outside marine microgels, is there a system in which the carbon of the objects, the exchange of their material and what they keep were measured on the same samples? | 0.1 | closed | 2026-12-03 | 2026-12-03 | Q-0003 is answered *yes*. |
 | [I-0002](iterations/I-0002.md) | [Q-0009](questions/Q-0009.md) From the carbon atom on, how far is each step of the road shown, and where does the showing first need something that a living thing made? | 0.2 | closed | 2026-12-04 | 2026-12-04 | Q-0009 is answered at the level of its reading, as its own text allows. |
+| [I-0003](iterations/I-0003.md) | [Q-0016](questions/Q-0016.md) What clues are there, at each step of the road and at each span of time, that carbon takes it with no living thing making it? | 0.3 | running | 2026-12-04 |  |  |
 
 ## The questions
 

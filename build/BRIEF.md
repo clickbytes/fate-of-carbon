@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.2.0** · a research programme, not peer reviewed
+**Version 0.3.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 78: 6 assumed, 50 reported, 6 checked, 1 reproduced, 11 computed, 1 open, 3 refuted |
 | Questions | 14 open or proposed, of 16 |
 | Decisions | 5 in force, 0 superseded |
-| Iterations | 2: 2 closed |
+| Iterations | 3: 1 running, 2 closed |
 | Sources | 59: 9 fulltext, 40 abstract, 10 extract |
 | Open tasks | 18, of which 10 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 41 neutral |
@@ -163,7 +163,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0003](../iterations/I-0003.md) · running · What clues are there, at each step of the road and at each span of time, that carbon takes it with no living thing making it? · on Q-0016
 
 ## What waits for a decision or for someone outside
 
