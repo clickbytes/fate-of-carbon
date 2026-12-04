@@ -177,6 +177,7 @@ CASES = {
     "branch": (released, "pyproject.toml", {"RESEARCH_BRANCH": "version/0.9"}),
     "readme": (lambda r: write(r, "tools/readme-template.md", read(r, "tools/readme-template.md") + "\nIt has 37 claims.\n"),
                "tools/readme-template.md"),
+    "index": (lambda r: write(r, "tools/stray.py", "x = 1\n"), "tools/stray.py"),
 }
 
 # Rules inside a check that the table above does not reach, each seen to fail too.
@@ -213,6 +214,11 @@ MORE = [
     ("fields", lambda r: claim(r, "proof:", "proof:\nstep: ladder\nshown: laboratory"), "claims/C-9001.md"),
     ("fields", lambda r: claim(r, "proof:", "proof:\nstep: chains"), "claims/C-9001.md"),
     ("fields", lambda r: claim(r, "proof:", "proof:\nshown: earth"), "claims/C-9001.md"),
+    # The index of D-0005: a file at the root; a file under a folder whose README does not name it; and a name that
+    # is found only inside another name, as `s.py` is inside `absences.py`.
+    ("index", lambda r: write(r, "STRAY.md", "A file that no README names.\n"), "STRAY.md"),
+    ("index", lambda r: write(r, "analysis/results/stray.csv", "a\n"), "analysis/results/stray.csv"),
+    ("index", lambda r: write(r, "analysis/s.py", "x = 1\n"), "analysis/s.py"),
 ]
 
 
@@ -247,6 +253,19 @@ class Validator(unittest.TestCase):
         r = self.run_on(lambda root: claim(root), "control")
         other = [line for line in r.stdout.split("\n") if line.startswith("[") and not line.startswith("[generated]")]
         self.assertEqual(other, [], r.stdout)
+
+    def test_what_git_leaves_out_and_a_record_are_not_looked_for_in_a_readme(self):
+        # The control of the check `index`: a file that .gitignore leaves out, a file in a folder that it leaves out,
+        # and a record are not looked for, and a file that the README of its folder names passes.
+        def breaker(root):
+            write(root, "build/stray.html", "<p>a printed edition</p>\n")
+            os.makedirs(os.path.join(root, "external", "stray"), exist_ok=True)
+            write(root, "external/stray/input.bin", "bytes\n")
+            claim(root)
+            write(root, "analysis/README.md", read(root, "analysis/README.md") + "\n`stray.py` is a script named here.\n")
+            write(root, "analysis/stray.py", "x = 1\n")
+        r = self.run_on(breaker, "index-control")
+        self.assertFalse([line for line in r.stdout.split("\n") if line.startswith("[index]")], r.stdout)
 
     def test_every_check_has_a_case(self):
         self.assertEqual(sorted(CASES), sorted(name for name, _ in check.CHECKS))

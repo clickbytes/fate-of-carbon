@@ -82,6 +82,7 @@ python build.py --test      # before a version: every suite, each seen to pass o
 ```
 
 - **Never hand-edit a generated file**: `README.md`, `TODO.md`, `OPEN_QUESTIONS.md`, `claims/README.md`, everything under `build/`.
+- **Every file is named in a README**, in the same change that adds it: the README of its folder, or of the nearest folder above it that has one, and `tools/readme-template.md` where none has (D-0005). The check `index` refuses a file that no README names. A file that only one machine has goes in `.gitignore`.
 - One substantive change per commit. The message says what was overturned, not only what was added.
 - A command that gates a commit is never piped through a filter, and commit and push are joined by a condition (`&&`), never by a semicolon.
 - After a change of status, read `python research.py stat` before writing the message: the record and the report of it are one step.

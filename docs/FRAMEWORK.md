@@ -77,7 +77,7 @@ Three rhythms sit on top of the single iteration, from TM: about every third ite
 
 | Output | From | Purpose |
 | --- | --- | --- |
-| `README.md` | `tools/readme-template.md` and the records | the public face. The template holds a fixed description of the form and markers, no number, no date and no verdict (the `readme` check); the state, what is happening now, what was overturned, what stands, what is open and the recent versions are computed |
+| `README.md` | `tools/readme-template.md` and the records | the public face, and the index of the repository (D-0005). The template holds a fixed description of the form, a map of every file and folder, and markers, no number, no date and no verdict (the `readme` check); the list of sections, the state, what is happening now, an index of every kind of record, what was overturned, what stands, what is open and the recent versions are computed. Every file is named in it or in the README of its folder (the `index` check) |
 | `VERSIONS.md` | `CHANGELOG.md`, iteration and decision records, the address in `CITATION.cff` | one line per released version: date, iteration, question, decision, whether the formulation changed, the way it cut, links to its tag and release. No tag is read, so it can be checked in a shallow clone |
 | `build/BRIEF.md` | the records and the changelog | the state on one page, leading with what was overturned |
 | `build/paper.md` | `manuscript/` in the order of `ORDER.txt`, with marker lines replaced by tables | the paper |
@@ -111,6 +111,7 @@ The generated files are committed, so that a reader on the web and an agent on a
 ## 8. Extending it
 
 - **A new check:** write the function in `tools/check.py`, add it to `CHECKS`, add its breaking case to `tests/test_check.py`. The suite refuses a check without a case.
-- **A new kind:** an entry in `KINDS` in `tools/records.py`, a file in `templates/`, a folder, and where it should show, a table in `tools/generate.py` with its marker.
+- **A new kind:** an entry in `KINDS` in `tools/records.py`, a file in `templates/`, a folder, an index in `tools/generate.py` with its marker `index: KIND` in the README template, and where it should show, a table with its marker.
+- **A new file:** a line in the README of its folder, or in `tools/readme-template.md` where no folder above it has a README. The `index` check refuses it otherwise.
 - **A new generated view:** a function in `tools/generate.py` and its path in `outputs()`. The validator then keeps it current without further work.
 - **A changed rule:** a decision record that names the rule and the evidence. The rules are records like everything else.

@@ -32,6 +32,7 @@ The hypothesis is the parent's, that life may still be arising on the Earth, and
 | [D-0002](../decisions/D-0002.md) | How a carbon share is stated, and what counts as a property kept through exchange | 2026-12-03 |
 | [D-0003](../decisions/D-0003.md) | The hypothesis is the parent's, and the repository follows carbon atom by atom along the road to an entity that is copied and to a material that rebuilds itself | 2026-12-04 |
 | [D-0004](../decisions/D-0004.md) | The steps of the road from the carbon atom, and the marks that say how far a step is shown | 2026-12-04 |
+| [D-0005](../decisions/D-0005.md) | The README is the index of the repository: every record is listed in it by kind, and every file is named in a README | 2026-12-04 |
 
 ### 1.2 The road, step by step
 
