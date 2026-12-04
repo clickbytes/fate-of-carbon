@@ -26,12 +26,12 @@ import generate as G  # noqa: E402
 
 SCHEMA = "clickbytes-findings/1"
 KEYS = ["schema", "title", "repository", "version", "state", "released", "hypothesis", "counts",
-        "claims", "overturned", "last_iteration", "open_questions", "road"]
+        "claims", "overturned", "last_iteration", "open_questions", "road", "clues"]
 STATEMENT_LIMIT = 400
 NOT_WRITTEN = "The statement of the hypothesis is not written yet."
 
-# A key may be added under the same schema number, and `road`, and `step`, `shown`, `sources`, `cites`
-# and `dois` on a claim, were added so that one project's findings can be set beside another's. Two
+# A key may be added under the same schema number, and `road`, `clues`, and `step`, `shown`, `sources`,
+# `cites` and `dois` on a claim, were added so that one project's findings can be set beside another's. Two
 # things are needed for that and were missing: where a claim stands on the road of this project, and
 # which published work it rests on. A digital object identifier is the only name of a work that two
 # projects are likely to spell the same way, so it is what they can be joined on.
@@ -81,6 +81,33 @@ def claim(c, bibkey_of=None, doi_of=None):
         "sources": cited,
         "cites": keys,
         "dois": [doi_of[k] for k in keys if (doi_of or {}).get(k)],
+    }
+
+
+def clue(c, bibkey_of, doi_of):
+    """A clue as the records state it (D-0006): its place on the road, its two grades and what was supplied.
+
+    The grades are the project's own, copied and not computed. Nothing here ranks or judges a clue.
+    """
+    f = c["fields"]
+    cited = R.aslist(c, "sources")
+    keys = [bibkey_of[s] for s in cited if bibkey_of.get(s)]
+    return {
+        "id": c["id"],
+        "path": c["path"],
+        "title": G._plain(f.get("title", "")),
+        "status": f.get("status", ""),
+        "step": f.get("step", ""),
+        "shown": f.get("shown", ""),
+        "certainty": f.get("certainty", ""),
+        "discriminates": f.get("discriminates", ""),
+        "strength": f.get("strength", ""),
+        "introduced": f.get("introduced", ""),
+        "observed": G._plain(R.section(c["body"], "What was observed"), STATEMENT_LIMIT),
+        "standard_explanation": G._plain(R.section(c["body"], "The standard explanation"), STATEMENT_LIMIT),
+        "sources": cited,
+        "cites": keys,
+        "dois": [doi_of[k] for k in keys if doi_of.get(k)],
     }
 
 
@@ -156,6 +183,7 @@ def collect():
         "counts": counts(k),
         "claims": [claim(c, bibkey_of, doi_of) for c in k["claim"]],
         "road": road(k),
+        "clues": [clue(c, bibkey_of, doi_of) for c in k["clue"]],
         "overturned": [c["id"] for c in k["claim"] if c["fields"].get("status") in ("refuted", "withdrawn")],
         "last_iteration": last_iteration(k),
         "open_questions": [{"id": q["id"], "title": G._plain(q["fields"].get("title", "")),

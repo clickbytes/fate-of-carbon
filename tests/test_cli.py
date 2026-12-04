@@ -4,6 +4,7 @@ Run on a copy; the repository is not touched. Every test makes the records it
 needs, so the suite keeps passing when the project's own records change.
 """
 
+import json
 import os
 import re
 import shutil
@@ -95,6 +96,37 @@ class CommandLine(unittest.TestCase):
         self.assertNotEqual(r.returncode, 0, "a task was closed without a line saying by what")
         self.assertIn("[status] %s" % rel, r.stdout)
         self.assertEqual(before, self.read(rel))
+
+    def test_a_clue_is_made_graded_listed_and_reported_to_the_index(self):
+        """D-0006. A clue needs a source, carries the two grades of the parent, and reaches the page and the findings."""
+        ident, rel = self.new("clue", "A clue made by the test")
+        self.assertTrue(ident.startswith("L-"), ident)
+        self.fill(rel, "What was observed", "The standard explanation", "What would raise it")
+        # With no source it is refused: an observation with no work behind it is not a clue.
+        r = self.run_py("build.py", "--check")
+        self.assertNotEqual(r.returncode, 0, "a clue naming no source passed the gate")
+        self.assertIn("[links] %s" % rel, r.stdout)
+        # A grade that is not one of the parent's is refused and undone.
+        before = self.read(rel)
+        r = self.run_py("research.py", "set", ident, "discriminates", "5")
+        self.assertNotEqual(r.returncode, 0, "a grade of 5 was set")
+        self.assertEqual(before, self.read(rel))
+        source = sorted(f for f in os.listdir(os.path.join(self.copy, "sources")) if f.startswith("S-"))[0][:-3]
+        r = self.run_py("research.py", "set", ident, "sources", source, "discriminates", "1")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertEqual(self.run_py("build.py").returncode, 0)
+        self.assertEqual(self.run_py("build.py", "--check").returncode, 0)
+        # The page lists it by its step, with its grade.
+        rows = [line for line in self.read("README.md").split("\n") if "clues/%s.md" % ident in line]
+        self.assertEqual(len(rows), 1, rows)
+        self.assertIn("`chains`", rows[0])
+        self.assertIn("C1", rows[0])
+        # The index outside is told it with its grades, and nothing is computed from them.
+        out = self.run_py("tools/findings.py")
+        self.assertEqual(out.returncode, 0, out.stderr)
+        found = [c for c in json.loads(out.stdout)["clues"] if c["id"] == ident]
+        self.assertEqual(len(found), 1)
+        self.assertEqual((found[0]["step"], found[0]["certainty"], found[0]["discriminates"]), ("chains", "C", "1"))
 
     def test_a_claim_is_placed_on_the_road_by_two_fields_set_together(self):
         ident, rel = self.new("claim", "A claim that shows a step")

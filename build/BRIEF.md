@@ -10,7 +10,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- |
 | Claims | 78: 6 assumed, 50 reported, 6 checked, 1 reproduced, 11 computed, 1 open, 3 refuted |
 | Questions | 14 open or proposed, of 16 |
-| Decisions | 5 in force, 0 superseded |
+| Decisions | 6 in force, 0 superseded |
 | Iterations | 2: 2 closed |
 | Sources | 59: 9 fulltext, 40 abstract, 10 extract |
 | Open tasks | 18, of which 10 wait for a decision or for someone outside |

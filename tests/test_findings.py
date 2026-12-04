@@ -67,6 +67,16 @@ class Findings(unittest.TestCase):
             self.assertEqual(c["dois"], [identified[k] for k in c["cites"] if k in identified], c["id"])
             self.assertLessEqual(len(c["cites"]), len(c["sources"]), c["id"])
 
+    def test_every_clue_is_reported_once_with_the_grades_its_record_gives(self):
+        recorded = {r["id"]: r["fields"] for r in R.load("clue") if r["fields"] is not None}
+        reported = {c["id"]: c for c in self.data["clues"]}
+        self.assertEqual(sorted(reported), sorted(recorded))
+        enums = R.KINDS["clue"]["enums"]
+        for ident, c in reported.items():
+            for key in ("status", "step", "shown", "certainty", "discriminates", "strength"):
+                self.assertEqual(c[key], recorded[ident][key], "%s: %s is copied, not computed" % (ident, key))
+                self.assertIn(c[key], enums[key], ident)
+
     def test_the_command_prints_the_document(self):
         r = subprocess.run([sys.executable, os.path.join("tools", "findings.py")], cwd=ROOT, capture_output=True)
         self.assertEqual(r.returncode, 0, r.stderr.decode("utf-8", "replace"))
