@@ -9,12 +9,12 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 78: 6 assumed, 50 reported, 6 checked, 1 reproduced, 11 computed, 1 open, 3 refuted |
-| Questions | 13 open or proposed, of 15 |
+| Questions | 14 open or proposed, of 16 |
 | Decisions | 5 in force, 0 superseded |
 | Iterations | 2: 2 closed |
 | Sources | 59: 9 fulltext, 40 abstract, 10 extract |
 | Open tasks | 18, of which 10 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 39 neutral |
+| Changes, by the way each cut | 0 against, 0 for, 40 neutral |
 
 ## What has been overturned
 
@@ -159,6 +159,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0013](../questions/Q-0013.md) | Is there a material with nothing in it that a living thing made, that keeps or rebuilds itself while its material is replaced? | open | data | A claim at `keeping` marked `earth`, `space` or `laboratory`, in which what is kept is a function and not only a structure, under the conditions of D-0002: the composition, the exchange and what is kept measured on the… |
 | [Q-0014](../questions/Q-0014.md) | What singles out carbon among the elements: the number of forms its compounds can take, or that the forms last? | open | data | A count, by a script with a test, of the skeletons of n atoms for an atom that bonds to at most four others beside one that bonds to at most three and one that bonds to at most two, to a stated n. And a table, from a so… |
 | [Q-0015](../questions/Q-0015.md) | What span does the word still cover: a moment, a window of years, the conditions of the present Earth, or the time a place has been running? | proposed | author | A decision of the author's that says what *still* covers, since it is a definition of a word of the hypothesis. It is closed *adopted* by a decision record that names the readings kept and rewords the second condition o… |
+| [Q-0016](../questions/Q-0016.md) | What clues are there, at each step of the road and at each span of time, that carbon takes it with no living thing making it? | proposed | data | The condition is fixed here, before any search, because the loosening has to be done once and beforehand and not after a result. **1. What counts as a clue at each step.** Written before the search; a hit that meets non… |
 
 ## Iterations under way
 

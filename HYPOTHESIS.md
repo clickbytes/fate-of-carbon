@@ -76,6 +76,7 @@ The questions of the first programme follow. They concern one step of the road, 
 10. Q-0002: the question the repository started from. It waits for Q-0004 and Q-0006.
 11. Q-0008: whether carbon compounds made without life are anywhere narrowed to a few. It concerns the first steps of the road, and is open since the decision D-0003 widened the programme.
 12. Q-0001: the formulation. It is written (D-0003) and waits for the author's reading of it.
-13. Q-0015: what the word *still* covers, a moment, a window of years, the conditions of the present Earth, or the time a place has been running. It is the author's to decide, and it stands last only because it needs no reading: it is best decided before an iteration takes Q-0010, whose answer it words.
+13. Q-0016: what clues there are, at each step and each span, that carbon takes the road with no living thing making it. It is the question the third iteration takes, and it carries the table of what counts as a clue at each step, fixed before any search. It stands here and not at the head only because the order of this queue is the one the author has not yet read (T-0022).
+14. Q-0015: what the word *still* covers, a moment, a window of years, the conditions of the present Earth, or the time a place has been running. It is the author's to decide, and it stands last only because it needs no reading: it is best decided before an iteration takes Q-0010, whose answer it words.
 
 The order is a recommendation. The third iteration takes Q-0010, and reads in full, where it can, the sources it leans on (T-0015).
