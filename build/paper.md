@@ -35,6 +35,7 @@ The hypothesis is the parent's, that life may still be arising on the Earth, and
 | [D-0003](../decisions/D-0003.md) | The hypothesis is the parent's, and the repository follows carbon atom by atom along the road to an entity that is copied and to a material that rebuilds itself | 2026-12-04 |
 | [D-0004](../decisions/D-0004.md) | The steps of the road from the carbon atom, and the marks that say how far a step is shown | 2026-12-04 |
 | [D-0005](../decisions/D-0005.md) | The README is the index of the repository: every record is listed in it by kind, and every file is named in a README | 2026-12-04 |
+| [D-0006](../decisions/D-0006.md) | Adopt the shared vocabulary of likeness as this repository's definitions of the words of likeness and of the senses of general words | 2026-12-04 |
 
 ### 1.2 The road, step by step
 
