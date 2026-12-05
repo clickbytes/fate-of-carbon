@@ -156,7 +156,7 @@ Definitions, criteria, rules of this repository, and every reformulation of the 
 
 Each claim that stands, with the start of its statement. Every claim, with its type, its status, its novelty and how its statement compares with its source, is in [`claims/README.md`](claims/README.md).
 
-75 claims stand: 6 assumed, 50 reported, 6 checked, 1 reproduced, 11 computed, 1 open.
+76 claims stand: 6 assumed, 51 reported, 6 checked, 1 reproduced, 11 computed, 1 open.
 
 No claim is derived yet.
 
@@ -235,6 +235,7 @@ No claim is derived yet.
 - [C-0075](claims/C-0075.md) · observation, reported · Deamer's 1985 abstract reports that components of a nonpolar extract from Murchison have properties that lead to boundary structures.
 - [C-0076](claims/C-0076.md) · observation, reported · Mills, Peterson and Spiegelman reported in 1967 that a population of viral RNA copied outside cells with supplied biological machinery became shorter and copied faster over serial transfer.
 - [C-0077](claims/C-0077.md) · observation, reported · Budin and Devaraj reported formation of a membrane-forming triazole phospholipid when they coupled a supplied alkyne lysolipid analogue and oleyl azide in an aqueous emulsion.
+- [C-0079](claims/C-0079.md) · observation, reported · In the same Lost City field as the methane of C-0044 and the C2–C4 hydrocarbons of C-0045, lipids of the dominant archaea (Methanosarcinales, methanogens) have a large ¹⁴C-free component (F¹⁴C 0.13 to 0.68 by compound; Lang et al.
 
 ## The sources
 
