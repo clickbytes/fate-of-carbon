@@ -99,7 +99,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0075](../claims/C-0075.md) · observation, reported · Deamer's 1985 abstract reports that components of a nonpolar extract from Murchison have properties that lead to boundary structures.
 - [C-0076](../claims/C-0076.md) · observation, reported · Mills, Peterson and Spiegelman reported in 1967 that a population of viral RNA copied outside cells with supplied biological machinery became shorter and copied faster over serial transfer.
 - [C-0077](../claims/C-0077.md) · observation, reported · Budin and Devaraj reported formation of a membrane-forming triazole phospholipid when they coupled a supplied alkyne lysolipid analogue and oleyl azide in an aqueous emulsion. The reaction makes a new carbon–nitrogen linkage in a discrete molecule.
-- [C-0079](../claims/C-0079.md) · observation, reported · In the same Lost City field as the methane of C-0044 and the C2–C4 hydrocarbons of C-0045, lipids of the dominant archaea (Methanosarcinales, methanogens) have a large ¹⁴C-free component (F¹⁴C 0.13 to 0.68 by compound; Lang et al. 2018, Table 1, Marker 7 chim…
+- [C-0079](../claims/C-0079.md) · observation, reported · In the same Lost City field as the methane of C-0044 and the C2–C4 hydrocarbons of C-0045, lipids of the dominant archaea (Methanosarcinales, methanogens) "largely lack ¹⁴C" (Lang et al. 2018, Table 1, Marker 7: squalene F¹⁴C 0.17, phytanic acid 0.22, individ…
 
 ## The road, step by step
 
