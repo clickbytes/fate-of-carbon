@@ -85,3 +85,4 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0077](../claims/C-0077.md) | Two supplied precursors yielded a discrete triazole phospholipid in a copper-catalyzed reaction | observation | reported | known | found |
 | [C-0078](../claims/C-0078.md) | No chain and no body is marked as found on the Earth or beyond it (the second half of prediction R2 of the second iteration) | conjecture | refuted | unknown | not compared |
 | [C-0079](../claims/C-0079.md) | Lost City methane has a documented living rival on carbon free of 14C, and its C2-C4 hydrocarbons have no radiocarbon | observation | reported | unknown | not compared |
+| [C-0080](../claims/C-0080.md) | A cell assembled from purified components replicated a seven-plasmid genome through five divisions, and 30 percent of cells held all seven at the end | observation | reported | unknown | found |
