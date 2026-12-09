@@ -1,0 +1,40 @@
+version = 1
+
+# Everything written for this project is CC0 1.0 (see LICENSE).
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "NOASSERTION"
+SPDX-License-Identifier = "CC0-1.0"
+
+# Third-party material keeps its own licence. One block per file or folder.
+[[annotations]]
+path = "data/wu2016/*.csv"
+precedence = "override"
+SPDX-FileCopyrightText = "Wu et al. (2016), Scientific Reports 6:28817"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "data/reche2025/*.csv"
+precedence = "override"
+SPDX-FileCopyrightText = "Reche et al. (2025), Biogeochemistry 168:95"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "data/thomasarrigo2017/*.csv"
+precedence = "override"
+SPDX-FileCopyrightText = "ThomasArrigo et al. (2017), Environmental Science & Technology 51(12)"
+SPDX-License-Identifier = "LicenseRef-not-verified"
+
+[[annotations]]
+path = "data/thomasarrigo2018/*.csv"
+precedence = "override"
+SPDX-FileCopyrightText = "ThomasArrigo et al. (2018), Environmental Science & Technology 52(21)"
+SPDX-License-Identifier = "LicenseRef-not-verified"
+
+[[annotations]]
+path = "data/zhou2018/*.csv"
+precedence = "override"
+SPDX-FileCopyrightText = "Zhou et al. (2018), Environmental Science & Technology 52(19)"
+SPDX-License-Identifier = "LicenseRef-not-verified"
+
