@@ -162,7 +162,7 @@ One file per record, named by its identifier. A record is never deleted and an i
 | [`.github/`](.github/) | `.github/workflows/ci.yml` validates and tests every pull request and every push to a branch `version/` or `research/`; `.github/workflows/release.yml`, on a push to `main`, decides whether it is a release, and if it is, tests it, tags it and publishes it; `.github/workflows/findings.yml`, on a push to `main`, checks that `python tools/findings.py` runs on what was pushed and tells the index to compile again, and fails nothing; `.github/pull_request_template.md` is the form of the pull request that releases a version |
 | [`pyproject.toml`](pyproject.toml) | the version, and the Python packages that the analyses need: none so far |
 | [`CITATION.cff`](CITATION.cff) | how to cite a version |
-| [`LICENSES/`](LICENSES/) | the full texts of the licences: `LICENSES/CC-BY-4.0.txt`, under which the text is offered, and `LICENSES/MIT.txt`, under which the code is |
+| [`LICENSES/`](LICENSES/) | the full text of the licence: `LICENSES/CC0-1.0.txt`, under which everything written for the project is dedicated to the public domain |
 | [`.gitattributes`](.gitattributes), [`.gitignore`](.gitignore) | the line endings that git keeps, and what git leaves out |
 
 ## Reproducing the numbers
@@ -177,6 +177,12 @@ python build.py --test      # before a version
 
 Nothing needs installing: the framework runs on the Python standard library. Anyone, human or agent, who changes anything here reads [`AGENTS.md`](AGENTS.md) first. The reasons for the rules are in [`docs/FRAMEWORK.md`](docs/FRAMEWORK.md).
 
-## Citing and licence
+## Citing
 
-[`CITATION.cff`](CITATION.cff). Cite the tag you read, not the branch. The text is offered under the Creative Commons Attribution licence and the code under the MIT licence; both texts are in [`LICENSES/`](LICENSES/). The licence of the working tables read out of three supplements under a non-commercial licence is not settled: the README of each of their folders under [`data/`](data/README.md) says so, and the choice is the author's, in [an open decision](tasks/T-0010.md).
+[`CITATION.cff`](CITATION.cff). Cite the tag you read, not the branch.
+
+## Licence
+
+Public domain. Everything written for this project (text, data and code) is dedicated to the public domain under [CC0 1.0](LICENSE): no rights are claimed, and anyone may copy, change and use it for any purpose without asking. Third-party material keeps its own licence; it is listed in [`CREDITS.md`](CREDITS.md) and marked file by file in [`REUSE.toml`](REUSE.toml).
+
+If you think I deserve a contribution, please put my name somewhere in credits list. That should warm my heart <3
